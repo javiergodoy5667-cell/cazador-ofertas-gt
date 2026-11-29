@@ -249,6 +249,30 @@
   },
   {
     "tienda": "Office Depot",
+    "nombre": "SET CAVALIER BOTELLA MAS",
+    "precio": 24.0,
+    "antes": 96.0,
+    "descuento": 0.75,
+    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Paquetes-escolares-y-sets/SET-CAVALIER-BOTELLA-MAS/p/1218000437"
+  },
+  {
+    "tienda": "Office Depot",
+    "nombre": "SET CAVALIER ASTRONAUTA PARA",
+    "precio": 26.0,
+    "antes": 104.0,
+    "descuento": 0.75,
+    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Paquetes-escolares-y-sets/SET-CAVALIER-ASTRONAUTA-PARA/p/1218000439"
+  },
+  {
+    "tienda": "Office Depot",
+    "nombre": "STATIONERY CAVALIER KIDS SET",
+    "precio": 19.75,
+    "antes": 79.0,
+    "descuento": 0.75,
+    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Paquetes-escolares-y-sets/STATIONERY-CAVALIER-KIDS-SET/p/1218000438"
+  },
+  {
+    "tienda": "Office Depot",
     "nombre": "Banderitas adhesivas marca Office Depot para senalar, clasificar y organizar documentos, libros y apuntes. Reposicionables, no danan el papel y resaltan informacion clave. Ideales para estudio, oficin",
     "precio": 6.72,
     "antes": 26.9,
@@ -289,14 +313,6 @@
   },
   {
     "tienda": "Office Depot",
-    "nombre": "Cinta de senalizacion marca tesa de alta visibilidad. Demarca areas, pasillos y zonas de riesgo en piso, paredes o equipos. Adhesion fuerte y colores brillantes para ambientes industriales y comercial",
-    "precio": 59.7,
-    "antes": 199.0,
-    "descuento": 0.7,
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Masking-tape/Cinta-de-senalizacion-marca-tesa-de-alta-visibilidad-Demarca-areas%2C-pasillos-y-zonas-de-riesgo-en-piso%2C-paredes-o-equipos-Adhesion-fuerte-y-colores-brillantes-para-ambientes-industriales-y-comercial/p/1213000587"
-  },
-  {
-    "tienda": "Office Depot",
     "nombre": "Cubo de notas marca Eagle con hojas para recados, recordatorios y listas. Diseno compacto para escritorio que mantiene todo organizado al alcance.",
     "precio": 5.22,
     "antes": 20.9,
@@ -304,12 +320,12 @@
     "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Notas-adhesivas/Cubo-de-notas-marca-Eagle-con-hojas-para-recados%2C-recordatorios-y-listas-Diseno-compacto-para-escritorio-que-mantiene-todo-organizado-al-alcance-/p/1213000187"
   },
   {
-    "tienda": "Walmart GT",
-    "nombre": "Foco LED universal para faro de motocicleta, luz blanca brillante (alta y baja), con disipador de calor y driver estabilizador",
-    "precio": 84.0,
-    "antes": 290.0,
-    "descuento": 0.71,
-    "url": "https://www.walmart.com.gt/foco-led-universal-para-faro-de-motocicleta-luz-blanca-brillant-122856/p"
+    "tienda": "Office Depot",
+    "nombre": "Grapas Eagle de uso pesado 23/24, caja con 1000 unidades. Capacidad para engrapar hasta 140 hojas. Fabricadas en alambre de acero reforzado. Compatibles con engrapadoras de uso pesado.",
+    "precio": 5.97,
+    "antes": 19.9,
+    "descuento": 0.7,
+    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Grapas/Grapas-Eagle-de-uso-pesado-23-24%2C-caja-con-1000-unidades-Capacidad-para-engrapar-hasta-140-hojas-Fabricadas-en-alambre-de-acero-reforzado-Compatibles-con-engrapadoras-de-uso-pesado-/p/1209000187"
   },
   {
     "tienda": "Cemaco",
@@ -470,6 +486,22 @@
     "antes": 39.99,
     "descuento": 0.75,
     "url": "https://www.cemaco.com/tubo-halogeno-de-118-mm-y-500-w-westinghouse-134102/p"
+  },
+  {
+    "tienda": "Walmart GT",
+    "nombre": "Foco LED universal para faro de motocicleta, luz blanca brillante (alta y baja), con disipador de calor y driver estabilizador",
+    "precio": 84.0,
+    "antes": 290.0,
+    "descuento": 0.71,
+    "url": "https://www.walmart.com.gt/foco-led-universal-para-faro-de-motocicleta-luz-blanca-brillant-122856/p"
+  },
+  {
+    "tienda": "Simán",
+    "nombre": "Smartwatch Honor Choice 42mm",
+    "precio": 149.0,
+    "antes": 699.0,
+    "descuento": 0.787,
+    "url": "https://gt.siman.com/reloj-choice-negro-104681636/p"
   },
   {
     "tienda": "EPA",
@@ -1848,12 +1880,28 @@
     "url": "https://gt.epaenlinea.com/juguete-para-masticadores-intensos-palo-de-goma-30-cm.html"
   },
   {
-    "tienda": "Simán",
-    "nombre": "Smartwatch Honor Choice 42mm",
-    "precio": 149.0,
-    "antes": 699.0,
-    "descuento": 0.787,
-    "url": "https://gt.siman.com/reloj-choice-negro-104681636/p"
+    "tienda": "Max",
+    "nombre": "Caja Educativa Colores Estimulación Temprana Encjae",
+    "precio": 99.0,
+    "antes": 335.0,
+    "descuento": 0.704,
+    "url": "https://www.max.com.gt/caja-educativa-colores-estimulacion-temprana-encjae-fa7363e6"
+  },
+  {
+    "tienda": "Max",
+    "nombre": "Mueble de cocina color nogal con lavatrastos negro",
+    "precio": 1199.0,
+    "antes": 4499.0,
+    "descuento": 0.733,
+    "url": "https://www.max.com.gt/mueble-de-cocina-color-nogal-con-lavatrastos-negro-7ee0ad87"
+  },
+  {
+    "tienda": "Max",
+    "nombre": "Mueble de cocina color blanco con lavatrastos gris",
+    "precio": 1199.0,
+    "antes": 4499.0,
+    "descuento": 0.733,
+    "url": "https://www.max.com.gt/mueble-de-cocina-color-blanco-con-lavatrastos-gris-abcd9d02"
   },
   {
     "tienda": "Tecnofácil",
@@ -1881,66 +1929,10 @@
   },
   {
     "tienda": "Novex",
-    "nombre": "Cuerpo de bronce para pistola",
-    "precio": 2.39,
-    "antes": 8.0,
-    "descuento": 0.701,
-    "url": "https://www.novex.com.gt/producto/112510/Cuerpo-de-bronce-para-pistola.html"
-  },
-  {
-    "tienda": "Novex",
-    "nombre": "Difusor de gas",
-    "precio": 3.69,
-    "antes": 17.0,
-    "descuento": 0.783,
-    "url": "https://www.novex.com.gt/producto/168817/Difusor-de-gas.html"
-  },
-  {
-    "tienda": "Novex",
-    "nombre": "Liner con posicionador spool gun",
-    "precio": 72.89,
-    "antes": 245.0,
-    "descuento": 0.702,
-    "url": "https://www.novex.com.gt/producto/435737/Liner-con-posicionador-spool-gun.html"
-  },
-  {
-    "tienda": "Novex",
-    "nombre": "Electrodo de tungsteno 1.6 x 150 mm 2% torio",
-    "precio": 26.79,
-    "antes": 90.0,
-    "descuento": 0.702,
-    "url": "https://www.novex.com.gt/producto/150652/Electrodo-de-tungsteno-16-x-150-mm-2--torio.html"
-  },
-  {
-    "tienda": "Novex",
-    "nombre": "Electrodo de tungsteno 2 x 150 mm 2% torio",
-    "precio": 39.59,
-    "antes": 135.0,
-    "descuento": 0.707,
-    "url": "https://www.novex.com.gt/producto/150653/Electrodo-de-tungsteno-2-x-150-mm-2--torio.html"
-  },
-  {
-    "tienda": "Novex",
-    "nombre": "Electrodo de tungsteno 2.4 x 150 mm 2% torio",
-    "precio": 52.99,
-    "antes": 179.0,
-    "descuento": 0.704,
-    "url": "https://www.novex.com.gt/producto/150654/Electrodo-de-tungsteno-24-x-150-mm-2--torio.html"
-  },
-  {
-    "tienda": "Novex",
-    "nombre": "Electrodo para hierro dulce 3/32 pulgada x 48.06 cm",
-    "precio": 4.99,
-    "antes": 17.0,
-    "descuento": 0.706,
-    "url": "https://www.novex.com.gt/producto/66462/Electrodo-para-hierro-dulce-3|32-pulgada-x-4806-cm.html"
-  },
-  {
-    "tienda": "Novex",
-    "nombre": "Electrodo para acero 1/8 pulgada",
-    "precio": 26.29,
-    "antes": 100.0,
-    "descuento": 0.737,
-    "url": "https://www.novex.com.gt/producto/25267/Electrodo-para-acero-1|8-pulgada.html"
+    "nombre": "Llave combinada 9 mm",
+    "precio": 12.89,
+    "antes": 46.0,
+    "descuento": 0.72,
+    "url": "https://www.novex.com.gt/producto/410639/Llave-combinada-9-mm.html"
   }
 ]
