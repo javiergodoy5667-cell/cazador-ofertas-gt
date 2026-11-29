@@ -161,14 +161,6 @@
   },
   {
     "tienda": "Office Depot",
-    "nombre": "PROYECTOR SPECTRA J03",
-    "precio": 399.75,
-    "antes": 1599.0,
-    "descuento": 0.75,
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Proyectores-y-accesorios/PROYECTOR-SPECTRA-J03/p/1308000066"
-  },
-  {
-    "tienda": "Office Depot",
     "nombre": "AUDIFONOS REDRAGON GAMING LAMIA BLANCO H320W-RGB",
     "precio": 99.75,
     "antes": 399.0,
@@ -249,30 +241,6 @@
   },
   {
     "tienda": "Office Depot",
-    "nombre": "SET CAVALIER BOTELLA MAS",
-    "precio": 24.0,
-    "antes": 96.0,
-    "descuento": 0.75,
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Paquetes-escolares-y-sets/SET-CAVALIER-BOTELLA-MAS/p/1218000437"
-  },
-  {
-    "tienda": "Office Depot",
-    "nombre": "SET CAVALIER ASTRONAUTA PARA",
-    "precio": 26.0,
-    "antes": 104.0,
-    "descuento": 0.75,
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Paquetes-escolares-y-sets/SET-CAVALIER-ASTRONAUTA-PARA/p/1218000439"
-  },
-  {
-    "tienda": "Office Depot",
-    "nombre": "STATIONERY CAVALIER KIDS SET",
-    "precio": 19.75,
-    "antes": 79.0,
-    "descuento": 0.75,
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Paquetes-escolares-y-sets/STATIONERY-CAVALIER-KIDS-SET/p/1218000438"
-  },
-  {
-    "tienda": "Office Depot",
     "nombre": "Banderitas adhesivas marca Office Depot para senalar, clasificar y organizar documentos, libros y apuntes. Reposicionables, no danan el papel y resaltan informacion clave. Ideales para estudio, oficin",
     "precio": 6.72,
     "antes": 26.9,
@@ -310,6 +278,14 @@
     "antes": 79.9,
     "descuento": 0.7,
     "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Goma-Blanca/Goma-liquida-marca-Elmer-s-de-uso-escolar-y-multiproposito-Pega-papel%2C-carton-y-foamy-con-secado-transparente-Formula-lavable%2C-segura-para-ninos-y-de-aplicacion-controlada-/p/1213000260"
+  },
+  {
+    "tienda": "Office Depot",
+    "nombre": "Cinta de senalizacion marca tesa de alta visibilidad. Demarca areas, pasillos y zonas de riesgo en piso, paredes o equipos. Adhesion fuerte y colores brillantes para ambientes industriales y comercial",
+    "precio": 59.7,
+    "antes": 199.0,
+    "descuento": 0.7,
+    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Masking-tape/Cinta-de-senalizacion-marca-tesa-de-alta-visibilidad-Demarca-areas%2C-pasillos-y-zonas-de-riesgo-en-piso%2C-paredes-o-equipos-Adhesion-fuerte-y-colores-brillantes-para-ambientes-industriales-y-comercial/p/1213000587"
   },
   {
     "tienda": "Office Depot",
@@ -1880,30 +1856,6 @@
     "url": "https://gt.epaenlinea.com/juguete-para-masticadores-intensos-palo-de-goma-30-cm.html"
   },
   {
-    "tienda": "Max",
-    "nombre": "Caja Educativa Colores Estimulación Temprana Encjae",
-    "precio": 99.0,
-    "antes": 335.0,
-    "descuento": 0.704,
-    "url": "https://www.max.com.gt/caja-educativa-colores-estimulacion-temprana-encjae-fa7363e6"
-  },
-  {
-    "tienda": "Max",
-    "nombre": "Mueble de cocina color nogal con lavatrastos negro",
-    "precio": 1199.0,
-    "antes": 4499.0,
-    "descuento": 0.733,
-    "url": "https://www.max.com.gt/mueble-de-cocina-color-nogal-con-lavatrastos-negro-7ee0ad87"
-  },
-  {
-    "tienda": "Max",
-    "nombre": "Mueble de cocina color blanco con lavatrastos gris",
-    "precio": 1199.0,
-    "antes": 4499.0,
-    "descuento": 0.733,
-    "url": "https://www.max.com.gt/mueble-de-cocina-color-blanco-con-lavatrastos-gris-abcd9d02"
-  },
-  {
     "tienda": "Tecnofácil",
     "nombre": "Samsung A07, 4GB + 128GB, Operador Tigo (Negro)",
     "precio": 1099.0,
@@ -1928,11 +1880,11 @@
     "url": "https://www.tecnofacil.com.gt/mueble-de-cocina-color-blanco-con-lavatrastos-gris-abcd9d02"
   },
   {
-    "tienda": "Novex",
-    "nombre": "Llave combinada 9 mm",
-    "precio": 12.89,
-    "antes": 46.0,
-    "descuento": 0.72,
-    "url": "https://www.novex.com.gt/producto/410639/Llave-combinada-9-mm.html"
+    "tienda": "Max",
+    "nombre": "Caja Educativa Colores Estimulación Temprana Encjae",
+    "precio": 99.0,
+    "antes": 335.0,
+    "descuento": 0.704,
+    "url": "https://www.max.com.gt/caja-educativa-colores-estimulacion-temprana-encjae-fa7363e6"
   }
 ]
