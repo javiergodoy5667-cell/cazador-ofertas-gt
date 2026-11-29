@@ -1,96 +1,96 @@
 {
-  "ultima_corrida": "2026-11-28T20:57:24-06:00",
-  "duracion_seg": 427.3,
-  "productos_leidos": 45438,
-  "dias_historial": 33,
+  "ultima_corrida": "2026-11-29T05:39:50-06:00",
+  "duracion_seg": 454.0,
+  "productos_leidos": 46071,
+  "dias_historial": 34,
   "con_ean": {
-    "Elektra GT": 727,
-    "Cemaco": 2790,
+    "Elektra GT": 725,
     "La Torre": 5692,
-    "Walmart GT": 5928,
+    "Walmart GT": 5949,
+    "Cemaco": 2789,
     "Simán": 2334,
-    "Max": 1044,
-    "Tecnofácil": 955
+    "Tecnofácil": 952,
+    "Max": 1050
   },
   "reporte_tiendas": {
     "Click": {
-      "productos": 1574,
+      "productos": 1557,
       "con_ean": 0,
       "dias_historial": 32
+    },
+    "Elektra GT": {
+      "productos": 1029,
+      "con_ean": 725,
+      "dias_historial": 33
     },
     "La Curacao": {
       "productos": 267,
       "con_ean": 0,
-      "dias_historial": 33
-    },
-    "Elektra GT": {
-      "productos": 1032,
-      "con_ean": 727,
-      "dias_historial": 33
+      "dias_historial": 34
     },
     "Office Depot": {
-      "productos": 3423,
+      "productos": 3494,
       "con_ean": 0,
       "dias_historial": 31
-    },
-    "Cemaco": {
-      "productos": 5878,
-      "con_ean": 2790,
-      "dias_historial": 33
-    },
-    "La Torre": {
-      "productos": 6017,
-      "con_ean": 5692,
-      "dias_historial": 32
     },
     "El Gallo más Gallo": {
       "productos": 56,
       "con_ean": 0,
       "dias_historial": 31
     },
-    "Walmart GT": {
-      "productos": 5928,
-      "con_ean": 5928,
-      "dias_historial": 33
-    },
-    "PriceSmart": {
-      "productos": 516,
-      "con_ean": 0,
+    "La Torre": {
+      "productos": 6017,
+      "con_ean": 5692,
       "dias_historial": 32
     },
+    "Walmart GT": {
+      "productos": 5949,
+      "con_ean": 5949,
+      "dias_historial": 34
+    },
+    "Cemaco": {
+      "productos": 5877,
+      "con_ean": 2789,
+      "dias_historial": 33
+    },
     "EPA": {
-      "productos": 9520,
+      "productos": 9518,
       "con_ean": 0,
       "dias_historial": 32
     },
     "Simán": {
-      "productos": 5811,
+      "productos": 5814,
       "con_ean": 2334,
-      "dias_historial": 33
+      "dias_historial": 34
     },
     "Intelaf": {
-      "productos": 174,
+      "productos": 175,
       "con_ean": 0,
       "dias_historial": 31
     },
-    "Novex": {
-      "productos": 93,
+    "PriceSmart": {
+      "productos": 911,
       "con_ean": 0,
-      "dias_historial": 32
-    },
-    "Max": {
-      "productos": 2568,
-      "con_ean": 1044,
-      "dias_historial": 32
+      "dias_historial": 33
     },
     "Tecnofácil": {
-      "productos": 2581,
-      "con_ean": 955,
-      "dias_historial": 32
+      "productos": 2571,
+      "con_ean": 952,
+      "dias_historial": 33
+    },
+    "Max": {
+      "productos": 2745,
+      "con_ean": 1050,
+      "dias_historial": 33
+    },
+    "Novex": {
+      "productos": 91,
+      "con_ean": 0,
+      "dias_historial": 33
     }
   },
-  "coincidencias": 3901,
-  "antes_inflado": 1262,
+  "coincidencias": 3790,
+  "antes_inflado": 1146,
   "inflado_ejemplos": [
     {
       "nombre": "Ventilador de Pared Navia M018P",
@@ -125,79 +125,79 @@
       "url": "https://www.elektra.com.gt/juego-de-sarten-picca-de-3-piezas-pi003ssmu-c-10004534/p"
     },
     {
-      "nombre": "Minicomponente Vertical LG, RNC9, Woofer Dual para Graves, S",
+      "nombre": "Bocina Portátil LG Stage 301",
       "tienda": "Elektra GT",
-      "antes": 4299.0,
-      "precio": 2695.0,
-      "max_otro": 2697.0,
-      "url": "https://www.elektra.com.gt/minicomponente-vertical-lg-rnc9-5004423/p"
+      "antes": 2299.0,
+      "precio": 1795.0,
+      "max_otro": 1596.0,
+      "url": "https://www.elektra.com.gt/bocina-portatil-lg-stage-301-5004933/p"
     }
   ],
   "ofertas_por_nivel": {
-    "muy_buena": 444,
-    "loca": 12,
-    "buena": 170,
-    "agotado": 19
+    "loca": 14,
+    "muy_buena": 381,
+    "buena": 133,
+    "agotado": 12
   },
   "fuentes": {
     "recolectores.click": {
-      "productos": 1762,
+      "productos": 1745,
+      "estado": "OK"
+    },
+    "recolectores.elektra": {
+      "productos": 1093,
       "estado": "OK"
     },
     "recolectores.lacuracao": {
       "productos": 285,
       "estado": "OK"
     },
-    "recolectores.elektra": {
-      "productos": 1096,
-      "estado": "OK"
-    },
     "recolectores.officedepot": {
-      "productos": 3681,
-      "estado": "OK"
-    },
-    "recolectores.cemaco": {
-      "productos": 6027,
-      "estado": "OK"
-    },
-    "recolectores.la_torre": {
-      "productos": 6038,
+      "productos": 3748,
       "estado": "OK"
     },
     "recolectores.elgallo": {
       "productos": 61,
       "estado": "OK"
     },
-    "recolectores.walmart": {
-      "productos": 6006,
+    "recolectores.la_torre": {
+      "productos": 6038,
       "estado": "OK"
     },
-    "recolectores.pricesmart": {
-      "productos": 541,
+    "recolectores.walmart": {
+      "productos": 6028,
+      "estado": "OK"
+    },
+    "recolectores.cemaco": {
+      "productos": 6026,
       "estado": "OK"
     },
     "recolectores.epa": {
-      "productos": 9835,
+      "productos": 9833,
       "estado": "OK"
     },
     "recolectores.siman": {
-      "productos": 6012,
+      "productos": 6014,
       "estado": "OK"
     },
     "recolectores.intelaf": {
-      "productos": 238,
+      "productos": 239,
       "estado": "OK"
     },
-    "recolectores.novex": {
-      "productos": 97,
-      "estado": "OK"
-    },
-    "recolectores.max_gt": {
-      "productos": 2728,
+    "recolectores.pricesmart": {
+      "productos": 932,
       "estado": "OK"
     },
     "recolectores.tecnofacil": {
-      "productos": 2726,
+      "productos": 2747,
+      "estado": "OK"
+    },
+    "recolectores.max_gt": {
+      "productos": 2911,
+      "estado": "OK"
+    },
+    "recolectores.novex": {
+      "productos": 92,
       "estado": "OK"
     }
   },
