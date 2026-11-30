@@ -1,51 +1,11 @@
 [
   {
-    "tienda": "Click",
-    "nombre": "PORTA LLAVES S-BINER KRG2-11-R3",
-    "precio": 9.0,
-    "antes": 35.0,
-    "descuento": 0.743,
-    "url": "https://www.click.gt/products/porta-llaves-s-biner-krg2-11-r3"
-  },
-  {
-    "tienda": "Click",
-    "nombre": "JUEGO DE TECLAS GPBT - PASTEL",
-    "precio": 49.0,
-    "antes": 399.0,
-    "descuento": 0.877,
-    "url": "https://www.click.gt/products/juego-de-teclas-gpbt-pastel"
-  },
-  {
-    "tienda": "Click",
-    "nombre": "JUEGO DE TECLAS GPBT - NEBULA",
-    "precio": 49.0,
-    "antes": 399.0,
-    "descuento": 0.877,
-    "url": "https://www.click.gt/products/juego-de-teclas-gpbt-nebula"
-  },
-  {
-    "tienda": "Click",
-    "nombre": "JUEGO DE TECLAS AURA V2 - PINK",
-    "precio": 49.0,
-    "antes": 299.0,
-    "descuento": 0.836,
-    "url": "https://www.click.gt/products/juego-de-teclas-aura-v2-pink"
-  },
-  {
-    "tienda": "Click",
-    "nombre": "BASE PARA TECLADO PERSONALIZADO FULL  GMMK-RGB-ISO",
-    "precio": 49.0,
-    "antes": 649.0,
-    "descuento": 0.924,
-    "url": "https://www.click.gt/products/base-para-teclado-personalizado-full-gmmk-rgb-iso"
-  },
-  {
     "tienda": "Elektra GT",
-    "nombre": "Teclado y Mouse Dell KM300C-LTN Alámbricos USB para Computadora Color Negro",
-    "precio": 149.0,
-    "antes": 749.0,
-    "descuento": 0.801,
-    "url": "https://www.elektra.com.gt/teclado-y-mouse-dell-km300c-ltn-usb-30004220/p"
+    "nombre": "Regleta Forza 2200W 6 Tomas Universales PS-001G",
+    "precio": 55.0,
+    "antes": 499.0,
+    "descuento": 0.89,
+    "url": "https://www.elektra.com.gt/regleta-forza-6-tomas-ps-001g-30004227/p"
   },
   {
     "tienda": "Elektra GT",
@@ -54,14 +14,6 @@
     "antes": 499.0,
     "descuento": 0.87,
     "url": "https://www.elektra.com.gt/cover-samsung-galaxy-a11-transparente-30004212/p"
-  },
-  {
-    "tienda": "Elektra GT",
-    "nombre": "Regleta Forza 2200W 6 Tomas Universales PS-001G",
-    "precio": 55.0,
-    "antes": 499.0,
-    "descuento": 0.89,
-    "url": "https://www.elektra.com.gt/regleta-forza-6-tomas-ps-001g-30004227/p"
   },
   {
     "tienda": "Elektra GT",
@@ -158,6 +110,14 @@
     "antes": 695.0,
     "descuento": 0.714,
     "url": "https://www.elektra.com.gt/audifonos-bt-klip-knh300bk-negro-30004203/p"
+  },
+  {
+    "tienda": "Office Depot",
+    "nombre": "PROYECTOR SPECTRA J03",
+    "precio": 399.75,
+    "antes": 1599.0,
+    "descuento": 0.75,
+    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Proyectores-y-accesorios/PROYECTOR-SPECTRA-J03/p/1308000066"
   },
   {
     "tienda": "Office Depot",
@@ -321,14 +281,6 @@
   },
   {
     "tienda": "Cemaco",
-    "nombre": "Filtro Seco/Húmedo para Aspiradora",
-    "precio": 11.99,
-    "antes": 59.99,
-    "descuento": 0.8,
-    "url": "https://www.cemaco.com/filtro-secohumedo-para-aspiradora-stanley-807584/p"
-  },
-  {
-    "tienda": "Cemaco",
     "nombre": "Filtro de Espuma 2.5 Gal",
     "precio": 15.0,
     "antes": 69.99,
@@ -337,19 +289,11 @@
   },
   {
     "tienda": "Cemaco",
-    "nombre": "Filtro de Aceite para Motor Tipo Cartucho CH10358",
-    "precio": 22.99,
-    "antes": 79.99,
-    "descuento": 0.713,
-    "url": "https://www.cemaco.com/filtro-de-aceite-p980-luber-finer-999906/p"
-  },
-  {
-    "tienda": "Cemaco",
-    "nombre": "Set de 5 Tuercas de Seguridad Hexagonales para Llanta",
-    "precio": 24.99,
-    "antes": 89.99,
-    "descuento": 0.722,
-    "url": "https://www.cemaco.com/set-de-tuercas-de-seguridad-hexagonales-para-llanta-5-pzas-ig-tuning-1119843/p"
+    "nombre": "Filtro Seco/Húmedo para Aspiradora",
+    "precio": 11.99,
+    "antes": 59.99,
+    "descuento": 0.8,
+    "url": "https://www.cemaco.com/filtro-secohumedo-para-aspiradora-stanley-807584/p"
   },
   {
     "tienda": "Cemaco",
@@ -361,11 +305,27 @@
   },
   {
     "tienda": "Cemaco",
+    "nombre": "Filtro de Aceite para Motor Tipo Cartucho CH10358",
+    "precio": 22.99,
+    "antes": 79.99,
+    "descuento": 0.713,
+    "url": "https://www.cemaco.com/filtro-de-aceite-p980-luber-finer-999906/p"
+  },
+  {
+    "tienda": "Cemaco",
     "nombre": "Aromatizante para Auto Tipo Camisola Mundial Presentación Surtida",
     "precio": 0.99,
     "antes": 9.99,
     "descuento": 0.901,
     "url": "https://www.cemaco.com/aromatizante-para-auto-tipo-camisola-mundial-presentacion-surtida-1207242/p"
+  },
+  {
+    "tienda": "Cemaco",
+    "nombre": "Set de 5 Tuercas de Seguridad Hexagonales para Llanta",
+    "precio": 24.99,
+    "antes": 89.99,
+    "descuento": 0.722,
+    "url": "https://www.cemaco.com/set-de-tuercas-de-seguridad-hexagonales-para-llanta-5-pzas-ig-tuning-1119843/p"
   },
   {
     "tienda": "Cemaco",
