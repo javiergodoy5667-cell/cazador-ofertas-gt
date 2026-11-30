@@ -1,32 +1,32 @@
 {
-  "ultima_corrida": "2026-11-29T19:58:53-06:00",
-  "duracion_seg": 430.7,
-  "productos_leidos": 43447,
-  "dias_historial": 34,
+  "ultima_corrida": "2026-11-30T05:14:09-06:00",
+  "duracion_seg": 461.3,
+  "productos_leidos": 44295,
+  "dias_historial": 35,
   "con_ean": {
-    "Elektra GT": 718,
-    "La Torre": 5667,
-    "Cemaco": 2783,
-    "Walmart GT": 5958,
-    "Simán": 2336,
-    "Tecnofácil": 884,
-    "Max": 1148
+    "Elektra GT": 717,
+    "La Torre": 5695,
+    "Cemaco": 2782,
+    "Walmart GT": 5941,
+    "Simán": 2339,
+    "Max": 1050,
+    "Tecnofácil": 935
   },
   "reporte_tiendas": {
     "Elektra GT": {
-      "productos": 1022,
-      "con_ean": 718,
-      "dias_historial": 34
-    },
-    "Office Depot": {
-      "productos": 3533,
-      "con_ean": 0,
-      "dias_historial": 31
+      "productos": 1019,
+      "con_ean": 717,
+      "dias_historial": 35
     },
     "La Curacao": {
-      "productos": 267,
+      "productos": 270,
       "con_ean": 0,
-      "dias_historial": 34
+      "dias_historial": 35
+    },
+    "Office Depot": {
+      "productos": 3537,
+      "con_ean": 0,
+      "dias_historial": 31
     },
     "El Gallo más Gallo": {
       "productos": 56,
@@ -34,58 +34,58 @@
       "dias_historial": 31
     },
     "La Torre": {
-      "productos": 5987,
-      "con_ean": 5667,
-      "dias_historial": 34
+      "productos": 6019,
+      "con_ean": 5695,
+      "dias_historial": 35
     },
     "Cemaco": {
-      "productos": 5856,
-      "con_ean": 2783,
-      "dias_historial": 34
-    },
-    "PriceSmart": {
-      "productos": 337,
-      "con_ean": 0,
-      "dias_historial": 33
+      "productos": 5855,
+      "con_ean": 2782,
+      "dias_historial": 35
     },
     "Walmart GT": {
-      "productos": 5958,
-      "con_ean": 5958,
-      "dias_historial": 34
+      "productos": 5941,
+      "con_ean": 5941,
+      "dias_historial": 35
     },
     "Simán": {
-      "productos": 5794,
-      "con_ean": 2336,
-      "dias_historial": 34
+      "productos": 5821,
+      "con_ean": 2339,
+      "dias_historial": 35
     },
     "EPA": {
-      "productos": 9520,
+      "productos": 9517,
       "con_ean": 0,
       "dias_historial": 33
     },
     "Intelaf": {
-      "productos": 175,
+      "productos": 174,
       "con_ean": 0,
       "dias_historial": 31
     },
-    "Tecnofácil": {
-      "productos": 2042,
-      "con_ean": 884,
-      "dias_historial": 33
+    "PriceSmart": {
+      "productos": 915,
+      "con_ean": 0,
+      "dias_historial": 34
     },
     "Max": {
-      "productos": 2836,
-      "con_ean": 1148,
-      "dias_historial": 33
+      "productos": 2636,
+      "con_ean": 1050,
+      "dias_historial": 34
+    },
+    "Tecnofácil": {
+      "productos": 2444,
+      "con_ean": 935,
+      "dias_historial": 34
     },
     "Novex": {
-      "productos": 64,
+      "productos": 91,
       "con_ean": 0,
       "dias_historial": 33
     }
   },
-  "coincidencias": 3943,
-  "antes_inflado": 1280,
+  "coincidencias": 3886,
+  "antes_inflado": 1224,
   "inflado_ejemplos": [
     {
       "nombre": "Ventilador de Pared Navia M018P",
@@ -116,7 +116,7 @@
       "tienda": "Elektra GT",
       "antes": 499.0,
       "precio": 339.0,
-      "max_otro": 299.99,
+      "max_otro": 249.99,
       "url": "https://www.elektra.com.gt/juego-de-sarten-picca-de-3-piezas-pi003ssmu-c-10004534/p"
     },
     {
@@ -129,10 +129,10 @@
     }
   ],
   "ofertas_por_nivel": {
-    "loca": 17,
-    "muy_buena": 486,
-    "buena": 53,
-    "agotado": 12
+    "muy_buena": 558,
+    "loca": 8,
+    "buena": 28,
+    "agotado": 3
   },
   "fuentes": {
     "recolectores.click": {
@@ -140,15 +140,15 @@
       "estado": "ROTA"
     },
     "recolectores.elektra": {
-      "productos": 1086,
-      "estado": "OK"
-    },
-    "recolectores.officedepot": {
-      "productos": 3793,
+      "productos": 1083,
       "estado": "OK"
     },
     "recolectores.lacuracao": {
-      "productos": 286,
+      "productos": 288,
+      "estado": "OK"
+    },
+    "recolectores.officedepot": {
+      "productos": 3789,
       "estado": "OK"
     },
     "recolectores.elgallo": {
@@ -156,43 +156,43 @@
       "estado": "OK"
     },
     "recolectores.la_torre": {
-      "productos": 6007,
+      "productos": 6038,
       "estado": "OK"
     },
     "recolectores.cemaco": {
       "productos": 6003,
       "estado": "OK"
     },
-    "recolectores.pricesmart": {
-      "productos": 351,
-      "estado": "OK"
-    },
     "recolectores.walmart": {
-      "productos": 6037,
+      "productos": 6020,
       "estado": "OK"
     },
     "recolectores.siman": {
-      "productos": 6000,
+      "productos": 6024,
       "estado": "OK"
     },
     "recolectores.epa": {
-      "productos": 9835,
+      "productos": 9832,
       "estado": "OK"
     },
     "recolectores.intelaf": {
-      "productos": 239,
+      "productos": 238,
       "estado": "OK"
     },
-    "recolectores.tecnofacil": {
-      "productos": 2178,
+    "recolectores.pricesmart": {
+      "productos": 936,
       "estado": "OK"
     },
     "recolectores.max_gt": {
-      "productos": 3011,
+      "productos": 2793,
+      "estado": "OK"
+    },
+    "recolectores.tecnofacil": {
+      "productos": 2613,
       "estado": "OK"
     },
     "recolectores.novex": {
-      "productos": 81,
+      "productos": 92,
       "estado": "OK"
     }
   },
