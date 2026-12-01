@@ -1,96 +1,96 @@
 {
-  "ultima_corrida": "2026-11-30T19:15:01-06:00",
-  "duracion_seg": 434.9,
-  "productos_leidos": 43582,
-  "dias_historial": 35,
+  "ultima_corrida": "2026-12-01T12:52:24-06:00",
+  "duracion_seg": 427.7,
+  "productos_leidos": 44772,
+  "dias_historial": 36,
   "con_ean": {
-    "Elektra GT": 724,
-    "Cemaco": 2785,
+    "Elektra GT": 719,
     "La Torre": 5695,
-    "Walmart GT": 5946,
-    "Simán": 2331,
-    "Tecnofácil": 880,
-    "Max": 1147
+    "Walmart GT": 5925,
+    "Cemaco": 2785,
+    "Simán": 2334,
+    "Tecnofácil": 940,
+    "Max": 1033
   },
   "reporte_tiendas": {
     "Click": {
-      "productos": 1522,
+      "productos": 1497,
       "con_ean": 0,
-      "dias_historial": 34
+      "dias_historial": 35
     },
     "Elektra GT": {
-      "productos": 1037,
-      "con_ean": 724,
-      "dias_historial": 35
+      "productos": 1023,
+      "con_ean": 719,
+      "dias_historial": 36
     },
     "Office Depot": {
-      "productos": 3406,
-      "con_ean": 0,
-      "dias_historial": 34
-    },
-    "La Curacao": {
-      "productos": 272,
+      "productos": 3550,
       "con_ean": 0,
       "dias_historial": 35
+    },
+    "La Curacao": {
+      "productos": 198,
+      "con_ean": 0,
+      "dias_historial": 36
     },
     "El Gallo más Gallo": {
       "productos": 56,
       "con_ean": 0,
-      "dias_historial": 34
-    },
-    "Cemaco": {
-      "productos": 5893,
-      "con_ean": 2785,
       "dias_historial": 35
     },
     "La Torre": {
       "productos": 6019,
       "con_ean": 5695,
-      "dias_historial": 35
+      "dias_historial": 36
     },
     "Walmart GT": {
-      "productos": 5946,
-      "con_ean": 5946,
-      "dias_historial": 35
+      "productos": 5925,
+      "con_ean": 5925,
+      "dias_historial": 36
+    },
+    "Cemaco": {
+      "productos": 5894,
+      "con_ean": 2785,
+      "dias_historial": 36
     },
     "PriceSmart": {
-      "productos": 339,
+      "productos": 382,
       "con_ean": 0,
-      "dias_historial": 34
-    },
-    "Simán": {
-      "productos": 5809,
-      "con_ean": 2331,
       "dias_historial": 35
     },
+    "Simán": {
+      "productos": 5848,
+      "con_ean": 2334,
+      "dias_historial": 36
+    },
     "EPA": {
-      "productos": 8601,
+      "productos": 8999,
       "con_ean": 0,
-      "dias_historial": 34
+      "dias_historial": 35
     },
     "Intelaf": {
-      "productos": 174,
+      "productos": 146,
       "con_ean": 0,
-      "dias_historial": 31
+      "dias_historial": 36
     },
     "Tecnofácil": {
-      "productos": 1993,
-      "con_ean": 880,
+      "productos": 2446,
+      "con_ean": 940,
+      "dias_historial": 35
+    },
+    "Novex": {
+      "productos": 110,
+      "con_ean": 0,
       "dias_historial": 34
     },
     "Max": {
-      "productos": 2451,
-      "con_ean": 1147,
-      "dias_historial": 34
-    },
-    "Novex": {
-      "productos": 64,
-      "con_ean": 0,
-      "dias_historial": 34
+      "productos": 2679,
+      "con_ean": 1033,
+      "dias_historial": 35
     }
   },
-  "coincidencias": 3974,
-  "antes_inflado": 1301,
+  "coincidencias": 3940,
+  "antes_inflado": 1278,
   "inflado_ejemplos": [
     {
       "nombre": "Ventilador de Pared Navia M018P",
@@ -134,35 +134,31 @@
     }
   ],
   "ofertas_por_nivel": {
+    "loca": 7,
     "error": 1,
-    "muy_buena": 616,
-    "loca": 8,
+    "muy_buena": 395,
     "buena": 16,
-    "agotado": 119
+    "agotado": 19
   },
   "fuentes": {
     "recolectores.click": {
-      "productos": 1709,
+      "productos": 1681,
       "estado": "OK"
     },
     "recolectores.elektra": {
-      "productos": 1102,
+      "productos": 1086,
       "estado": "OK"
     },
     "recolectores.officedepot": {
-      "productos": 3638,
+      "productos": 3813,
       "estado": "OK"
     },
     "recolectores.lacuracao": {
-      "productos": 289,
+      "productos": 208,
       "estado": "OK"
     },
     "recolectores.elgallo": {
       "productos": 61,
-      "estado": "OK"
-    },
-    "recolectores.cemaco": {
-      "productos": 6044,
       "estado": "OK"
     },
     "recolectores.la_torre": {
@@ -170,35 +166,39 @@
       "estado": "OK"
     },
     "recolectores.walmart": {
-      "productos": 6025,
+      "productos": 6003,
+      "estado": "OK"
+    },
+    "recolectores.cemaco": {
+      "productos": 6047,
       "estado": "OK"
     },
     "recolectores.pricesmart": {
-      "productos": 353,
+      "productos": 398,
       "estado": "OK"
     },
     "recolectores.siman": {
-      "productos": 6018,
+      "productos": 6043,
       "estado": "OK"
     },
     "recolectores.epa": {
-      "productos": 8897,
+      "productos": 9297,
       "estado": "OK"
     },
     "recolectores.intelaf": {
-      "productos": 238,
+      "productos": 194,
       "estado": "OK"
     },
     "recolectores.tecnofacil": {
-      "productos": 2123,
-      "estado": "OK"
-    },
-    "recolectores.max_gt": {
-      "productos": 2612,
+      "productos": 2618,
       "estado": "OK"
     },
     "recolectores.novex": {
-      "productos": 81,
+      "productos": 110,
+      "estado": "OK"
+    },
+    "recolectores.max_gt": {
+      "productos": 2836,
       "estado": "OK"
     }
   },
