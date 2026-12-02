@@ -1,96 +1,91 @@
 {
-  "ultima_corrida": "2026-12-01T19:04:06-06:00",
-  "duracion_seg": 427.9,
-  "productos_leidos": 45581,
-  "dias_historial": 36,
+  "ultima_corrida": "2026-12-02T09:35:28-06:00",
+  "duracion_seg": 432.4,
+  "productos_leidos": 44146,
+  "dias_historial": 37,
   "con_ean": {
-    "Elektra GT": 719,
-    "La Torre": 5697,
-    "Walmart GT": 5927,
-    "Cemaco": 2781,
-    "Simán": 2333,
-    "Tecnofácil": 984,
-    "Max": 1028
+    "Elektra GT": 736,
+    "Cemaco": 2785,
+    "La Torre": 5660,
+    "Walmart GT": 5950,
+    "Simán": 2329,
+    "Max": 1074,
+    "Tecnofácil": 989
   },
   "reporte_tiendas": {
-    "Click": {
-      "productos": 1492,
-      "con_ean": 0,
-      "dias_historial": 35
-    },
     "Elektra GT": {
-      "productos": 1020,
-      "con_ean": 719,
-      "dias_historial": 36
+      "productos": 1049,
+      "con_ean": 736,
+      "dias_historial": 37
     },
     "Office Depot": {
-      "productos": 3521,
+      "productos": 3536,
       "con_ean": 0,
-      "dias_historial": 35
+      "dias_historial": 36
     },
     "La Curacao": {
       "productos": 274,
       "con_ean": 0,
-      "dias_historial": 36
+      "dias_historial": 37
+    },
+    "Cemaco": {
+      "productos": 5888,
+      "con_ean": 2785,
+      "dias_historial": 37
     },
     "La Torre": {
-      "productos": 6020,
-      "con_ean": 5697,
-      "dias_historial": 36
+      "productos": 5984,
+      "con_ean": 5660,
+      "dias_historial": 37
     },
     "Walmart GT": {
-      "productos": 5927,
-      "con_ean": 5927,
-      "dias_historial": 36
+      "productos": 5950,
+      "con_ean": 5950,
+      "dias_historial": 37
     },
     "El Gallo más Gallo": {
-      "productos": 56,
+      "productos": 57,
       "con_ean": 0,
       "dias_historial": 35
     },
-    "Cemaco": {
-      "productos": 5886,
-      "con_ean": 2781,
+    "Simán": {
+      "productos": 5837,
+      "con_ean": 2329,
+      "dias_historial": 37
+    },
+    "PriceSmart": {
+      "productos": 581,
+      "con_ean": 0,
       "dias_historial": 36
     },
     "EPA": {
       "productos": 8998,
       "con_ean": 0,
-      "dias_historial": 35
-    },
-    "Simán": {
-      "productos": 5843,
-      "con_ean": 2333,
       "dias_historial": 36
     },
     "Intelaf": {
-      "productos": 173,
+      "productos": 174,
       "con_ean": 0,
       "dias_historial": 36
     },
-    "PriceSmart": {
-      "productos": 915,
-      "con_ean": 0,
-      "dias_historial": 35
-    },
-    "Novex": {
-      "productos": 70,
-      "con_ean": 0,
-      "dias_historial": 35
+    "Max": {
+      "productos": 2913,
+      "con_ean": 1074,
+      "dias_historial": 36
     },
     "Tecnofácil": {
-      "productos": 2650,
-      "con_ean": 984,
-      "dias_historial": 35
+      "productos": 2796,
+      "con_ean": 989,
+      "dias_historial": 36
     },
-    "Max": {
-      "productos": 2736,
-      "con_ean": 1028,
-      "dias_historial": 35
+    "Novex": {
+      "productos": 109,
+      "con_ean": 0,
+      "dias_historial": 36
     }
   },
-  "coincidencias": 3938,
-  "antes_inflado": 1276,
+  "coincidencias": 4069,
+  "antes_inflado": 1337,
   "inflado_ejemplos": [
     {
       "nombre": "Ventilador de Pared Navia M018P",
@@ -109,14 +104,6 @@
       "url": "https://www.elektra.com.gt/samsung-galaxy-watch-7-32011506/p"
     },
     {
-      "nombre": "Cáfetera Black&Decker de 12 Tazas CM0916B",
-      "tienda": "Elektra GT",
-      "antes": 399.0,
-      "precio": 269.0,
-      "max_otro": 186.0,
-      "url": "https://www.elektra.com.gt/cafetera-black-and-decker-de-12-tazas-cm0916b-10005782/p"
-    },
-    {
       "nombre": "Set de 3 Sartenes Picca Gravina con Recubrimiento de Mármol ",
       "tienda": "Elektra GT",
       "antes": 499.0,
@@ -128,77 +115,85 @@
       "nombre": "Minicomponente Vertical LG, RNC9, Woofer Dual para Graves, S",
       "tienda": "Elektra GT",
       "antes": 4299.0,
-      "precio": 2695.0,
+      "precio": 2995.0,
       "max_otro": 2697.0,
       "url": "https://www.elektra.com.gt/minicomponente-vertical-lg-rnc9-5004423/p"
+    },
+    {
+      "nombre": "Microondas 0.7 Pies Cúbicos Color Plateado",
+      "tienda": "Cemaco",
+      "antes": 699.99,
+      "precio": 559.99,
+      "max_otro": 556.0,
+      "url": "https://www.cemaco.com/microondas-silver-07-pies-whirlpool-1035042/p"
     }
   ],
   "ofertas_por_nivel": {
-    "loca": 5,
-    "error": 2,
-    "muy_buena": 405,
-    "buena": 16,
-    "agotado": 51
+    "loca": 6,
+    "error": 1,
+    "muy_buena": 427,
+    "buena": 15,
+    "agotado": 20
   },
   "fuentes": {
     "recolectores.click": {
-      "productos": 1675,
-      "estado": "OK"
+      "productos": 0,
+      "estado": "ROTA"
     },
     "recolectores.elektra": {
-      "productos": 1083,
+      "productos": 1113,
       "estado": "OK"
     },
     "recolectores.officedepot": {
-      "productos": 3775,
+      "productos": 3793,
       "estado": "OK"
     },
     "recolectores.lacuracao": {
       "productos": 290,
       "estado": "OK"
     },
+    "recolectores.cemaco": {
+      "productos": 6041,
+      "estado": "OK"
+    },
     "recolectores.la_torre": {
-      "productos": 6042,
+      "productos": 6004,
       "estado": "OK"
     },
     "recolectores.walmart": {
-      "productos": 6005,
+      "productos": 6028,
       "estado": "OK"
     },
     "recolectores.elgallo": {
-      "productos": 61,
+      "productos": 62,
       "estado": "OK"
     },
-    "recolectores.cemaco": {
-      "productos": 6040,
+    "recolectores.siman": {
+      "productos": 6031,
+      "estado": "OK"
+    },
+    "recolectores.pricesmart": {
+      "productos": 601,
       "estado": "OK"
     },
     "recolectores.epa": {
       "productos": 9297,
       "estado": "OK"
     },
-    "recolectores.siman": {
-      "productos": 6038,
-      "estado": "OK"
-    },
     "recolectores.intelaf": {
-      "productos": 237,
-      "estado": "OK"
-    },
-    "recolectores.pricesmart": {
-      "productos": 937,
-      "estado": "OK"
-    },
-    "recolectores.novex": {
-      "productos": 75,
-      "estado": "OK"
-    },
-    "recolectores.tecnofacil": {
-      "productos": 2819,
+      "productos": 238,
       "estado": "OK"
     },
     "recolectores.max_gt": {
-      "productos": 2899,
+      "productos": 3066,
+      "estado": "OK"
+    },
+    "recolectores.tecnofacil": {
+      "productos": 2973,
+      "estado": "OK"
+    },
+    "recolectores.novex": {
+      "productos": 109,
       "estado": "OK"
     }
   },
