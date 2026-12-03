@@ -1,91 +1,91 @@
 {
-  "ultima_corrida": "2026-12-02T09:35:28-06:00",
-  "duracion_seg": 432.4,
-  "productos_leidos": 44146,
-  "dias_historial": 37,
+  "ultima_corrida": "2026-12-03T00:09:54-06:00",
+  "duracion_seg": 435.4,
+  "productos_leidos": 43580,
+  "dias_historial": 38,
   "con_ean": {
     "Elektra GT": 736,
-    "Cemaco": 2785,
-    "La Torre": 5660,
-    "Walmart GT": 5950,
+    "Cemaco": 2780,
+    "La Torre": 5658,
+    "Walmart GT": 5934,
     "Simán": 2329,
-    "Max": 1074,
-    "Tecnofácil": 989
+    "Max": 1066,
+    "Tecnofácil": 934
   },
   "reporte_tiendas": {
     "Elektra GT": {
-      "productos": 1049,
+      "productos": 1046,
       "con_ean": 736,
-      "dias_historial": 37
+      "dias_historial": 38
     },
     "Office Depot": {
-      "productos": 3536,
+      "productos": 3250,
       "con_ean": 0,
-      "dias_historial": 36
+      "dias_historial": 37
     },
     "La Curacao": {
       "productos": 274,
       "con_ean": 0,
-      "dias_historial": 37
+      "dias_historial": 38
     },
     "Cemaco": {
-      "productos": 5888,
-      "con_ean": 2785,
-      "dias_historial": 37
+      "productos": 5897,
+      "con_ean": 2780,
+      "dias_historial": 38
     },
     "La Torre": {
-      "productos": 5984,
-      "con_ean": 5660,
+      "productos": 5983,
+      "con_ean": 5658,
       "dias_historial": 37
     },
     "Walmart GT": {
-      "productos": 5950,
-      "con_ean": 5950,
-      "dias_historial": 37
+      "productos": 5934,
+      "con_ean": 5934,
+      "dias_historial": 38
     },
     "El Gallo más Gallo": {
-      "productos": 57,
+      "productos": 56,
       "con_ean": 0,
-      "dias_historial": 35
-    },
-    "Simán": {
-      "productos": 5837,
-      "con_ean": 2329,
       "dias_historial": 37
     },
-    "PriceSmart": {
-      "productos": 581,
+    "Simán": {
+      "productos": 5810,
+      "con_ean": 2329,
+      "dias_historial": 38
+    },
+    "Intelaf": {
+      "productos": 175,
       "con_ean": 0,
       "dias_historial": 36
     },
     "EPA": {
       "productos": 8998,
       "con_ean": 0,
-      "dias_historial": 36
+      "dias_historial": 37
     },
-    "Intelaf": {
-      "productos": 174,
+    "PriceSmart": {
+      "productos": 782,
       "con_ean": 0,
-      "dias_historial": 36
+      "dias_historial": 37
     },
     "Max": {
-      "productos": 2913,
-      "con_ean": 1074,
-      "dias_historial": 36
+      "productos": 2807,
+      "con_ean": 1066,
+      "dias_historial": 37
     },
     "Tecnofácil": {
-      "productos": 2796,
-      "con_ean": 989,
-      "dias_historial": 36
+      "productos": 2418,
+      "con_ean": 934,
+      "dias_historial": 37
     },
     "Novex": {
-      "productos": 109,
+      "productos": 150,
       "con_ean": 0,
-      "dias_historial": 36
+      "dias_historial": 37
     }
   },
-  "coincidencias": 4069,
-  "antes_inflado": 1337,
+  "coincidencias": 3984,
+  "antes_inflado": 525,
   "inflado_ejemplos": [
     {
       "nombre": "Ventilador de Pared Navia M018P",
@@ -96,12 +96,12 @@
       "url": "https://www.elektra.com.gt/ventilador-de-pared-navia-m018p-12003124/p"
     },
     {
-      "nombre": "Samsung Galaxy Watch 7 40mm verde",
+      "nombre": "Cáfetera Black&Decker de 12 Tazas CM0916B",
       "tienda": "Elektra GT",
-      "antes": 1799.0,
-      "precio": 1699.0,
-      "max_otro": 1296.0,
-      "url": "https://www.elektra.com.gt/samsung-galaxy-watch-7-32011506/p"
+      "antes": 399.0,
+      "precio": 269.0,
+      "max_otro": 345.0,
+      "url": "https://www.elektra.com.gt/cafetera-black-and-decker-de-12-tazas-cm0916b-10005782/p"
     },
     {
       "nombre": "Set de 3 Sartenes Picca Gravina con Recubrimiento de Mármol ",
@@ -112,28 +112,28 @@
       "url": "https://www.elektra.com.gt/juego-de-sarten-picca-de-3-piezas-pi003ssmu-c-10004534/p"
     },
     {
-      "nombre": "Minicomponente Vertical LG, RNC9, Woofer Dual para Graves, S",
-      "tienda": "Elektra GT",
-      "antes": 4299.0,
-      "precio": 2995.0,
-      "max_otro": 2697.0,
-      "url": "https://www.elektra.com.gt/minicomponente-vertical-lg-rnc9-5004423/p"
+      "nombre": "Estufa de Piso a Gas 30 plg 6 Hornillas con Encendido Eléctr",
+      "tienda": "Cemaco",
+      "antes": 4059.0,
+      "precio": 3389.0,
+      "max_otro": 3499.0,
+      "url": "https://www.cemaco.com/estufa-a-gas-de-6-hornillas-con-encendido-electrico-30-plg-whirlpool-1028074/p"
     },
     {
-      "nombre": "Microondas 0.7 Pies Cúbicos Color Plateado",
+      "nombre": "Exprimidor de Cítricos en Acero Inoxidable Color Plateado",
       "tienda": "Cemaco",
-      "antes": 699.99,
-      "precio": 559.99,
-      "max_otro": 556.0,
-      "url": "https://www.cemaco.com/microondas-silver-07-pies-whirlpool-1035042/p"
+      "antes": 299.99,
+      "precio": 299.99,
+      "max_otro": 239.0,
+      "url": "https://www.cemaco.com/exprimidor-de-citricos-acero-inoxidable-40w-black-decker-1067906/p"
     }
   ],
   "ofertas_por_nivel": {
-    "loca": 6,
+    "loca": 5,
     "error": 1,
-    "muy_buena": 427,
-    "buena": 15,
-    "agotado": 20
+    "muy_buena": 367,
+    "buena": 7,
+    "agotado": 21
   },
   "fuentes": {
     "recolectores.click": {
@@ -141,11 +141,11 @@
       "estado": "ROTA"
     },
     "recolectores.elektra": {
-      "productos": 1113,
+      "productos": 1109,
       "estado": "OK"
     },
     "recolectores.officedepot": {
-      "productos": 3793,
+      "productos": 3488,
       "estado": "OK"
     },
     "recolectores.lacuracao": {
@@ -153,7 +153,7 @@
       "estado": "OK"
     },
     "recolectores.cemaco": {
-      "productos": 6041,
+      "productos": 6049,
       "estado": "OK"
     },
     "recolectores.la_torre": {
@@ -161,39 +161,39 @@
       "estado": "OK"
     },
     "recolectores.walmart": {
-      "productos": 6028,
+      "productos": 6011,
       "estado": "OK"
     },
     "recolectores.elgallo": {
-      "productos": 62,
+      "productos": 61,
       "estado": "OK"
     },
     "recolectores.siman": {
-      "productos": 6031,
+      "productos": 6000,
       "estado": "OK"
     },
-    "recolectores.pricesmart": {
-      "productos": 601,
+    "recolectores.intelaf": {
+      "productos": 239,
       "estado": "OK"
     },
     "recolectores.epa": {
       "productos": 9297,
       "estado": "OK"
     },
-    "recolectores.intelaf": {
-      "productos": 238,
+    "recolectores.pricesmart": {
+      "productos": 799,
       "estado": "OK"
     },
     "recolectores.max_gt": {
-      "productos": 3066,
+      "productos": 2976,
       "estado": "OK"
     },
     "recolectores.tecnofacil": {
-      "productos": 2973,
+      "productos": 2583,
       "estado": "OK"
     },
     "recolectores.novex": {
-      "productos": 109,
+      "productos": 152,
       "estado": "OK"
     }
   },
