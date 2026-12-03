@@ -1,25 +1,25 @@
 {
-  "ultima_corrida": "2026-12-03T00:09:54-06:00",
-  "duracion_seg": 435.4,
-  "productos_leidos": 43580,
+  "ultima_corrida": "2026-12-03T11:59:41-06:00",
+  "duracion_seg": 442.2,
+  "productos_leidos": 43397,
   "dias_historial": 38,
   "con_ean": {
     "Elektra GT": 736,
-    "Cemaco": 2780,
-    "La Torre": 5658,
-    "Walmart GT": 5934,
-    "Simán": 2329,
-    "Max": 1066,
-    "Tecnofácil": 934
+    "La Torre": 5656,
+    "Walmart GT": 5957,
+    "Cemaco": 2776,
+    "Simán": 2327,
+    "Max": 1129,
+    "Tecnofácil": 969
   },
   "reporte_tiendas": {
     "Elektra GT": {
-      "productos": 1046,
+      "productos": 1047,
       "con_ean": 736,
       "dias_historial": 38
     },
     "Office Depot": {
-      "productos": 3250,
+      "productos": 3324,
       "con_ean": 0,
       "dias_historial": 37
     },
@@ -28,64 +28,64 @@
       "con_ean": 0,
       "dias_historial": 38
     },
-    "Cemaco": {
-      "productos": 5897,
-      "con_ean": 2780,
-      "dias_historial": 38
-    },
     "La Torre": {
-      "productos": 5983,
-      "con_ean": 5658,
-      "dias_historial": 37
+      "productos": 5981,
+      "con_ean": 5656,
+      "dias_historial": 38
     },
     "Walmart GT": {
-      "productos": 5934,
-      "con_ean": 5934,
+      "productos": 5957,
+      "con_ean": 5957,
       "dias_historial": 38
+    },
+    "PriceSmart": {
+      "productos": 284,
+      "con_ean": 0,
+      "dias_historial": 37
     },
     "El Gallo más Gallo": {
       "productos": 56,
       "con_ean": 0,
       "dias_historial": 37
     },
+    "Cemaco": {
+      "productos": 5882,
+      "con_ean": 2776,
+      "dias_historial": 38
+    },
+    "EPA": {
+      "productos": 8600,
+      "con_ean": 0,
+      "dias_historial": 37
+    },
     "Simán": {
-      "productos": 5810,
-      "con_ean": 2329,
+      "productos": 5858,
+      "con_ean": 2327,
       "dias_historial": 38
     },
     "Intelaf": {
-      "productos": 175,
+      "productos": 174,
       "con_ean": 0,
       "dias_historial": 36
     },
-    "EPA": {
-      "productos": 8998,
-      "con_ean": 0,
-      "dias_historial": 37
-    },
-    "PriceSmart": {
-      "productos": 782,
-      "con_ean": 0,
-      "dias_historial": 37
-    },
     "Max": {
-      "productos": 2807,
-      "con_ean": 1066,
+      "productos": 2978,
+      "con_ean": 1129,
       "dias_historial": 37
     },
     "Tecnofácil": {
-      "productos": 2418,
-      "con_ean": 934,
+      "productos": 2922,
+      "con_ean": 969,
       "dias_historial": 37
     },
     "Novex": {
-      "productos": 150,
+      "productos": 60,
       "con_ean": 0,
       "dias_historial": 37
     }
   },
-  "coincidencias": 3984,
-  "antes_inflado": 525,
+  "coincidencias": 4066,
+  "antes_inflado": 1152,
   "inflado_ejemplos": [
     {
       "nombre": "Ventilador de Pared Navia M018P",
@@ -100,7 +100,7 @@
       "tienda": "Elektra GT",
       "antes": 399.0,
       "precio": 269.0,
-      "max_otro": 345.0,
+      "max_otro": 289.0,
       "url": "https://www.elektra.com.gt/cafetera-black-and-decker-de-12-tazas-cm0916b-10005782/p"
     },
     {
@@ -112,28 +112,28 @@
       "url": "https://www.elektra.com.gt/juego-de-sarten-picca-de-3-piezas-pi003ssmu-c-10004534/p"
     },
     {
-      "nombre": "Estufa de Piso a Gas 30 plg 6 Hornillas con Encendido Eléctr",
-      "tienda": "Cemaco",
-      "antes": 4059.0,
-      "precio": 3389.0,
-      "max_otro": 3499.0,
-      "url": "https://www.cemaco.com/estufa-a-gas-de-6-hornillas-con-encendido-electrico-30-plg-whirlpool-1028074/p"
+      "nombre": "Minicomponente Vertical LG, RNC9, Woofer Dual para Graves, S",
+      "tienda": "Elektra GT",
+      "antes": 4299.0,
+      "precio": 2995.0,
+      "max_otro": 2996.0,
+      "url": "https://www.elektra.com.gt/minicomponente-vertical-lg-rnc9-5004423/p"
     },
     {
-      "nombre": "Exprimidor de Cítricos en Acero Inoxidable Color Plateado",
-      "tienda": "Cemaco",
-      "antes": 299.99,
-      "precio": 299.99,
-      "max_otro": 239.0,
-      "url": "https://www.cemaco.com/exprimidor-de-citricos-acero-inoxidable-40w-black-decker-1067906/p"
+      "nombre": "Arroz Precocido Gallo Dorado",
+      "tienda": "La Torre",
+      "antes": 8.4,
+      "precio": 8.4,
+      "max_otro": 6.6,
+      "url": "https://www.latorre.com.gt/arroz-precocido-gallo-dorado-2010451/p"
     }
   ],
   "ofertas_por_nivel": {
-    "loca": 5,
+    "loca": 15,
+    "muy_buena": 404,
     "error": 1,
-    "muy_buena": 367,
-    "buena": 7,
-    "agotado": 21
+    "buena": 12,
+    "agotado": 20
   },
   "fuentes": {
     "recolectores.click": {
@@ -141,59 +141,59 @@
       "estado": "ROTA"
     },
     "recolectores.elektra": {
-      "productos": 1109,
+      "productos": 1110,
       "estado": "OK"
     },
     "recolectores.officedepot": {
-      "productos": 3488,
+      "productos": 3557,
       "estado": "OK"
     },
     "recolectores.lacuracao": {
       "productos": 290,
       "estado": "OK"
     },
-    "recolectores.cemaco": {
-      "productos": 6049,
-      "estado": "OK"
-    },
     "recolectores.la_torre": {
-      "productos": 6004,
+      "productos": 6002,
       "estado": "OK"
     },
     "recolectores.walmart": {
-      "productos": 6011,
+      "productos": 6034,
+      "estado": "OK"
+    },
+    "recolectores.pricesmart": {
+      "productos": 298,
       "estado": "OK"
     },
     "recolectores.elgallo": {
       "productos": 61,
       "estado": "OK"
     },
-    "recolectores.siman": {
-      "productos": 6000,
-      "estado": "OK"
-    },
-    "recolectores.intelaf": {
-      "productos": 239,
+    "recolectores.cemaco": {
+      "productos": 6035,
       "estado": "OK"
     },
     "recolectores.epa": {
-      "productos": 9297,
+      "productos": 8897,
       "estado": "OK"
     },
-    "recolectores.pricesmart": {
-      "productos": 799,
+    "recolectores.siman": {
+      "productos": 6048,
+      "estado": "OK"
+    },
+    "recolectores.intelaf": {
+      "productos": 238,
       "estado": "OK"
     },
     "recolectores.max_gt": {
-      "productos": 2976,
+      "productos": 3150,
       "estado": "OK"
     },
     "recolectores.tecnofacil": {
-      "productos": 2583,
+      "productos": 3070,
       "estado": "OK"
     },
     "recolectores.novex": {
-      "productos": 152,
+      "productos": 60,
       "estado": "OK"
     }
   },
