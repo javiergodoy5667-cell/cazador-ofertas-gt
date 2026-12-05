@@ -208,6 +208,22 @@
     "url": "https://www.latorre.com.gt/papaya-tainung-jakovi-peso-maximo-4lb--66647/p"
   },
   {
+    "tienda": "Walmart GT",
+    "nombre": "Espejo de vanidad LED para visera de coche espejo de maquillaje portátil con pantalla táctil luz ajustable de 3 Modos  Recargable por USB",
+    "precio": 90.0,
+    "antes": 350.0,
+    "descuento": 0.743,
+    "url": "https://www.walmart.com.gt/espejo-de-vanidad-led-para-visera-de-coche-espejo-de-maquillaje-116061/p"
+  },
+  {
+    "tienda": "Walmart GT",
+    "nombre": "Foco LED universal para faro de motocicleta, luz blanca brillante (alta y baja), con disipador de calor y driver estabilizador",
+    "precio": 84.0,
+    "antes": 290.0,
+    "descuento": 0.71,
+    "url": "https://www.walmart.com.gt/foco-led-universal-para-faro-de-motocicleta-luz-blanca-brillant-122856/p"
+  },
+  {
     "tienda": "Cemaco",
     "nombre": "Filtro Reusable de Tela para Aspirar en Seco 2.5 Gal",
     "precio": 15.0,
@@ -366,22 +382,6 @@
     "antes": 39.99,
     "descuento": 0.75,
     "url": "https://www.cemaco.com/tubo-halogeno-de-118-mm-y-500-w-westinghouse-134102/p"
-  },
-  {
-    "tienda": "Walmart GT",
-    "nombre": "Espejo de vanidad LED para visera de coche espejo de maquillaje portátil con pantalla táctil luz ajustable de 3 Modos  Recargable por USB",
-    "precio": 90.0,
-    "antes": 350.0,
-    "descuento": 0.743,
-    "url": "https://www.walmart.com.gt/espejo-de-vanidad-led-para-visera-de-coche-espejo-de-maquillaje-116061/p"
-  },
-  {
-    "tienda": "Walmart GT",
-    "nombre": "Foco LED universal para faro de motocicleta, luz blanca brillante (alta y baja), con disipador de calor y driver estabilizador",
-    "precio": 84.0,
-    "antes": 290.0,
-    "descuento": 0.71,
-    "url": "https://www.walmart.com.gt/foco-led-universal-para-faro-de-motocicleta-luz-blanca-brillant-122856/p"
   },
   {
     "tienda": "EPA",
@@ -1704,22 +1704,6 @@
     "url": "https://gt.siman.com/vestido-manga-corta-estampado-azul-navy-blazer-de-nia-104197329/p"
   },
   {
-    "tienda": "Tecnofácil",
-    "nombre": "Mueble de cocina color nogal con lavatrastos negro",
-    "precio": 1199.0,
-    "antes": 4499.0,
-    "descuento": 0.733,
-    "url": "https://www.tecnofacil.com.gt/mueble-de-cocina-color-nogal-con-lavatrastos-negro-7ee0ad87"
-  },
-  {
-    "tienda": "Tecnofácil",
-    "nombre": "Mueble de cocina color blanco con lavatrastos gris",
-    "precio": 1199.0,
-    "antes": 4499.0,
-    "descuento": 0.733,
-    "url": "https://www.tecnofacil.com.gt/mueble-de-cocina-color-blanco-con-lavatrastos-gris-abcd9d02"
-  },
-  {
     "tienda": "Max",
     "nombre": "Mueble de cocina color blanco con lavatrastos gris",
     "precio": 1199.0,
@@ -1744,67 +1728,19 @@
     "url": "https://www.max.com.gt/caja-educativa-colores-estimulacion-temprana-encjae-fa7363e6"
   },
   {
-    "tienda": "Novex",
-    "nombre": "Cuerpo de bronce para pistola",
-    "precio": 2.39,
-    "antes": 8.0,
-    "descuento": 0.701,
-    "url": "https://www.novex.com.gt/producto/112510/Cuerpo-de-bronce-para-pistola.html"
+    "tienda": "Tecnofácil",
+    "nombre": "Mueble de cocina color nogal con lavatrastos negro",
+    "precio": 1199.0,
+    "antes": 4499.0,
+    "descuento": 0.733,
+    "url": "https://www.tecnofacil.com.gt/mueble-de-cocina-color-nogal-con-lavatrastos-negro-7ee0ad87"
   },
   {
-    "tienda": "Novex",
-    "nombre": "Difusor de gas",
-    "precio": 3.69,
-    "antes": 17.0,
-    "descuento": 0.783,
-    "url": "https://www.novex.com.gt/producto/168817/Difusor-de-gas.html"
-  },
-  {
-    "tienda": "Novex",
-    "nombre": "Liner con posicionador spool gun",
-    "precio": 72.89,
-    "antes": 245.0,
-    "descuento": 0.702,
-    "url": "https://www.novex.com.gt/producto/435737/Liner-con-posicionador-spool-gun.html"
-  },
-  {
-    "tienda": "Novex",
-    "nombre": "Electrodo de tungsteno 1.6 x 150 mm 2% torio",
-    "precio": 26.79,
-    "antes": 90.0,
-    "descuento": 0.702,
-    "url": "https://www.novex.com.gt/producto/150652/Electrodo-de-tungsteno-16-x-150-mm-2--torio.html"
-  },
-  {
-    "tienda": "Novex",
-    "nombre": "Electrodo de tungsteno 2 x 150 mm 2% torio",
-    "precio": 39.59,
-    "antes": 135.0,
-    "descuento": 0.707,
-    "url": "https://www.novex.com.gt/producto/150653/Electrodo-de-tungsteno-2-x-150-mm-2--torio.html"
-  },
-  {
-    "tienda": "Novex",
-    "nombre": "Electrodo de tungsteno 2.4 x 150 mm 2% torio",
-    "precio": 52.99,
-    "antes": 179.0,
-    "descuento": 0.704,
-    "url": "https://www.novex.com.gt/producto/150654/Electrodo-de-tungsteno-24-x-150-mm-2--torio.html"
-  },
-  {
-    "tienda": "Novex",
-    "nombre": "Electrodo para hierro dulce 3/32 pulgada x 48.06 cm",
-    "precio": 4.99,
-    "antes": 17.0,
-    "descuento": 0.706,
-    "url": "https://www.novex.com.gt/producto/66462/Electrodo-para-hierro-dulce-3|32-pulgada-x-4806-cm.html"
-  },
-  {
-    "tienda": "Novex",
-    "nombre": "Electrodo para acero 1/8 pulgada",
-    "precio": 26.29,
-    "antes": 100.0,
-    "descuento": 0.737,
-    "url": "https://www.novex.com.gt/producto/25267/Electrodo-para-acero-1|8-pulgada.html"
+    "tienda": "Tecnofácil",
+    "nombre": "Mueble de cocina color blanco con lavatrastos gris",
+    "precio": 1199.0,
+    "antes": 4499.0,
+    "descuento": 0.733,
+    "url": "https://www.tecnofacil.com.gt/mueble-de-cocina-color-blanco-con-lavatrastos-gris-abcd9d02"
   }
 ]

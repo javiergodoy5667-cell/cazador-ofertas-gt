@@ -5225,7 +5225,7 @@
 {"id": "cemaco-103544231", "fecha": "2026-10-27", "precio": 1999.0, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:48:49-06:00", "visto_hasta": "2026-12-05"}
 {"id": "cemaco-103543902", "fecha": "2026-10-27", "precio": 229.99, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:48:49-06:00", "visto_hasta": "2026-11-01"}
 {"id": "cemaco-103543822", "fecha": "2026-10-27", "precio": 229.99, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:48:49-06:00", "visto_hasta": "2026-11-01"}
-{"id": "cemaco-103542918", "fecha": "2026-10-27", "precio": 379.99, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:48:49-06:00", "visto_hasta": "2026-12-04"}
+{"id": "cemaco-103542918", "fecha": "2026-10-27", "precio": 379.99, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:48:49-06:00", "visto_hasta": "2026-12-05"}
 {"id": "cemaco-103541784", "fecha": "2026-10-27", "precio": 2099.0, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:48:49-06:00", "visto_hasta": "2026-11-30"}
 {"id": "cemaco-103541572", "fecha": "2026-10-27", "precio": 249.99, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:48:49-06:00", "visto_hasta": "2026-12-05"}
 {"id": "cemaco-103541391", "fecha": "2026-10-27", "precio": 169.99, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:48:49-06:00", "visto_hasta": "2026-11-02"}
@@ -15047,7 +15047,7 @@
 {"id": "cemaco-103503955", "fecha_inicio": "2026-11-03", "precio": 247.49, "visto_hasta": "2026-11-27", "precio_unidad": null, "unidad": null}
 {"id": "cemaco-103425229", "fecha_inicio": "2026-11-03", "precio": 116.24, "visto_hasta": "2026-11-27", "precio_unidad": null, "unidad": null}
 {"id": "cemaco-103522681", "fecha_inicio": "2026-11-03", "precio": 1049.25, "visto_hasta": "2026-11-27", "precio_unidad": null, "unidad": null}
-{"id": "cemaco-103522680", "fecha_inicio": "2026-11-03", "precio": 577.49, "visto_hasta": "2026-11-27", "precio_unidad": null, "unidad": null}
+{"id": "cemaco-103522680", "fecha_inicio": "2026-11-03", "precio": 577.49, "visto_hasta": "2026-12-04", "precio_unidad": null, "unidad": null}
 {"id": "cemaco-103522679", "fecha_inicio": "2026-11-03", "precio": 584.99, "visto_hasta": "2026-11-27", "precio_unidad": null, "unidad": null}
 {"id": "cemaco-103485083", "fecha_inicio": "2026-11-03", "precio": 82.49, "visto_hasta": "2026-11-27", "precio_unidad": null, "unidad": null}
 {"id": "cemaco-103433840", "fecha_inicio": "2026-11-03", "precio": 262.49, "visto_hasta": "2026-11-27", "precio_unidad": null, "unidad": null}
@@ -16592,7 +16592,7 @@
 {"id": "cemaco-103491595", "fecha_inicio": "2026-11-28", "precio": 74.45, "visto_hasta": "2026-12-05", "precio_unidad": null, "unidad": null}
 {"id": "cemaco-103425217", "fecha_inicio": "2026-11-28", "precio": 259.99, "visto_hasta": "2026-12-05", "precio_unidad": null, "unidad": null}
 {"id": "cemaco-103522681", "fecha_inicio": "2026-11-28", "precio": 1119.99, "visto_hasta": "2026-12-05", "precio_unidad": null, "unidad": null}
-{"id": "cemaco-103522679", "fecha_inicio": "2026-11-28", "precio": 619.99, "visto_hasta": "2026-12-01", "precio_unidad": null, "unidad": null}
+{"id": "cemaco-103522679", "fecha_inicio": "2026-11-28", "precio": 619.99, "visto_hasta": "2026-12-05", "precio_unidad": null, "unidad": null}
 {"id": "cemaco-103519341", "fecha_inicio": "2026-11-28", "precio": 284.45, "visto_hasta": "2026-12-05", "precio_unidad": null, "unidad": null}
 {"id": "cemaco-103503955", "fecha_inicio": "2026-11-28", "precio": 259.99, "visto_hasta": "2026-12-05", "precio_unidad": null, "unidad": null}
 {"id": "cemaco-103502144", "fecha_inicio": "2026-11-28", "precio": 239.99, "visto_hasta": "2026-12-05", "precio_unidad": null, "unidad": null}
@@ -17055,7 +17055,7 @@
 {"id": "cemaco-103475855", "fecha_inicio": "2026-12-03", "precio": 122.99, "visto_hasta": "2026-12-05", "precio_unidad": null, "unidad": null}
 {"id": "cemaco-35279", "fecha_inicio": "2026-12-03", "precio": 8.78, "visto_hasta": "2026-12-05", "precio_unidad": null, "unidad": null}
 {"id": "cemaco-37277", "fecha_inicio": "2026-12-03", "precio": 44.99, "visto_hasta": "2026-12-04", "precio_unidad": null, "unidad": null}
-{"id": "cemaco-103466455", "fecha_inicio": "2026-12-04", "precio": 3489.0, "visto_hasta": "2026-12-04", "precio_unidad": null, "unidad": null}
+{"id": "cemaco-103466455", "fecha_inicio": "2026-12-04", "precio": 3489.0, "visto_hasta": "2026-12-05", "precio_unidad": null, "unidad": null}
 {"id": "cemaco-103514318", "fecha_inicio": "2026-12-04", "precio": 969.99, "visto_hasta": "2026-12-03", "precio_unidad": null, "unidad": null}
 {"id": "cemaco-103465260", "fecha_inicio": "2026-12-04", "precio": 52.99, "visto_hasta": "2026-12-05", "precio_unidad": null, "unidad": null}
 {"id": "cemaco-103465258", "fecha_inicio": "2026-12-04", "precio": 2149.0, "visto_hasta": "2026-12-05", "precio_unidad": null, "unidad": null}
@@ -17516,3 +17516,11 @@
 {"id": "cemaco-103441973", "fecha_inicio": "2026-12-05", "precio": 339.99, "visto_hasta": "2026-12-05", "precio_unidad": null, "unidad": null}
 {"id": "cemaco-1030771", "fecha_inicio": "2026-12-05", "precio": 42.99, "visto_hasta": "2026-12-05", "precio_unidad": null, "unidad": null}
 {"id": "cemaco-34340", "fecha_inicio": "2026-12-05", "precio": 329.99, "visto_hasta": "2026-12-05", "precio_unidad": null, "unidad": null}
+{"id": "cemaco-103558044", "fecha_inicio": "2026-12-05", "precio": 229.99, "visto_hasta": "2026-12-05", "precio_unidad": null, "unidad": null}
+{"id": "cemaco-103550215", "fecha_inicio": "2026-12-05", "precio": 69.99, "visto_hasta": "2026-12-05", "precio_unidad": null, "unidad": null}
+{"id": "cemaco-103550189", "fecha_inicio": "2026-12-05", "precio": 29.99, "visto_hasta": "2026-12-05", "precio_unidad": null, "unidad": null}
+{"id": "cemaco-103550184", "fecha_inicio": "2026-12-05", "precio": 59.99, "visto_hasta": "2026-12-05", "precio_unidad": null, "unidad": null}
+{"id": "cemaco-103550177", "fecha_inicio": "2026-12-05", "precio": 24.99, "visto_hasta": "2026-12-05", "precio_unidad": null, "unidad": null}
+{"id": "cemaco-103550159", "fecha_inicio": "2026-12-05", "precio": 29.99, "visto_hasta": "2026-12-05", "precio_unidad": null, "unidad": null}
+{"id": "cemaco-103550158", "fecha_inicio": "2026-12-05", "precio": 29.99, "visto_hasta": "2026-12-05", "precio_unidad": null, "unidad": null}
+{"id": "cemaco-103522680", "fecha_inicio": "2026-12-05", "precio": 609.99, "visto_hasta": "2026-12-05", "precio_unidad": null, "unidad": null}
