@@ -1,61 +1,51 @@
 {
-  "ultima_corrida": "2026-12-04T14:28:55-06:00",
-  "duracion_seg": 428.5,
-  "productos_leidos": 43450,
+  "ultima_corrida": "2026-12-04T20:53:45-06:00",
+  "duracion_seg": 431.2,
+  "productos_leidos": 42403,
   "dias_historial": 39,
   "con_ean": {
-    "Elektra GT": 738,
-    "La Torre": 5655,
-    "Walmart GT": 5929,
-    "Cemaco": 2801,
-    "Simán": 2328,
-    "Tecnofácil": 933,
-    "Max": 979
+    "Elektra GT": 744,
+    "La Torre": 5672,
+    "Cemaco": 2754,
+    "Walmart GT": 5948,
+    "Simán": 2326,
+    "Max": 991,
+    "Tecnofácil": 949
   },
   "reporte_tiendas": {
-    "Click": {
-      "productos": 1481,
-      "con_ean": 0,
-      "dias_historial": 38
-    },
     "Elektra GT": {
-      "productos": 1050,
-      "con_ean": 738,
+      "productos": 1054,
+      "con_ean": 744,
+      "dias_historial": 39
+    },
+    "La Curacao": {
+      "productos": 198,
+      "con_ean": 0,
       "dias_historial": 39
     },
     "Office Depot": {
-      "productos": 3260,
+      "productos": 3408,
       "con_ean": 0,
       "dias_historial": 38
     },
-    "La Curacao": {
-      "productos": 274,
-      "con_ean": 0,
+    "La Torre": {
+      "productos": 5996,
+      "con_ean": 5672,
       "dias_historial": 39
-    },
-    "PriceSmart": {
-      "productos": 358,
-      "con_ean": 0,
-      "dias_historial": 38
     },
     "El Gallo más Gallo": {
       "productos": 57,
       "con_ean": 0,
       "dias_historial": 38
     },
-    "La Torre": {
-      "productos": 5981,
-      "con_ean": 5655,
+    "Cemaco": {
+      "productos": 5868,
+      "con_ean": 2754,
       "dias_historial": 39
     },
     "Walmart GT": {
-      "productos": 5930,
-      "con_ean": 5929,
-      "dias_historial": 39
-    },
-    "Cemaco": {
-      "productos": 5863,
-      "con_ean": 2801,
+      "productos": 5949,
+      "con_ean": 5948,
       "dias_historial": 39
     },
     "EPA": {
@@ -63,34 +53,39 @@
       "con_ean": 0,
       "dias_historial": 38
     },
+    "PriceSmart": {
+      "productos": 495,
+      "con_ean": 0,
+      "dias_historial": 38
+    },
     "Simán": {
-      "productos": 5853,
-      "con_ean": 2328,
+      "productos": 5848,
+      "con_ean": 2326,
       "dias_historial": 39
     },
     "Intelaf": {
-      "productos": 174,
+      "productos": 175,
       "con_ean": 0,
       "dias_historial": 36
     },
+    "Max": {
+      "productos": 2320,
+      "con_ean": 991,
+      "dias_historial": 38
+    },
     "Tecnofácil": {
-      "productos": 2196,
-      "con_ean": 933,
+      "productos": 2343,
+      "con_ean": 949,
       "dias_historial": 38
     },
     "Novex": {
-      "productos": 112,
+      "productos": 92,
       "con_ean": 0,
-      "dias_historial": 38
-    },
-    "Max": {
-      "productos": 2261,
-      "con_ean": 979,
       "dias_historial": 38
     }
   },
-  "coincidencias": 3878,
-  "antes_inflado": 1147,
+  "coincidencias": 3904,
+  "antes_inflado": 1165,
   "inflado_ejemplos": [
     {
       "nombre": "Ventilador de Pared Navia M018P",
@@ -105,7 +100,7 @@
       "tienda": "Elektra GT",
       "antes": 399.0,
       "precio": 269.0,
-      "max_otro": 289.0,
+      "max_otro": 186.0,
       "url": "https://www.elektra.com.gt/cafetera-black-and-decker-de-12-tazas-cm0916b-10005782/p"
     },
     {
@@ -134,70 +129,70 @@
     }
   ],
   "ofertas_por_nivel": {
-    "loca": 9,
-    "muy_buena": 264,
-    "buena": 20,
-    "agotado": 18
+    "loca": 20,
+    "muy_buena": 113,
+    "buena": 11,
+    "agotado": 8
   },
   "fuentes": {
     "recolectores.click": {
-      "productos": 1662,
-      "estado": "OK"
+      "productos": 0,
+      "estado": "ROTA"
     },
     "recolectores.elektra": {
-      "productos": 1115,
-      "estado": "OK"
-    },
-    "recolectores.officedepot": {
-      "productos": 3493,
+      "productos": 1119,
       "estado": "OK"
     },
     "recolectores.lacuracao": {
-      "productos": 290,
+      "productos": 208,
       "estado": "OK"
     },
-    "recolectores.pricesmart": {
-      "productos": 374,
+    "recolectores.officedepot": {
+      "productos": 3661,
+      "estado": "OK"
+    },
+    "recolectores.la_torre": {
+      "productos": 6020,
       "estado": "OK"
     },
     "recolectores.elgallo": {
       "productos": 62,
       "estado": "OK"
     },
-    "recolectores.la_torre": {
-      "productos": 6004,
-      "estado": "OK"
-    },
-    "recolectores.walmart": {
+    "recolectores.cemaco": {
       "productos": 6006,
       "estado": "OK"
     },
-    "recolectores.cemaco": {
-      "productos": 6021,
+    "recolectores.walmart": {
+      "productos": 6026,
       "estado": "OK"
     },
     "recolectores.epa": {
       "productos": 8897,
       "estado": "OK"
     },
+    "recolectores.pricesmart": {
+      "productos": 519,
+      "estado": "OK"
+    },
     "recolectores.siman": {
-      "productos": 6046,
+      "productos": 6040,
       "estado": "OK"
     },
     "recolectores.intelaf": {
-      "productos": 238,
-      "estado": "OK"
-    },
-    "recolectores.tecnofacil": {
-      "productos": 2355,
-      "estado": "OK"
-    },
-    "recolectores.novex": {
-      "productos": 114,
+      "productos": 239,
       "estado": "OK"
     },
     "recolectores.max_gt": {
-      "productos": 2386,
+      "productos": 2468,
+      "estado": "OK"
+    },
+    "recolectores.tecnofacil": {
+      "productos": 2467,
+      "estado": "OK"
+    },
+    "recolectores.novex": {
+      "productos": 96,
       "estado": "OK"
     }
   },
