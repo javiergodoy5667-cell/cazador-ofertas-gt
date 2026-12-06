@@ -1,5 +1,45 @@
 [
   {
+    "tienda": "Click",
+    "nombre": "PORTA LLAVES S-BINER KRG2-11-R3",
+    "precio": 9.0,
+    "antes": 35.0,
+    "descuento": 0.743,
+    "url": "https://www.click.gt/products/porta-llaves-s-biner-krg2-11-r3"
+  },
+  {
+    "tienda": "Click",
+    "nombre": "JUEGO DE TECLAS GPBT - PASTEL",
+    "precio": 49.0,
+    "antes": 399.0,
+    "descuento": 0.877,
+    "url": "https://www.click.gt/products/juego-de-teclas-gpbt-pastel"
+  },
+  {
+    "tienda": "Click",
+    "nombre": "JUEGO DE TECLAS GPBT - NEBULA",
+    "precio": 49.0,
+    "antes": 399.0,
+    "descuento": 0.877,
+    "url": "https://www.click.gt/products/juego-de-teclas-gpbt-nebula"
+  },
+  {
+    "tienda": "Click",
+    "nombre": "JUEGO DE TECLAS AURA V2 - PINK",
+    "precio": 49.0,
+    "antes": 299.0,
+    "descuento": 0.836,
+    "url": "https://www.click.gt/products/juego-de-teclas-aura-v2-pink"
+  },
+  {
+    "tienda": "Click",
+    "nombre": "BASE PARA TECLADO PERSONALIZADO FULL  GMMK-RGB-ISO",
+    "precio": 49.0,
+    "antes": 649.0,
+    "descuento": 0.924,
+    "url": "https://www.click.gt/products/base-para-teclado-personalizado-full-gmmk-rgb-iso"
+  },
+  {
     "tienda": "Elektra GT",
     "nombre": "Teclado y Mouse Dell KM300C-LTN Alámbricos USB para Computadora Color Negro",
     "precio": 149.0,
@@ -153,19 +193,19 @@
   },
   {
     "tienda": "Office Depot",
-    "nombre": "Yeso marca Crayola para escultura, manualidades y proyectos artisticos. Mezcla y aplicacion sencillas para crear figuras, moldes y acabados decorativos.",
-    "precio": 5.97,
-    "antes": 19.9,
-    "descuento": 0.7,
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Yeso/Yeso-marca-Crayola-para-escultura%2C-manualidades-y-proyectos-artisticos-Mezcla-y-aplicacion-sencillas-para-crear-figuras%2C-moldes-y-acabados-decorativos-/p/1214003759"
-  },
-  {
-    "tienda": "Office Depot",
     "nombre": "Set escolar marca Staedtler con útiles complementarios listos para usar. Ahorra tiempo y dinero con productos coordinados para escuela, oficina o regalo.",
     "precio": 149.7,
     "antes": 499.0,
     "descuento": 0.7,
     "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Paquetes-escolares-y-sets/Set-escolar-marca-Staedtler-con-%C3%BAtiles-complementarios-listos-para-usar-Ahorra-tiempo-y-dinero-con-productos-coordinados-para-escuela%2C-oficina-o-regalo-/p/1214003940"
+  },
+  {
+    "tienda": "Office Depot",
+    "nombre": "Yeso marca Crayola para escultura, manualidades y proyectos artisticos. Mezcla y aplicacion sencillas para crear figuras, moldes y acabados decorativos.",
+    "precio": 5.97,
+    "antes": 19.9,
+    "descuento": 0.7,
+    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Yeso/Yeso-marca-Crayola-para-escultura%2C-manualidades-y-proyectos-artisticos-Mezcla-y-aplicacion-sencillas-para-crear-figuras%2C-moldes-y-acabados-decorativos-/p/1214003759"
   },
   {
     "tienda": "Office Depot",
@@ -200,28 +240,20 @@
     "url": "https://www.latorre.com.gt/papaya-tainung-jakovi-peso-maximo-4lb--66647/p"
   },
   {
-    "tienda": "Walmart GT",
-    "nombre": "Espejo de vanidad LED para visera de coche espejo de maquillaje portátil con pantalla táctil luz ajustable de 3 Modos  Recargable por USB",
-    "precio": 90.0,
-    "antes": 350.0,
-    "descuento": 0.743,
-    "url": "https://www.walmart.com.gt/espejo-de-vanidad-led-para-visera-de-coche-espejo-de-maquillaje-116061/p"
-  },
-  {
-    "tienda": "Walmart GT",
-    "nombre": "Foco LED universal para faro de motocicleta, luz blanca brillante (alta y baja), con disipador de calor y driver estabilizador",
-    "precio": 84.0,
-    "antes": 290.0,
-    "descuento": 0.71,
-    "url": "https://www.walmart.com.gt/foco-led-universal-para-faro-de-motocicleta-luz-blanca-brillant-122856/p"
-  },
-  {
     "tienda": "Cemaco",
     "nombre": "Filtro Reusable de Tela para Aspirar en Seco 2.5 Gal",
     "precio": 15.0,
     "antes": 66.99,
     "descuento": 0.776,
     "url": "https://www.cemaco.com/filtro-reusable-para-seco-stanley-25-gal-stanley-1043332/p"
+  },
+  {
+    "tienda": "Cemaco",
+    "nombre": "Filtro de Espuma 2.5 Gal",
+    "precio": 15.0,
+    "antes": 69.99,
+    "descuento": 0.786,
+    "url": "https://www.cemaco.com/filtro-de-esponja-25-gal-stanley-1043096/p"
   },
   {
     "tienda": "Cemaco",
@@ -238,14 +270,6 @@
     "antes": 59.99,
     "descuento": 0.8,
     "url": "https://www.cemaco.com/filtro-secohumedo-para-aspiradora-stanley-807584/p"
-  },
-  {
-    "tienda": "Cemaco",
-    "nombre": "Filtro de Espuma 2.5 Gal",
-    "precio": 15.0,
-    "antes": 69.99,
-    "descuento": 0.786,
-    "url": "https://www.cemaco.com/filtro-de-esponja-25-gal-stanley-1043096/p"
   },
   {
     "tienda": "Cemaco",
@@ -336,44 +360,36 @@
     "url": "https://www.cemaco.com/lampara-de-emergencia-recargable-tecnolite-1040784/p"
   },
   {
-    "tienda": "Cemaco",
-    "nombre": "Bombilla Globo Led 10W 800Lm - Ace",
-    "precio": 17.99,
-    "antes": 59.99,
-    "descuento": 0.7,
-    "url": "https://www.cemaco.com/bombilla-globo-led-10w-800lm-ace-1045463/p"
+    "tienda": "Walmart GT",
+    "nombre": "Espejo de vanidad LED para visera de coche espejo de maquillaje portátil con pantalla táctil luz ajustable de 3 Modos  Recargable por USB",
+    "precio": 90.0,
+    "antes": 350.0,
+    "descuento": 0.743,
+    "url": "https://www.walmart.com.gt/espejo-de-vanidad-led-para-visera-de-coche-espejo-de-maquillaje-116061/p"
   },
   {
-    "tienda": "Cemaco",
-    "nombre": "Bombillo Empotrable Mr16 LED Gu5.3 Luz de Día",
-    "precio": 5.99,
-    "antes": 20.0,
-    "descuento": 0.701,
-    "url": "https://www.cemaco.com/bombillo-mr16-led-6500k-gu53-7w-dim-550-ace-1045474/p"
+    "tienda": "Walmart GT",
+    "nombre": "Foco LED universal para faro de motocicleta, luz blanca brillante (alta y baja), con disipador de calor y driver estabilizador",
+    "precio": 84.0,
+    "antes": 290.0,
+    "descuento": 0.71,
+    "url": "https://www.walmart.com.gt/foco-led-universal-para-faro-de-motocicleta-luz-blanca-brillant-122856/p"
   },
   {
-    "tienda": "Cemaco",
-    "nombre": "Farol Pared E26X100Wmax - Varios Colores",
-    "precio": 53.99,
-    "antes": 179.99,
-    "descuento": 0.7,
-    "url": "https://www.cemaco.com/farol-pared-1xe26x100wmax-volteck-varios-colores-954389/p"
+    "tienda": "Simán",
+    "nombre": "Smartwatch Honor Choice 42mm",
+    "precio": 149.0,
+    "antes": 699.0,
+    "descuento": 0.787,
+    "url": "https://gt.siman.com/reloj-choice-negro-104681636/p"
   },
   {
-    "tienda": "Cemaco",
-    "nombre": "Ojo de Buey Empotrado LED de 10 W Color Blanco",
-    "precio": 50.09,
-    "antes": 166.99,
-    "descuento": 0.7,
-    "url": "https://www.cemaco.com/lampara-led-empotrable-de-10-w-tecnolite-1028740/p"
-  },
-  {
-    "tienda": "Cemaco",
-    "nombre": "Tubo Halógeno 118 mm 500W",
-    "precio": 9.99,
-    "antes": 39.99,
-    "descuento": 0.75,
-    "url": "https://www.cemaco.com/tubo-halogeno-de-118-mm-y-500-w-westinghouse-134102/p"
+    "tienda": "Simán",
+    "nombre": "Vestido multicolor a rayas para niña",
+    "precio": 41.0,
+    "antes": 139.0,
+    "descuento": 0.705,
+    "url": "https://gt.siman.com/vestido-manga-corta-estampado-azul-navy-blazer-de-nia-104197329/p"
   },
   {
     "tienda": "EPA",
@@ -1680,20 +1696,20 @@
     "url": "https://gt.epaenlinea.com/tinte-en-polvo-base-aceite-verde-mate-1-oz.html"
   },
   {
-    "tienda": "Simán",
-    "nombre": "Smartwatch Honor Choice 42mm",
-    "precio": 149.0,
-    "antes": 699.0,
-    "descuento": 0.787,
-    "url": "https://gt.siman.com/reloj-choice-negro-104681636/p"
+    "tienda": "Tecnofácil",
+    "nombre": "Mueble de cocina color nogal con lavatrastos negro",
+    "precio": 1199.0,
+    "antes": 4499.0,
+    "descuento": 0.733,
+    "url": "https://www.tecnofacil.com.gt/mueble-de-cocina-color-nogal-con-lavatrastos-negro-7ee0ad87"
   },
   {
-    "tienda": "Simán",
-    "nombre": "Vestido multicolor a rayas para niña",
-    "precio": 41.0,
-    "antes": 139.0,
-    "descuento": 0.705,
-    "url": "https://gt.siman.com/vestido-manga-corta-estampado-azul-navy-blazer-de-nia-104197329/p"
+    "tienda": "Tecnofácil",
+    "nombre": "Mueble de cocina color blanco con lavatrastos gris",
+    "precio": 1199.0,
+    "antes": 4499.0,
+    "descuento": 0.733,
+    "url": "https://www.tecnofacil.com.gt/mueble-de-cocina-color-blanco-con-lavatrastos-gris-abcd9d02"
   },
   {
     "tienda": "Max",
@@ -1718,29 +1734,5 @@
     "antes": 335.0,
     "descuento": 0.704,
     "url": "https://www.max.com.gt/caja-educativa-colores-estimulacion-temprana-encjae-fa7363e6"
-  },
-  {
-    "tienda": "Tecnofácil",
-    "nombre": "Mueble de cocina color nogal con lavatrastos negro",
-    "precio": 1199.0,
-    "antes": 4499.0,
-    "descuento": 0.733,
-    "url": "https://www.tecnofacil.com.gt/mueble-de-cocina-color-nogal-con-lavatrastos-negro-7ee0ad87"
-  },
-  {
-    "tienda": "Tecnofácil",
-    "nombre": "Mueble de cocina color blanco con lavatrastos gris",
-    "precio": 1199.0,
-    "antes": 4499.0,
-    "descuento": 0.733,
-    "url": "https://www.tecnofacil.com.gt/mueble-de-cocina-color-blanco-con-lavatrastos-gris-abcd9d02"
-  },
-  {
-    "tienda": "Novex",
-    "nombre": "Destornillador torx t15",
-    "precio": 2.29,
-    "antes": 11.0,
-    "descuento": 0.792,
-    "url": "https://www.novex.com.gt/producto/117466/Destornillador-torx-t15.html"
   }
 ]
