@@ -121,22 +121,6 @@
   },
   {
     "tienda": "Elektra GT",
-    "nombre": "Soporte Fijo para Monitor KPM-300 Para 13-32 pulgadas Negro",
-    "precio": 249.0,
-    "antes": 835.0,
-    "descuento": 0.702,
-    "url": "https://www.elektra.com.gt/soporte-monitor-fijo-kpm-300-negro-30004205/p"
-  },
-  {
-    "tienda": "Elektra GT",
-    "nombre": "Mochila Argom Azul BP-1342BL",
-    "precio": 99.0,
-    "antes": 635.0,
-    "descuento": 0.844,
-    "url": "https://www.elektra.com.gt/mochila-argom-azul-bp-1342bl-30003956/p"
-  },
-  {
-    "tienda": "Elektra GT",
     "nombre": "Sartén Picca Turín 18 cm PI0022ST",
     "precio": 49.0,
     "antes": 209.0,
@@ -209,35 +193,11 @@
   },
   {
     "tienda": "Office Depot",
-    "nombre": "SET CAVALIER BOTELLA MAS",
-    "precio": 9.6,
-    "antes": 96.0,
-    "descuento": 0.9,
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Paquetes-escolares-y-sets/SET-CAVALIER-BOTELLA-MAS/p/1218000437"
-  },
-  {
-    "tienda": "Office Depot",
-    "nombre": "SET CAVALIER ASTRONAUTA PARA",
-    "precio": 10.4,
-    "antes": 104.0,
-    "descuento": 0.9,
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Paquetes-escolares-y-sets/SET-CAVALIER-ASTRONAUTA-PARA/p/1218000439"
-  },
-  {
-    "tienda": "Office Depot",
     "nombre": "Marcador permanente marca Office Depot de tinta resistente al agua y al desvanecimiento. Escribe sobre papel, carton, plastico, metal, vidrio y madera. Ideal para etiquetar y rotular.",
     "precio": 4.62,
     "antes": 15.4,
     "descuento": 0.7,
     "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Marcadores-permanentes/Marcador-permanente-marca-Office-Depot-de-tinta-resistente-al-agua-y-al-desvanecimiento-Escribe-sobre-papel%2C-carton%2C-plastico%2C-metal%2C-vidrio-y-madera-Ideal-para-etiquetar-y-rotular-/p/1214000101"
-  },
-  {
-    "tienda": "Office Depot",
-    "nombre": "Goma liquida marca Elmer s de uso escolar y multiproposito. Pega papel, carton y foamy con secado transparente. Formula lavable, segura para ninos y de aplicacion controlada.",
-    "precio": 23.97,
-    "antes": 79.9,
-    "descuento": 0.7,
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Goma-Blanca/Goma-liquida-marca-Elmer-s-de-uso-escolar-y-multiproposito-Pega-papel%2C-carton-y-foamy-con-secado-transparente-Formula-lavable%2C-segura-para-ninos-y-de-aplicacion-controlada-/p/1213000260"
   },
   {
     "tienda": "Office Depot",
@@ -305,19 +265,19 @@
   },
   {
     "tienda": "Cemaco",
-    "nombre": "Set de 5 Tuercas para Llanta",
-    "precio": 19.99,
-    "antes": 69.99,
-    "descuento": 0.714,
-    "url": "https://www.cemaco.com/set-de-tuercas-para-llanta-5-pzas-ig-tuning-1106972/p"
-  },
-  {
-    "tienda": "Cemaco",
     "nombre": "Set de 5 Tuercas de Seguridad Hexagonales para Llanta",
     "precio": 24.99,
     "antes": 89.99,
     "descuento": 0.722,
     "url": "https://www.cemaco.com/set-de-tuercas-de-seguridad-hexagonales-para-llanta-5-pzas-ig-tuning-1119843/p"
+  },
+  {
+    "tienda": "Cemaco",
+    "nombre": "Set de 5 Tuercas para Llanta",
+    "precio": 19.99,
+    "antes": 69.99,
+    "descuento": 0.714,
+    "url": "https://www.cemaco.com/set-de-tuercas-para-llanta-5-pzas-ig-tuning-1106972/p"
   },
   {
     "tienda": "Cemaco",
@@ -465,11 +425,91 @@
   },
   {
     "tienda": "Simán",
-    "nombre": "Vestido multicolor a rayas para niña",
-    "precio": 41.0,
-    "antes": 139.0,
-    "descuento": 0.705,
-    "url": "https://gt.siman.com/vestido-manga-corta-estampado-azul-navy-blazer-de-nia-104197329/p"
+    "nombre": "Cubrecama Detalles de poliéster diseño sólido",
+    "precio": 149.0,
+    "antes": 499.0,
+    "descuento": 0.701,
+    "url": "https://gt.siman.com/cubrecama-2pc-plein-air-celeste-twin-104984734/p"
+  },
+  {
+    "tienda": "Simán",
+    "nombre": "Copa de plástico",
+    "precio": 11.0,
+    "antes": 39.0,
+    "descuento": 0.718,
+    "url": "https://gt.siman.com/copa-de-cerveza-104224509/p"
+  },
+  {
+    "tienda": "Simán",
+    "nombre": "Follaje artificial 50 cm",
+    "precio": 20.0,
+    "antes": 69.0,
+    "descuento": 0.71,
+    "url": "https://gt.siman.com/follaje-artificial-50cm-104404500/p"
+  },
+  {
+    "tienda": "Simán",
+    "nombre": "Cucharón escurridor",
+    "precio": 10.0,
+    "antes": 35.0,
+    "descuento": 0.714,
+    "url": "https://gt.siman.com/toalla-lo-nuestro-100834708/p"
+  },
+  {
+    "tienda": "Simán",
+    "nombre": "Flor artificial  43 cm",
+    "precio": 8.0,
+    "antes": 29.0,
+    "descuento": 0.724,
+    "url": "https://gt.siman.com/flor-artificial-43cm-104441565/p"
+  },
+  {
+    "tienda": "Simán",
+    "nombre": "Follaje artificial 75 cm",
+    "precio": 23.0,
+    "antes": 79.0,
+    "descuento": 0.709,
+    "url": "https://gt.siman.com/follaje-artificial-70cm-104404502/p"
+  },
+  {
+    "tienda": "Simán",
+    "nombre": "Vela decorativa",
+    "precio": 29.0,
+    "antes": 99.0,
+    "descuento": 0.707,
+    "url": "https://gt.siman.com/vela-decorativa-55g-104252543/p"
+  },
+  {
+    "tienda": "Simán",
+    "nombre": "Orquídea artificial 59 cm",
+    "precio": 20.0,
+    "antes": 69.0,
+    "descuento": 0.71,
+    "url": "https://gt.siman.com/orquidea-artificial-59cm-104205703/p"
+  },
+  {
+    "tienda": "Simán",
+    "nombre": "Maceta decorativa de cerámica 25x25x15 cm",
+    "precio": 119.0,
+    "antes": 399.0,
+    "descuento": 0.702,
+    "url": "https://gt.siman.com/maceta-decorativa-25x25x15cm-104136604/p"
+  },
+  {
+    "tienda": "Simán",
+    "nombre": "Flor artificial magnolia",
+    "precio": 14.0,
+    "antes": 49.0,
+    "descuento": 0.714,
+    "url": "https://gt.siman.com/flor-magnolia-rosada-43cm-102947434/p"
+  },
+  {
+    "tienda": "Simán",
+    "nombre": "Barbie Fashion & Beauty de Playa Traje de Baño",
+    "precio": 17.0,
+    "antes": 59.0,
+    "descuento": 0.712,
+    "url": "https://gt.siman.com/barbie-fashion-beauty-de-playa-104405685/p"
   },
   {
     "tienda": "EPA",
@@ -1848,6 +1888,22 @@
     "url": "https://gt.epaenlinea.com/juguete-para-masticadores-intensos-palo-de-goma-30-cm.html"
   },
   {
+    "tienda": "Tecnofácil",
+    "nombre": "Mueble de cocina color nogal con lavatrastos negro",
+    "precio": 1199.0,
+    "antes": 4499.0,
+    "descuento": 0.733,
+    "url": "https://www.tecnofacil.com.gt/mueble-de-cocina-color-nogal-con-lavatrastos-negro-7ee0ad87"
+  },
+  {
+    "tienda": "Tecnofácil",
+    "nombre": "Mueble de cocina color blanco con lavatrastos gris",
+    "precio": 1199.0,
+    "antes": 4499.0,
+    "descuento": 0.733,
+    "url": "https://www.tecnofacil.com.gt/mueble-de-cocina-color-blanco-con-lavatrastos-gris-abcd9d02"
+  },
+  {
     "tienda": "Max",
     "nombre": "Mueble de cocina color blanco con lavatrastos gris",
     "precio": 1199.0,
@@ -1870,21 +1926,5 @@
     "antes": 335.0,
     "descuento": 0.704,
     "url": "https://www.max.com.gt/caja-educativa-colores-estimulacion-temprana-encjae-fa7363e6"
-  },
-  {
-    "tienda": "Tecnofácil",
-    "nombre": "Mueble de cocina color nogal con lavatrastos negro",
-    "precio": 1199.0,
-    "antes": 4499.0,
-    "descuento": 0.733,
-    "url": "https://www.tecnofacil.com.gt/mueble-de-cocina-color-nogal-con-lavatrastos-negro-7ee0ad87"
-  },
-  {
-    "tienda": "Tecnofácil",
-    "nombre": "Mueble de cocina color blanco con lavatrastos gris",
-    "precio": 1199.0,
-    "antes": 4499.0,
-    "descuento": 0.733,
-    "url": "https://www.tecnofacil.com.gt/mueble-de-cocina-color-blanco-con-lavatrastos-gris-abcd9d02"
   }
 ]
