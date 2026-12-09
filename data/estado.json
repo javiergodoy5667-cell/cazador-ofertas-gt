@@ -1,96 +1,91 @@
 {
-  "ultima_corrida": "2026-12-08T18:02:22-06:00",
-  "duracion_seg": 429.6,
-  "productos_leidos": 45335,
-  "dias_historial": 43,
+  "ultima_corrida": "2026-12-09T03:54:58-06:00",
+  "duracion_seg": 458.5,
+  "productos_leidos": 44044,
+  "dias_historial": 44,
   "con_ean": {
-    "Elektra GT": 727,
-    "La Torre": 5587,
-    "Cemaco": 2328,
-    "Walmart GT": 5970,
-    "Simán": 2306,
-    "Max": 1045,
-    "Tecnofácil": 938
+    "Elektra GT": 735,
+    "La Torre": 5592,
+    "Cemaco": 2739,
+    "Walmart GT": 5926,
+    "Simán": 2336,
+    "Max": 1019,
+    "Tecnofácil": 963
   },
   "reporte_tiendas": {
-    "Click": {
-      "productos": 1469,
-      "con_ean": 0,
-      "dias_historial": 42
-    },
     "Elektra GT": {
-      "productos": 1029,
-      "con_ean": 727,
-      "dias_historial": 43
+      "productos": 1045,
+      "con_ean": 735,
+      "dias_historial": 44
     },
     "Office Depot": {
-      "productos": 3048,
+      "productos": 3398,
       "con_ean": 0,
-      "dias_historial": 42
+      "dias_historial": 43
     },
     "La Curacao": {
-      "productos": 266,
+      "productos": 185,
       "con_ean": 0,
-      "dias_historial": 43
+      "dias_historial": 44
     },
     "PriceSmart": {
-      "productos": 320,
+      "productos": 390,
       "con_ean": 0,
-      "dias_historial": 42
+      "dias_historial": 43
     },
     "La Torre": {
-      "productos": 5991,
-      "con_ean": 5587,
-      "dias_historial": 43
+      "productos": 5996,
+      "con_ean": 5592,
+      "dias_historial": 44
+    },
+    "Cemaco": {
+      "productos": 5893,
+      "con_ean": 2739,
+      "dias_historial": 44
     },
     "El Gallo más Gallo": {
       "productos": 56,
       "con_ean": 0,
-      "dias_historial": 41
-    },
-    "Cemaco": {
-      "productos": 5911,
-      "con_ean": 2328,
       "dias_historial": 43
     },
     "Walmart GT": {
-      "productos": 5971,
-      "con_ean": 5970,
-      "dias_historial": 43
+      "productos": 5927,
+      "con_ean": 5926,
+      "dias_historial": 44
     },
     "Simán": {
-      "productos": 5826,
-      "con_ean": 2306,
-      "dias_historial": 43
+      "productos": 5814,
+      "con_ean": 2336,
+      "dias_historial": 44
     },
     "EPA": {
       "productos": 9597,
       "con_ean": 0,
-      "dias_historial": 42
+      "dias_historial": 43
     },
     "Intelaf": {
-      "productos": 173,
+      "productos": 175,
       "con_ean": 0,
       "dias_historial": 43
     },
     "Max": {
-      "productos": 2969,
-      "con_ean": 1045,
-      "dias_historial": 42
+      "productos": 2763,
+      "con_ean": 1019,
+      "dias_historial": 43
     },
     "Tecnofácil": {
-      "productos": 2617,
-      "con_ean": 938,
-      "dias_historial": 42
+      "productos": 2670,
+      "con_ean": 963,
+      "dias_historial": 43
     },
     "Novex": {
-      "productos": 92,
+      "productos": 135,
       "con_ean": 0,
       "dias_historial": 42
     }
   },
-  "coincidencias": 3829,
-  "antes_inflado": 1201,
+  "coincidencias": 3840,
+  "antes_inflado": 1224,
   "inflado_ejemplos": [
     {
       "nombre": "Ventilador de Pared Navia M018P",
@@ -99,6 +94,14 @@
       "precio": 499.0,
       "max_otro": 499.99,
       "url": "https://www.elektra.com.gt/ventilador-de-pared-navia-m018p-12003124/p"
+    },
+    {
+      "nombre": "Cáfetera Black&Decker de 12 Tazas CM0916B",
+      "tienda": "Elektra GT",
+      "antes": 399.0,
+      "precio": 269.0,
+      "max_otro": 289.0,
+      "url": "https://www.elektra.com.gt/cafetera-black-and-decker-de-12-tazas-cm0916b-10005782/p"
     },
     {
       "nombre": "Set de 3 Sartenes Picca Gravina con Recubrimiento de Mármol ",
@@ -119,66 +122,58 @@
     {
       "nombre": "Café Instantáneo Clásico Nescafé",
       "tienda": "La Torre",
-      "antes": 75.2,
-      "precio": 75.2,
+      "antes": 77.6,
+      "precio": 77.6,
       "max_otro": 62.75,
       "url": "https://www.latorre.com.gt/cafe-instantaneo-clasico-nescafe-2041813/p"
-    },
-    {
-      "nombre": "Pasta Tomate Naturas Doypack",
-      "tienda": "La Torre",
-      "antes": 4.9,
-      "precio": 4.9,
-      "max_otro": 3.85,
-      "url": "https://www.latorre.com.gt/pasta-tomate-naturas-doypack-114015/p"
     }
   ],
   "ofertas_por_nivel": {
     "loca": 8,
     "error": 3,
-    "muy_buena": 169,
-    "buena": 43,
-    "agotado": 25
+    "muy_buena": 136,
+    "buena": 42,
+    "agotado": 20
   },
   "fuentes": {
     "recolectores.click": {
-      "productos": 1647,
-      "estado": "OK"
+      "productos": 0,
+      "estado": "ROTA"
     },
     "recolectores.elektra": {
-      "productos": 1089,
+      "productos": 1110,
       "estado": "OK"
     },
     "recolectores.officedepot": {
-      "productos": 3275,
+      "productos": 3632,
       "estado": "OK"
     },
     "recolectores.lacuracao": {
-      "productos": 287,
+      "productos": 188,
       "estado": "OK"
     },
     "recolectores.pricesmart": {
-      "productos": 331,
+      "productos": 407,
       "estado": "OK"
     },
     "recolectores.la_torre": {
-      "productos": 6010,
+      "productos": 6013,
+      "estado": "OK"
+    },
+    "recolectores.cemaco": {
+      "productos": 6042,
       "estado": "OK"
     },
     "recolectores.elgallo": {
       "productos": 61,
       "estado": "OK"
     },
-    "recolectores.cemaco": {
-      "productos": 6038,
-      "estado": "OK"
-    },
     "recolectores.walmart": {
-      "productos": 6047,
+      "productos": 6003,
       "estado": "OK"
     },
     "recolectores.siman": {
-      "productos": 6008,
+      "productos": 6011,
       "estado": "OK"
     },
     "recolectores.epa": {
@@ -186,19 +181,19 @@
       "estado": "OK"
     },
     "recolectores.intelaf": {
-      "productos": 237,
+      "productos": 239,
       "estado": "OK"
     },
     "recolectores.max_gt": {
-      "productos": 3134,
+      "productos": 2921,
       "estado": "OK"
     },
     "recolectores.tecnofacil": {
-      "productos": 2802,
+      "productos": 2827,
       "estado": "OK"
     },
     "recolectores.novex": {
-      "productos": 94,
+      "productos": 135,
       "estado": "OK"
     }
   },

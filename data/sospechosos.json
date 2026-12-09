@@ -1,45 +1,5 @@
 [
   {
-    "tienda": "Click",
-    "nombre": "PORTA LLAVES S-BINER KRG2-11-R3",
-    "precio": 9.0,
-    "antes": 35.0,
-    "descuento": 0.743,
-    "url": "https://www.click.gt/products/porta-llaves-s-biner-krg2-11-r3"
-  },
-  {
-    "tienda": "Click",
-    "nombre": "JUEGO DE TECLAS GPBT - PASTEL",
-    "precio": 49.0,
-    "antes": 399.0,
-    "descuento": 0.877,
-    "url": "https://www.click.gt/products/juego-de-teclas-gpbt-pastel"
-  },
-  {
-    "tienda": "Click",
-    "nombre": "JUEGO DE TECLAS GPBT - NEBULA",
-    "precio": 49.0,
-    "antes": 399.0,
-    "descuento": 0.877,
-    "url": "https://www.click.gt/products/juego-de-teclas-gpbt-nebula"
-  },
-  {
-    "tienda": "Click",
-    "nombre": "JUEGO DE TECLAS AURA V2 - PINK",
-    "precio": 49.0,
-    "antes": 299.0,
-    "descuento": 0.836,
-    "url": "https://www.click.gt/products/juego-de-teclas-aura-v2-pink"
-  },
-  {
-    "tienda": "Click",
-    "nombre": "BASE PARA TECLADO PERSONALIZADO FULL  GMMK-RGB-ISO",
-    "precio": 49.0,
-    "antes": 649.0,
-    "descuento": 0.924,
-    "url": "https://www.click.gt/products/base-para-teclado-personalizado-full-gmmk-rgb-iso"
-  },
-  {
     "tienda": "Elektra GT",
     "nombre": "Teclado y Mouse Dell KM300C-LTN Alámbricos USB para Computadora Color Negro",
     "precio": 149.0,
@@ -161,6 +121,14 @@
   },
   {
     "tienda": "Office Depot",
+    "nombre": "CONTROL REDRAGON CERES G812 G812",
+    "precio": 149.75,
+    "antes": 599.0,
+    "descuento": 0.75,
+    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Gamers/CONTROL-REDRAGON-CERES-G812-G812/p/1304000104"
+  },
+  {
+    "tienda": "Office Depot",
     "nombre": "Marcadores marca Artline con tinta de alta cobertura y colores vibrantes. Versatiles para escuela, oficina, arte y manualidades.",
     "precio": 0.09,
     "antes": 8.9,
@@ -185,6 +153,14 @@
   },
   {
     "tienda": "Office Depot",
+    "nombre": "Yeso marca Crayola para escultura, manualidades y proyectos artisticos. Mezcla y aplicacion sencillas para crear figuras, moldes y acabados decorativos.",
+    "precio": 5.97,
+    "antes": 19.9,
+    "descuento": 0.7,
+    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Yeso/Yeso-marca-Crayola-para-escultura%2C-manualidades-y-proyectos-artisticos-Mezcla-y-aplicacion-sencillas-para-crear-figuras%2C-moldes-y-acabados-decorativos-/p/1214003759"
+  },
+  {
+    "tienda": "Office Depot",
     "nombre": "Lapices de colores marca Staedtler con mina pigmentada y resistente. Trazos suaves, intensos y mezclables, ideales para dibujo, coloreado y proyectos escolares.",
     "precio": 188.7,
     "antes": 629.0,
@@ -198,22 +174,6 @@
     "antes": 499.0,
     "descuento": 0.7,
     "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Paquetes-escolares-y-sets/Set-escolar-marca-Staedtler-con-%C3%BAtiles-complementarios-listos-para-usar-Ahorra-tiempo-y-dinero-con-productos-coordinados-para-escuela%2C-oficina-o-regalo-/p/1214003940"
-  },
-  {
-    "tienda": "Office Depot",
-    "nombre": "SET CAVALIER BOTELLA MAS",
-    "precio": 24.0,
-    "antes": 96.0,
-    "descuento": 0.75,
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Paquetes-escolares-y-sets/SET-CAVALIER-BOTELLA-MAS/p/1218000437"
-  },
-  {
-    "tienda": "Office Depot",
-    "nombre": "SET CAVALIER ASTRONAUTA PARA",
-    "precio": 26.0,
-    "antes": 104.0,
-    "descuento": 0.75,
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Paquetes-escolares-y-sets/SET-CAVALIER-ASTRONAUTA-PARA/p/1218000439"
   },
   {
     "tienda": "Office Depot",
@@ -286,6 +246,38 @@
     "antes": 9.99,
     "descuento": 0.901,
     "url": "https://www.cemaco.com/aromatizante-para-auto-tipo-camisola-mundial-presentacion-surtida-1207242/p"
+  },
+  {
+    "tienda": "Cemaco",
+    "nombre": "Filtro de Aceite para Motor Tipo Cartucho CH10358",
+    "precio": 22.99,
+    "antes": 79.99,
+    "descuento": 0.713,
+    "url": "https://www.cemaco.com/filtro-de-aceite-p980-luber-finer-999906/p"
+  },
+  {
+    "tienda": "Cemaco",
+    "nombre": "Set de 5 Tuercas para Llanta",
+    "precio": 19.99,
+    "antes": 69.99,
+    "descuento": 0.714,
+    "url": "https://www.cemaco.com/set-de-tuercas-para-llanta-5-pzas-ig-tuning-1106972/p"
+  },
+  {
+    "tienda": "Cemaco",
+    "nombre": "Filtro de Aceite P967",
+    "precio": 29.99,
+    "antes": 119.99,
+    "descuento": 0.75,
+    "url": "https://www.cemaco.com/filtro-de-aceite-p967-luber-finer-1008301/p"
+  },
+  {
+    "tienda": "Cemaco",
+    "nombre": "Set de 5 Tuercas de Seguridad para Rueda 12 mm x 1.25 RH",
+    "precio": 15.99,
+    "antes": 89.99,
+    "descuento": 0.822,
+    "url": "https://www.cemaco.com/tuerca-para-carro-12-mm-x-125-rh-herrero-659349/p"
   },
   {
     "tienda": "Cemaco",
@@ -401,19 +393,19 @@
   },
   {
     "tienda": "Simán",
-    "nombre": "Toallitas Desmaquillantes Con Proteínas De Leche Todo Tipo De Piel 20 Unidades",
-    "precio": 8.0,
-    "antes": 29.0,
-    "descuento": 0.724,
-    "url": "https://gt.siman.com/toallitas-proteinas-de-leche-20u-102109322/p"
-  },
-  {
-    "tienda": "Simán",
     "nombre": "Toallitas Desmaquillantes Con Agua De Hamamelis & Flor De Naranjo Piel Grasa 20 Unidades",
     "precio": 8.0,
     "antes": 29.0,
     "descuento": 0.724,
     "url": "https://gt.siman.com/toallitas-desmaquillantes-agua-de-hamamelis-y-flor-de-naranjo-102109324/p"
+  },
+  {
+    "tienda": "Simán",
+    "nombre": "Toallitas Desmaquillantes Con Proteínas De Leche Todo Tipo De Piel 20 Unidades",
+    "precio": 8.0,
+    "antes": 29.0,
+    "descuento": 0.724,
+    "url": "https://gt.siman.com/toallitas-proteinas-de-leche-20u-102109322/p"
   },
   {
     "tienda": "Simán",
@@ -838,78 +830,6 @@
     "antes": 249.0,
     "descuento": 0.701,
     "url": "https://gt.epaenlinea.com/tendedero-de-techo-aluminio-134-5-x-77-5-x-3-cm.html"
-  },
-  {
-    "tienda": "EPA",
-    "nombre": "Corona de navidad dorada",
-    "precio": 119.0,
-    "antes": 399.0,
-    "descuento": 0.702,
-    "url": "https://gt.epaenlinea.com/corona-de-navidad-dorada.html"
-  },
-  {
-    "tienda": "EPA",
-    "nombre": "Luces navideñas LED serie 440 leds 8 funciones luz calida 5.48 m",
-    "precio": 209.0,
-    "antes": 699.0,
-    "descuento": 0.701,
-    "url": "https://gt.epaenlinea.com/luces-navidenas-led-serie-440-leds-8-funciones-luz-calida-5-48-m.html"
-  },
-  {
-    "tienda": "EPA",
-    "nombre": "Árbol de navidad verde 210 cm 900 puntas",
-    "precio": 209.0,
-    "antes": 699.0,
-    "descuento": 0.701,
-    "url": "https://gt.epaenlinea.com/arbol-de-navidad-verde-210-cm-900-puntas.html"
-  },
-  {
-    "tienda": "EPA",
-    "nombre": "Set de 2 esferas 30 cm dorado brillante y mate",
-    "precio": 149.0,
-    "antes": 499.0,
-    "descuento": 0.701,
-    "url": "https://gt.epaenlinea.com/set-de-2-esferas-30-cm-dorado-brillante-y-mate.html"
-  },
-  {
-    "tienda": "EPA",
-    "nombre": "Set de 2 esferas 30 cm rojo brillante y mate",
-    "precio": 149.0,
-    "antes": 499.0,
-    "descuento": 0.701,
-    "url": "https://gt.epaenlinea.com/set-de-2-esferas-30-cm-rojo-brillante-y-mate.html"
-  },
-  {
-    "tienda": "EPA",
-    "nombre": "Set 3 esferas navideñas plateadas y blancas diseños variados 25 cm",
-    "precio": 119.0,
-    "antes": 399.0,
-    "descuento": 0.702,
-    "url": "https://gt.epaenlinea.com/set-3-esferas-navidenas-plateadas-y-blancas-disenos-variados-25-cm.html"
-  },
-  {
-    "tienda": "EPA",
-    "nombre": "Set 3 esferas navideñas oro diseños variados 25 cm",
-    "precio": 119.0,
-    "antes": 399.0,
-    "descuento": 0.702,
-    "url": "https://gt.epaenlinea.com/set-3-esferas-navidenas-oro-disenos-variados-25-cm.html"
-  },
-  {
-    "tienda": "EPA",
-    "nombre": "Set 3 esferas navideñas rojas diseños variados 25 cm",
-    "precio": 119.0,
-    "antes": 399.0,
-    "descuento": 0.702,
-    "url": "https://gt.epaenlinea.com/set-3-esferas-navidenas-rojas-disenos-variados-25-cm.html"
-  },
-  {
-    "tienda": "EPA",
-    "nombre": "Tapete navideño lazo fibra de coco 70 x 50 cm",
-    "precio": 49.95,
-    "antes": 169.0,
-    "descuento": 0.704,
-    "url": "https://gt.epaenlinea.com/tapete-navideno-lazo-fibra-de-coco-70-x-50-cm.html"
   },
   {
     "tienda": "EPA",
