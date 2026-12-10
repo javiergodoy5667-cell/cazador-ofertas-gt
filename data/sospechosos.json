@@ -1,5 +1,45 @@
 [
   {
+    "tienda": "Click",
+    "nombre": "PORTA LLAVES S-BINER KRG2-11-R3",
+    "precio": 9.0,
+    "antes": 35.0,
+    "descuento": 0.743,
+    "url": "https://www.click.gt/products/porta-llaves-s-biner-krg2-11-r3"
+  },
+  {
+    "tienda": "Click",
+    "nombre": "JUEGO DE TECLAS GPBT - PASTEL",
+    "precio": 49.0,
+    "antes": 399.0,
+    "descuento": 0.877,
+    "url": "https://www.click.gt/products/juego-de-teclas-gpbt-pastel"
+  },
+  {
+    "tienda": "Click",
+    "nombre": "JUEGO DE TECLAS GPBT - NEBULA",
+    "precio": 49.0,
+    "antes": 399.0,
+    "descuento": 0.877,
+    "url": "https://www.click.gt/products/juego-de-teclas-gpbt-nebula"
+  },
+  {
+    "tienda": "Click",
+    "nombre": "JUEGO DE TECLAS AURA V2 - PINK",
+    "precio": 49.0,
+    "antes": 299.0,
+    "descuento": 0.836,
+    "url": "https://www.click.gt/products/juego-de-teclas-aura-v2-pink"
+  },
+  {
+    "tienda": "Click",
+    "nombre": "BASE PARA TECLADO PERSONALIZADO FULL  GMMK-RGB-ISO",
+    "precio": 49.0,
+    "antes": 649.0,
+    "descuento": 0.924,
+    "url": "https://www.click.gt/products/base-para-teclado-personalizado-full-gmmk-rgb-iso"
+  },
+  {
     "tienda": "Elektra GT",
     "nombre": "Teclado y Mouse Dell KM300C-LTN Alámbricos USB para Computadora Color Negro",
     "precio": 149.0,
@@ -153,6 +193,14 @@
   },
   {
     "tienda": "Office Depot",
+    "nombre": "Lapices de colores marca Staedtler con mina pigmentada y resistente. Trazos suaves, intensos y mezclables, ideales para dibujo, coloreado y proyectos escolares.",
+    "precio": 188.7,
+    "antes": 629.0,
+    "descuento": 0.7,
+    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/L%C3%A1pices-de-colores/Lapices-de-colores-marca-Staedtler-con-mina-pigmentada-y-resistente-Trazos-suaves%2C-intensos-y-mezclables%2C-ideales-para-dibujo%2C-coloreado-y-proyectos-escolares-/p/1214003917"
+  },
+  {
+    "tienda": "Office Depot",
     "nombre": "Yeso marca Crayola para escultura, manualidades y proyectos artisticos. Mezcla y aplicacion sencillas para crear figuras, moldes y acabados decorativos.",
     "precio": 5.97,
     "antes": 19.9,
@@ -185,43 +233,11 @@
   },
   {
     "tienda": "Office Depot",
-    "nombre": "Bolígrafo de gel marca Top Team con tinta fluida y secado rápido. Trazo nítido y constante, ideal para escritura cómoda en clase, oficina y planners.",
-    "precio": 10.47,
-    "antes": 34.9,
-    "descuento": 0.7,
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Bol%C3%ADgrafos-de-gel/Bol%C3%ADgrafo-de-gel-marca-Top-Team-con-tinta-fluida-y-secado-r%C3%A1pido-Trazo-n%C3%ADtido-y-constante%2C-ideal-para-escritura-c%C3%B3moda-en-clase%2C-oficina-y-planners-/p/1214002819"
-  },
-  {
-    "tienda": "Office Depot",
     "nombre": "Grapas Eagle de uso pesado 23/24, caja con 1000 unidades. Capacidad para engrapar hasta 140 hojas. Fabricadas en alambre de acero reforzado. Compatibles con engrapadoras de uso pesado.",
     "precio": 5.97,
     "antes": 19.9,
     "descuento": 0.7,
     "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Grapas/Grapas-Eagle-de-uso-pesado-23-24%2C-caja-con-1000-unidades-Capacidad-para-engrapar-hasta-140-hojas-Fabricadas-en-alambre-de-acero-reforzado-Compatibles-con-engrapadoras-de-uso-pesado-/p/1209000187"
-  },
-  {
-    "tienda": "Office Depot",
-    "nombre": "Notas adhesivas marca Top Team reposicionables para recordatorios, marcar paginas y organizar ideas. Adhesivo que se despega sin danar, perfecto para estudio, oficina y planificacion.",
-    "precio": 11.97,
-    "antes": 39.9,
-    "descuento": 0.7,
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Notas-adhesivas/Notas-adhesivas-marca-Top-Team-reposicionables-para-recordatorios%2C-marcar-paginas-y-organizar-ideas-Adhesivo-que-se-despega-sin-danar%2C-perfecto-para-estudio%2C-oficina-y-planificacion-/p/1213000403"
-  },
-  {
-    "tienda": "Office Depot",
-    "nombre": "Notas adhesivas marca Top Team reposicionables para recordatorios, marcar paginas y organizar ideas. Adhesivo que se despega sin danar, perfecto para estudio, oficina y planificacion.",
-    "precio": 20.97,
-    "antes": 69.9,
-    "descuento": 0.7,
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Notas-adhesivas/Notas-adhesivas-marca-Top-Team-reposicionables-para-recordatorios%2C-marcar-paginas-y-organizar-ideas-Adhesivo-que-se-despega-sin-danar%2C-perfecto-para-estudio%2C-oficina-y-planificacion-/p/1213000405"
-  },
-  {
-    "tienda": "Office Depot",
-    "nombre": "Notas adhesivas marca Top Team reposicionables para recordatorios, marcar paginas y organizar ideas. Adhesivo que se despega sin danar, perfecto para estudio, oficina y planificacion.",
-    "precio": 23.97,
-    "antes": 79.9,
-    "descuento": 0.7,
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Notas-adhesivas/Notas-adhesivas-marca-Top-Team-reposicionables-para-recordatorios%2C-marcar-paginas-y-organizar-ideas-Adhesivo-que-se-despega-sin-danar%2C-perfecto-para-estudio%2C-oficina-y-planificacion-/p/1213000406"
   },
   {
     "tienda": "Walmart GT",
@@ -257,19 +273,19 @@
   },
   {
     "tienda": "Cemaco",
-    "nombre": "Filtro Canasta de Tela para Polvo",
-    "precio": 8.49,
-    "antes": 59.99,
-    "descuento": 0.858,
-    "url": "https://www.cemaco.com/filtro-de-tela-polvo-cl104121-makita-1025646/p"
-  },
-  {
-    "tienda": "Cemaco",
     "nombre": "Filtro Seco/Húmedo para Aspiradora",
     "precio": 11.99,
     "antes": 59.99,
     "descuento": 0.8,
     "url": "https://www.cemaco.com/filtro-secohumedo-para-aspiradora-stanley-807584/p"
+  },
+  {
+    "tienda": "Cemaco",
+    "nombre": "Filtro Canasta de Tela para Polvo",
+    "precio": 8.49,
+    "antes": 59.99,
+    "descuento": 0.858,
+    "url": "https://www.cemaco.com/filtro-de-tela-polvo-cl104121-makita-1025646/p"
   },
   {
     "tienda": "Cemaco",
@@ -390,46 +406,6 @@
     "antes": 39.99,
     "descuento": 0.75,
     "url": "https://www.cemaco.com/tubo-halogeno-de-118-mm-y-500-w-westinghouse-134102/p"
-  },
-  {
-    "tienda": "Simán",
-    "nombre": "Smartwatch Honor Choice 42mm",
-    "precio": 149.0,
-    "antes": 699.0,
-    "descuento": 0.787,
-    "url": "https://gt.siman.com/reloj-choice-negro-104681636/p"
-  },
-  {
-    "tienda": "Simán",
-    "nombre": "Toallitas Desmaquillantes Con Aloe Vera Piel Sensible 20 Unidades",
-    "precio": 8.0,
-    "antes": 29.0,
-    "descuento": 0.724,
-    "url": "https://gt.siman.com/toallitas-aloe-vera-20u-102109323/p"
-  },
-  {
-    "tienda": "Simán",
-    "nombre": "Toallitas Desmaquillantes Con Agua De Hamamelis & Flor De Naranjo Piel Grasa 20 Unidades",
-    "precio": 8.0,
-    "antes": 29.0,
-    "descuento": 0.724,
-    "url": "https://gt.siman.com/toallitas-desmaquillantes-agua-de-hamamelis-y-flor-de-naranjo-102109324/p"
-  },
-  {
-    "tienda": "Simán",
-    "nombre": "Toallitas Desmaquillantes Con Proteínas De Leche Todo Tipo De Piel 20 Unidades",
-    "precio": 8.0,
-    "antes": 29.0,
-    "descuento": 0.724,
-    "url": "https://gt.siman.com/toallitas-proteinas-de-leche-20u-102109322/p"
-  },
-  {
-    "tienda": "Simán",
-    "nombre": "Vestido multicolor a rayas para niña",
-    "precio": 41.0,
-    "antes": 139.0,
-    "descuento": 0.705,
-    "url": "https://gt.siman.com/vestido-manga-corta-estampado-azul-navy-blazer-de-nia-104197329/p"
   },
   {
     "tienda": "EPA",
@@ -1880,20 +1856,44 @@
     "url": "https://gt.epaenlinea.com/juguete-para-masticadores-intensos-palo-de-goma-30-cm.html"
   },
   {
-    "tienda": "Tecnofácil",
-    "nombre": "Mueble de cocina color nogal con lavatrastos negro",
-    "precio": 1199.0,
-    "antes": 4499.0,
-    "descuento": 0.733,
-    "url": "https://www.tecnofacil.com.gt/mueble-de-cocina-color-nogal-con-lavatrastos-negro-7ee0ad87"
+    "tienda": "Simán",
+    "nombre": "Smartwatch Honor Choice 42mm",
+    "precio": 149.0,
+    "antes": 699.0,
+    "descuento": 0.787,
+    "url": "https://gt.siman.com/reloj-choice-negro-104681636/p"
   },
   {
-    "tienda": "Tecnofácil",
-    "nombre": "Mueble de cocina color blanco con lavatrastos gris",
-    "precio": 1199.0,
-    "antes": 4499.0,
-    "descuento": 0.733,
-    "url": "https://www.tecnofacil.com.gt/mueble-de-cocina-color-blanco-con-lavatrastos-gris-abcd9d02"
+    "tienda": "Simán",
+    "nombre": "Toallitas Desmaquillantes Con Aloe Vera Piel Sensible 20 Unidades",
+    "precio": 8.0,
+    "antes": 29.0,
+    "descuento": 0.724,
+    "url": "https://gt.siman.com/toallitas-aloe-vera-20u-102109323/p"
+  },
+  {
+    "tienda": "Simán",
+    "nombre": "Toallitas Desmaquillantes Con Agua De Hamamelis & Flor De Naranjo Piel Grasa 20 Unidades",
+    "precio": 8.0,
+    "antes": 29.0,
+    "descuento": 0.724,
+    "url": "https://gt.siman.com/toallitas-desmaquillantes-agua-de-hamamelis-y-flor-de-naranjo-102109324/p"
+  },
+  {
+    "tienda": "Simán",
+    "nombre": "Toallitas Desmaquillantes Con Proteínas De Leche Todo Tipo De Piel 20 Unidades",
+    "precio": 8.0,
+    "antes": 29.0,
+    "descuento": 0.724,
+    "url": "https://gt.siman.com/toallitas-proteinas-de-leche-20u-102109322/p"
+  },
+  {
+    "tienda": "Simán",
+    "nombre": "Vestido multicolor a rayas para niña",
+    "precio": 41.0,
+    "antes": 139.0,
+    "descuento": 0.705,
+    "url": "https://gt.siman.com/vestido-manga-corta-estampado-azul-navy-blazer-de-nia-104197329/p"
   },
   {
     "tienda": "Max",
@@ -1920,11 +1920,19 @@
     "url": "https://www.max.com.gt/caja-educativa-colores-estimulacion-temprana-encjae-fa7363e6"
   },
   {
-    "tienda": "Novex",
-    "nombre": "Destornillador torx t15",
-    "precio": 2.29,
-    "antes": 11.0,
-    "descuento": 0.792,
-    "url": "https://www.novex.com.gt/producto/117466/Destornillador-torx-t15.html"
+    "tienda": "Tecnofácil",
+    "nombre": "Mueble de cocina color nogal con lavatrastos negro",
+    "precio": 1199.0,
+    "antes": 4499.0,
+    "descuento": 0.733,
+    "url": "https://www.tecnofacil.com.gt/mueble-de-cocina-color-nogal-con-lavatrastos-negro-7ee0ad87"
+  },
+  {
+    "tienda": "Tecnofácil",
+    "nombre": "Mueble de cocina color blanco con lavatrastos gris",
+    "precio": 1199.0,
+    "antes": 4499.0,
+    "descuento": 0.733,
+    "url": "https://www.tecnofacil.com.gt/mueble-de-cocina-color-blanco-con-lavatrastos-gris-abcd9d02"
   }
 ]
