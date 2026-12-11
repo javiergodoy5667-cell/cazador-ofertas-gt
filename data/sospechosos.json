@@ -1,5 +1,141 @@
 [
   {
+    "tienda": "Click",
+    "nombre": "PORTA LLAVES S-BINER KRG2-11-R3",
+    "precio": 9.0,
+    "antes": 35.0,
+    "descuento": 0.743,
+    "url": "https://www.click.gt/products/porta-llaves-s-biner-krg2-11-r3"
+  },
+  {
+    "tienda": "Click",
+    "nombre": "JUEGO DE TECLAS GPBT - PASTEL",
+    "precio": 49.0,
+    "antes": 399.0,
+    "descuento": 0.877,
+    "url": "https://www.click.gt/products/juego-de-teclas-gpbt-pastel"
+  },
+  {
+    "tienda": "Click",
+    "nombre": "JUEGO DE TECLAS GPBT - NEBULA",
+    "precio": 49.0,
+    "antes": 399.0,
+    "descuento": 0.877,
+    "url": "https://www.click.gt/products/juego-de-teclas-gpbt-nebula"
+  },
+  {
+    "tienda": "Click",
+    "nombre": "JUEGO DE TECLAS AURA V2 - PINK",
+    "precio": 49.0,
+    "antes": 299.0,
+    "descuento": 0.836,
+    "url": "https://www.click.gt/products/juego-de-teclas-aura-v2-pink"
+  },
+  {
+    "tienda": "Elektra GT",
+    "nombre": "Teclado y Mouse Dell KM300C-LTN Alámbricos USB para Computadora Color Negro",
+    "precio": 149.0,
+    "antes": 749.0,
+    "descuento": 0.801,
+    "url": "https://www.elektra.com.gt/teclado-y-mouse-dell-km300c-ltn-usb-30004220/p"
+  },
+  {
+    "tienda": "Elektra GT",
+    "nombre": "Regleta Forza 2200W 6 Tomas Universales PS-001G",
+    "precio": 55.0,
+    "antes": 499.0,
+    "descuento": 0.89,
+    "url": "https://www.elektra.com.gt/regleta-forza-6-tomas-ps-001g-30004227/p"
+  },
+  {
+    "tienda": "Elektra GT",
+    "nombre": "Cover Samsung Galaxy A11 Transparente",
+    "precio": 65.0,
+    "antes": 499.0,
+    "descuento": 0.87,
+    "url": "https://www.elektra.com.gt/cover-samsung-galaxy-a11-transparente-30004212/p"
+  },
+  {
+    "tienda": "Elektra GT",
+    "nombre": "Regulador Automático de Voltaje Forza 1000VA 500W 4 Salidas AC 2 USB FVR-1011USB Negro",
+    "precio": 149.0,
+    "antes": 635.0,
+    "descuento": 0.765,
+    "url": "https://www.elektra.com.gt/regulador-voltaje-forza-fvr-1011usb-30004218/p"
+  },
+  {
+    "tienda": "Elektra GT",
+    "nombre": "Cover Samsung Galaxy A11 +  Transparente",
+    "precio": 89.0,
+    "antes": 599.0,
+    "descuento": 0.851,
+    "url": "https://www.elektra.com.gt/cover-samsung-galaxy-a11-transparente-30004231/p"
+  },
+  {
+    "tienda": "Elektra GT",
+    "nombre": "Botella de Tinta Epson Magenta 544 EcoTank T544320-AL",
+    "precio": 110.0,
+    "antes": 499.0,
+    "descuento": 0.78,
+    "url": "https://www.elektra.com.gt/tinta-epson-magenta-544-t544320-al-30004236/p"
+  },
+  {
+    "tienda": "Elektra GT",
+    "nombre": "Mousepad Ergonomico KMP-100B con Reposamunecas Gel Negro",
+    "precio": 49.0,
+    "antes": 299.0,
+    "descuento": 0.836,
+    "url": "https://www.elektra.com.gt/mousepad-kmp-100b-ergonomico-negro-30004234/p"
+  },
+  {
+    "tienda": "Elektra GT",
+    "nombre": "Botella de Tinta Epson Amarilla 544 EcoTank T544420-AL",
+    "precio": 110.0,
+    "antes": 499.0,
+    "descuento": 0.78,
+    "url": "https://www.elektra.com.gt/tinta-epson-amarilla-544-t544420-al-30004228/p"
+  },
+  {
+    "tienda": "Elektra GT",
+    "nombre": "Botella de Tinta Epson Cyan 544 EcoTank T544220-AL",
+    "precio": 110.0,
+    "antes": 599.0,
+    "descuento": 0.816,
+    "url": "https://www.elektra.com.gt/tinta-epson-cyan-544-t544220-al-30004219/p"
+  },
+  {
+    "tienda": "Elektra GT",
+    "nombre": "Botella de Tinta Epson Negra 544 EcoTank T544120-AL",
+    "precio": 110.0,
+    "antes": 499.0,
+    "descuento": 0.78,
+    "url": "https://www.elektra.com.gt/tinta-epson-negra-544-t544120-al-30004208/p"
+  },
+  {
+    "tienda": "Elektra GT",
+    "nombre": "Sartén Picca Turín 18 cm PI0022ST",
+    "precio": 49.0,
+    "antes": 209.0,
+    "descuento": 0.766,
+    "url": "https://www.elektra.com.gt/sarten-picca-de-18-cms-pi0022st-40000941/p"
+  },
+  {
+    "tienda": "Elektra GT",
+    "nombre": "Audifonos Inalambricos Klip KWH010 BT con Sonido Estereo y Bateria 20 Horas Negro",
+    "precio": 149.0,
+    "antes": 695.0,
+    "descuento": 0.786,
+    "url": "https://www.elektra.com.gt/audifonos-klip-kwh010-bt-estereo-negro-30004213/p"
+  },
+  {
+    "tienda": "Elektra GT",
+    "nombre": "Audifonos Inalambricos Klip Xtreme KNH-300BK Con Cancelacion De Ruido Negro",
+    "precio": 199.0,
+    "antes": 695.0,
+    "descuento": 0.714,
+    "url": "https://www.elektra.com.gt/audifonos-bt-klip-knh300bk-negro-30004203/p"
+  },
+  {
     "tienda": "Office Depot",
     "nombre": "Marcadores marca Artline con tinta de alta cobertura y colores vibrantes. Versatiles para escuela, oficina, arte y manualidades.",
     "precio": 0.09,
@@ -49,6 +185,14 @@
   },
   {
     "tienda": "Office Depot",
+    "nombre": "SET CAVALIER ASTRONAUTA PARA",
+    "precio": 10.4,
+    "antes": 104.0,
+    "descuento": 0.9,
+    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Paquetes-escolares-y-sets/SET-CAVALIER-ASTRONAUTA-PARA/p/1218000439"
+  },
+  {
+    "tienda": "Office Depot",
     "nombre": "Marcador permanente marca Office Depot de tinta resistente al agua y al desvanecimiento. Escribe sobre papel, carton, plastico, metal, vidrio y madera. Ideal para etiquetar y rotular.",
     "precio": 4.62,
     "antes": 15.4,
@@ -65,67 +209,27 @@
   },
   {
     "tienda": "Office Depot",
-    "nombre": "Cinta de senalizacion marca tesa de alta visibilidad. Demarca areas, pasillos y zonas de riesgo en piso, paredes o equipos. Adhesion fuerte y colores brillantes para ambientes industriales y comercial",
-    "precio": 59.7,
-    "antes": 199.0,
+    "nombre": "Grapas Eagle de uso pesado 23/24, caja con 1000 unidades. Capacidad para engrapar hasta 140 hojas. Fabricadas en alambre de acero reforzado. Compatibles con engrapadoras de uso pesado.",
+    "precio": 5.97,
+    "antes": 19.9,
     "descuento": 0.7,
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Masking-tape/Cinta-de-senalizacion-marca-tesa-de-alta-visibilidad-Demarca-areas%2C-pasillos-y-zonas-de-riesgo-en-piso%2C-paredes-o-equipos-Adhesion-fuerte-y-colores-brillantes-para-ambientes-industriales-y-comercial/p/1213000587"
+    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Grapas/Grapas-Eagle-de-uso-pesado-23-24%2C-caja-con-1000-unidades-Capacidad-para-engrapar-hasta-140-hojas-Fabricadas-en-alambre-de-acero-reforzado-Compatibles-con-engrapadoras-de-uso-pesado-/p/1209000187"
   },
   {
-    "tienda": "Office Depot",
-    "nombre": "Bolígrafo de gel marca Top Team con tinta fluida y secado rápido. Trazo nítido y constante, ideal para escritura cómoda en clase, oficina y planners.",
-    "precio": 10.47,
-    "antes": 34.9,
-    "descuento": 0.7,
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Bol%C3%ADgrafos-de-gel/Bol%C3%ADgrafo-de-gel-marca-Top-Team-con-tinta-fluida-y-secado-r%C3%A1pido-Trazo-n%C3%ADtido-y-constante%2C-ideal-para-escritura-c%C3%B3moda-en-clase%2C-oficina-y-planners-/p/1214002819"
+    "tienda": "Walmart GT",
+    "nombre": "Espejo de vanidad LED para visera de coche espejo de maquillaje portátil con pantalla táctil luz ajustable de 3 Modos  Recargable por USB",
+    "precio": 90.0,
+    "antes": 350.0,
+    "descuento": 0.743,
+    "url": "https://www.walmart.com.gt/espejo-de-vanidad-led-para-visera-de-coche-espejo-de-maquillaje-116061/p"
   },
   {
-    "tienda": "Office Depot",
-    "nombre": "Notas adhesivas marca Top Team reposicionables para recordatorios, marcar paginas y organizar ideas. Adhesivo que se despega sin danar, perfecto para estudio, oficina y planificacion.",
-    "precio": 11.97,
-    "antes": 39.9,
-    "descuento": 0.7,
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Notas-adhesivas/Notas-adhesivas-marca-Top-Team-reposicionables-para-recordatorios%2C-marcar-paginas-y-organizar-ideas-Adhesivo-que-se-despega-sin-danar%2C-perfecto-para-estudio%2C-oficina-y-planificacion-/p/1213000403"
-  },
-  {
-    "tienda": "Office Depot",
-    "nombre": "Notas adhesivas marca Top Team reposicionables para recordatorios, marcar paginas y organizar ideas. Adhesivo que se despega sin danar, perfecto para estudio, oficina y planificacion.",
-    "precio": 20.97,
-    "antes": 69.9,
-    "descuento": 0.7,
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Notas-adhesivas/Notas-adhesivas-marca-Top-Team-reposicionables-para-recordatorios%2C-marcar-paginas-y-organizar-ideas-Adhesivo-que-se-despega-sin-danar%2C-perfecto-para-estudio%2C-oficina-y-planificacion-/p/1213000405"
-  },
-  {
-    "tienda": "Office Depot",
-    "nombre": "Notas adhesivas marca Top Team reposicionables para recordatorios, marcar paginas y organizar ideas. Adhesivo que se despega sin danar, perfecto para estudio, oficina y planificacion.",
-    "precio": 23.97,
-    "antes": 79.9,
-    "descuento": 0.7,
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Notas-adhesivas/Notas-adhesivas-marca-Top-Team-reposicionables-para-recordatorios%2C-marcar-paginas-y-organizar-ideas-Adhesivo-que-se-despega-sin-danar%2C-perfecto-para-estudio%2C-oficina-y-planificacion-/p/1213000406"
-  },
-  {
-    "tienda": "Cemaco",
-    "nombre": "Filtro Reusable de Tela para Aspirar en Seco 2.5 Gal",
-    "precio": 15.0,
-    "antes": 66.99,
-    "descuento": 0.776,
-    "url": "https://www.cemaco.com/filtro-reusable-para-seco-stanley-25-gal-stanley-1043332/p"
-  },
-  {
-    "tienda": "Cemaco",
-    "nombre": "Filtro de Espuma 2.5 Gal",
-    "precio": 15.0,
-    "antes": 69.99,
-    "descuento": 0.786,
-    "url": "https://www.cemaco.com/filtro-de-esponja-25-gal-stanley-1043096/p"
-  },
-  {
-    "tienda": "Cemaco",
-    "nombre": "Filtro Seco/Húmedo para Aspiradora",
-    "precio": 11.99,
-    "antes": 59.99,
-    "descuento": 0.8,
-    "url": "https://www.cemaco.com/filtro-secohumedo-para-aspiradora-stanley-807584/p"
+    "tienda": "Walmart GT",
+    "nombre": "Foco LED universal para faro de motocicleta, luz blanca brillante (alta y baja), con disipador de calor y driver estabilizador",
+    "precio": 84.0,
+    "antes": 290.0,
+    "descuento": 0.71,
+    "url": "https://www.walmart.com.gt/foco-led-universal-para-faro-de-motocicleta-luz-blanca-brillant-122856/p"
   },
   {
     "tienda": "Cemaco",
@@ -142,6 +246,38 @@
     "antes": 9.99,
     "descuento": 0.901,
     "url": "https://www.cemaco.com/aromatizante-para-auto-tipo-camisola-mundial-presentacion-surtida-1207242/p"
+  },
+  {
+    "tienda": "Cemaco",
+    "nombre": "Filtro de Aceite para Motor Tipo Cartucho CH10358",
+    "precio": 22.99,
+    "antes": 79.99,
+    "descuento": 0.713,
+    "url": "https://www.cemaco.com/filtro-de-aceite-p980-luber-finer-999906/p"
+  },
+  {
+    "tienda": "Cemaco",
+    "nombre": "Set de 5 Tuercas para Llanta",
+    "precio": 19.99,
+    "antes": 69.99,
+    "descuento": 0.714,
+    "url": "https://www.cemaco.com/set-de-tuercas-para-llanta-5-pzas-ig-tuning-1106972/p"
+  },
+  {
+    "tienda": "Cemaco",
+    "nombre": "Filtro de Aceite P967",
+    "precio": 29.99,
+    "antes": 119.99,
+    "descuento": 0.75,
+    "url": "https://www.cemaco.com/filtro-de-aceite-p967-luber-finer-1008301/p"
+  },
+  {
+    "tienda": "Cemaco",
+    "nombre": "Set de 5 Tuercas de Seguridad para Rueda 12 mm x 1.25 RH",
+    "precio": 15.99,
+    "antes": 89.99,
+    "descuento": 0.822,
+    "url": "https://www.cemaco.com/tuerca-para-carro-12-mm-x-125-rh-herrero-659349/p"
   },
   {
     "tienda": "Cemaco",
@@ -209,6 +345,22 @@
   },
   {
     "tienda": "Cemaco",
+    "nombre": "Lámpara Mata Insectos Recargable Nomad para Exterior",
+    "precio": 70.0,
+    "antes": 699.99,
+    "descuento": 0.9,
+    "url": "https://www.cemaco.com/lampara-mata-insectos--nomad-para-exteri-1162485b/p"
+  },
+  {
+    "tienda": "Cemaco",
+    "nombre": "Bombilla LED MR16 Luz Fría GU5.3 6W 450 lm",
+    "precio": 5.99,
+    "antes": 19.99,
+    "descuento": 0.7,
+    "url": "https://www.cemaco.com/bombillo-mr16-led-6500k-6w-450-lm-ace-1045471/p"
+  },
+  {
+    "tienda": "Cemaco",
     "nombre": "Ojo de Buey Empotrado LED de 10 W Color Blanco",
     "precio": 50.09,
     "antes": 166.99,
@@ -217,43 +369,19 @@
   },
   {
     "tienda": "Cemaco",
+    "nombre": "Timer Análogo para Uso en Interior 24 H 120V",
+    "precio": 29.99,
+    "antes": 124.99,
+    "descuento": 0.76,
+    "url": "https://www.cemaco.com/timer-analogo-para-uso-en-interior-prime-1031679/p"
+  },
+  {
+    "tienda": "Cemaco",
     "nombre": "Tubo Halógeno 118 mm 500W",
     "precio": 9.99,
     "antes": 39.99,
     "descuento": 0.75,
     "url": "https://www.cemaco.com/tubo-halogeno-de-118-mm-y-500-w-westinghouse-134102/p"
-  },
-  {
-    "tienda": "Simán",
-    "nombre": "Smartwatch Honor Choice 42mm",
-    "precio": 149.0,
-    "antes": 699.0,
-    "descuento": 0.787,
-    "url": "https://gt.siman.com/reloj-choice-negro-104681636/p"
-  },
-  {
-    "tienda": "Simán",
-    "nombre": "Vestido multicolor a rayas para niña",
-    "precio": 41.0,
-    "antes": 139.0,
-    "descuento": 0.705,
-    "url": "https://gt.siman.com/vestido-manga-corta-estampado-azul-navy-blazer-de-nia-104197329/p"
-  },
-  {
-    "tienda": "Simán",
-    "nombre": "Copa de plástico",
-    "precio": 11.0,
-    "antes": 39.0,
-    "descuento": 0.718,
-    "url": "https://gt.siman.com/copa-de-cerveza-104224509/p"
-  },
-  {
-    "tienda": "Simán",
-    "nombre": "Follaje artificial 50 cm",
-    "precio": 20.0,
-    "antes": 69.0,
-    "descuento": 0.71,
-    "url": "https://gt.siman.com/follaje-artificial-50cm-104404500/p"
   },
   {
     "tienda": "EPA",
@@ -601,14 +729,6 @@
   },
   {
     "tienda": "EPA",
-    "nombre": "Disco de corte rápido 24 dientes 6 1/2\" para madera kwb",
-    "precio": 49.95,
-    "antes": 169.0,
-    "descuento": 0.704,
-    "url": "https://gt.epaenlinea.com/disco-sierra-circular-6-1-2-24d.html"
-  },
-  {
-    "tienda": "EPA",
     "nombre": "Lija banda tela #100 de 3\"x24\" abracol",
     "precio": 3.25,
     "antes": 10.95,
@@ -674,9 +794,9 @@
   {
     "tienda": "EPA",
     "nombre": "Corona de navidad dorada",
-    "precio": 119.0,
+    "precio": 39.95,
     "antes": 399.0,
-    "descuento": 0.702,
+    "descuento": 0.9,
     "url": "https://gt.epaenlinea.com/corona-de-navidad-dorada.html"
   },
   {
@@ -1134,22 +1254,6 @@
     "antes": 96.95,
     "descuento": 0.706,
     "url": "https://gt.epaenlinea.com/disco-zirconio-laminado-7-x7-8-grano-36.html"
-  },
-  {
-    "tienda": "EPA",
-    "nombre": "Juego para esmeriladora angular - 3pc",
-    "precio": 54.5,
-    "antes": 189.0,
-    "descuento": 0.712,
-    "url": "https://gt.epaenlinea.com/juego-para-esmeriladora-angular-3pc.html"
-  },
-  {
-    "tienda": "EPA",
-    "nombre": "Portaelectrodo 500 amp profesional (wt53868)",
-    "precio": 155.0,
-    "antes": 525.0,
-    "descuento": 0.705,
-    "url": "https://gt.epaenlinea.com/portaelectrodo-500-amp-profesional-wt53868.html"
   },
   {
     "tienda": "EPA",
@@ -1649,14 +1753,6 @@
   },
   {
     "tienda": "EPA",
-    "nombre": "Manguera 1-1/2\" para filtro. 2 m",
-    "precio": 44.5,
-    "antes": 149.0,
-    "descuento": 0.701,
-    "url": "https://gt.epaenlinea.com/manguera-1-1-2-para-filtro-2-m.html"
-  },
-  {
-    "tienda": "EPA",
     "nombre": "Repuesto para cebos de pulgas victor",
     "precio": 19.95,
     "antes": 68.5,
@@ -1704,20 +1800,20 @@
     "url": "https://gt.epaenlinea.com/juguete-para-masticadores-intensos-palo-de-goma-30-cm.html"
   },
   {
-    "tienda": "Tecnofácil",
-    "nombre": "Mueble de cocina color nogal con lavatrastos negro",
-    "precio": 1199.0,
-    "antes": 4499.0,
-    "descuento": 0.733,
-    "url": "https://www.tecnofacil.com.gt/mueble-de-cocina-color-nogal-con-lavatrastos-negro-7ee0ad87"
+    "tienda": "Simán",
+    "nombre": "Smartwatch Honor Choice 42mm",
+    "precio": 149.0,
+    "antes": 699.0,
+    "descuento": 0.787,
+    "url": "https://gt.siman.com/reloj-choice-negro-104681636/p"
   },
   {
-    "tienda": "Tecnofácil",
-    "nombre": "Mueble de cocina color blanco con lavatrastos gris",
-    "precio": 1199.0,
-    "antes": 4499.0,
-    "descuento": 0.733,
-    "url": "https://www.tecnofacil.com.gt/mueble-de-cocina-color-blanco-con-lavatrastos-gris-abcd9d02"
+    "tienda": "Simán",
+    "nombre": "Vestido multicolor a rayas para niña",
+    "precio": 41.0,
+    "antes": 139.0,
+    "descuento": 0.705,
+    "url": "https://gt.siman.com/vestido-manga-corta-estampado-azul-navy-blazer-de-nia-104197329/p"
   },
   {
     "tienda": "Max",
@@ -1742,5 +1838,21 @@
     "antes": 335.0,
     "descuento": 0.704,
     "url": "https://www.max.com.gt/caja-educativa-colores-estimulacion-temprana-encjae-fa7363e6"
+  },
+  {
+    "tienda": "Tecnofácil",
+    "nombre": "Mueble de cocina color nogal con lavatrastos negro",
+    "precio": 1199.0,
+    "antes": 4499.0,
+    "descuento": 0.733,
+    "url": "https://www.tecnofacil.com.gt/mueble-de-cocina-color-nogal-con-lavatrastos-negro-7ee0ad87"
+  },
+  {
+    "tienda": "Tecnofácil",
+    "nombre": "Mueble de cocina color blanco con lavatrastos gris",
+    "precio": 1199.0,
+    "antes": 4499.0,
+    "descuento": 0.733,
+    "url": "https://www.tecnofacil.com.gt/mueble-de-cocina-color-blanco-con-lavatrastos-gris-abcd9d02"
   }
 ]
