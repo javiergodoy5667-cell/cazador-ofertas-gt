@@ -137,14 +137,6 @@
   },
   {
     "tienda": "Office Depot",
-    "nombre": "Marcadores marca Artline con tinta de alta cobertura y colores vibrantes. Versatiles para escuela, oficina, arte y manualidades.",
-    "precio": 0.09,
-    "antes": 8.9,
-    "descuento": 0.99,
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Resaltador/Marcadores-marca-Artline-con-tinta-de-alta-cobertura-y-colores-vibrantes-Versatiles-para-escuela%2C-oficina%2C-arte-y-manualidades-/p/1214004485"
-  },
-  {
-    "tienda": "Office Depot",
     "nombre": "Boligrafo marca Office Depot de tinta fluida y trazo uniforme. Escritura comoda y duradera para uso diario en escuela y oficina.",
     "precio": 2.49,
     "antes": 24.9,
@@ -177,19 +169,27 @@
   },
   {
     "tienda": "Office Depot",
-    "nombre": "Set escolar marca Staedtler con útiles complementarios listos para usar. Ahorra tiempo y dinero con productos coordinados para escuela, oficina o regalo.",
-    "precio": 149.7,
-    "antes": 499.0,
-    "descuento": 0.7,
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Paquetes-escolares-y-sets/Set-escolar-marca-Staedtler-con-%C3%BAtiles-complementarios-listos-para-usar-Ahorra-tiempo-y-dinero-con-productos-coordinados-para-escuela%2C-oficina-o-regalo-/p/1214003940"
-  },
-  {
-    "tienda": "Office Depot",
     "nombre": "SET CAVALIER ASTRONAUTA PARA",
     "precio": 10.4,
     "antes": 104.0,
     "descuento": 0.9,
     "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Paquetes-escolares-y-sets/SET-CAVALIER-ASTRONAUTA-PARA/p/1218000439"
+  },
+  {
+    "tienda": "Office Depot",
+    "nombre": "Marcador permanente marca Office Depot de tinta resistente al agua y al desvanecimiento. Escribe sobre papel, carton, plastico, metal, vidrio y madera. Ideal para etiquetar y rotular.",
+    "precio": 4.62,
+    "antes": 15.4,
+    "descuento": 0.7,
+    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Marcadores-permanentes/Marcador-permanente-marca-Office-Depot-de-tinta-resistente-al-agua-y-al-desvanecimiento-Escribe-sobre-papel%2C-carton%2C-plastico%2C-metal%2C-vidrio-y-madera-Ideal-para-etiquetar-y-rotular-/p/1214000101"
+  },
+  {
+    "tienda": "Office Depot",
+    "nombre": "Marcadores marca Artline con tinta de alta cobertura y colores vibrantes. Versatiles para escuela, oficina, arte y manualidades.",
+    "precio": 0.09,
+    "antes": 8.9,
+    "descuento": 0.99,
+    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Resaltador/Marcadores-marca-Artline-con-tinta-de-alta-cobertura-y-colores-vibrantes-Versatiles-para-escuela%2C-oficina%2C-arte-y-manualidades-/p/1214004485"
   },
   {
     "tienda": "Office Depot",
@@ -200,36 +200,12 @@
     "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Goma-Blanca/Goma-liquida-marca-Elmer-s-de-uso-escolar-y-multiproposito-Pega-papel%2C-carton-y-foamy-con-secado-transparente-Formula-lavable%2C-segura-para-ninos-y-de-aplicacion-controlada-/p/1213000260"
   },
   {
-    "tienda": "Office Depot",
-    "nombre": "Cinta de senalizacion marca tesa de alta visibilidad. Demarca areas, pasillos y zonas de riesgo en piso, paredes o equipos. Adhesion fuerte y colores brillantes para ambientes industriales y comercial",
-    "precio": 59.7,
-    "antes": 199.0,
-    "descuento": 0.7,
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Masking-tape/Cinta-de-senalizacion-marca-tesa-de-alta-visibilidad-Demarca-areas%2C-pasillos-y-zonas-de-riesgo-en-piso%2C-paredes-o-equipos-Adhesion-fuerte-y-colores-brillantes-para-ambientes-industriales-y-comercial/p/1213000587"
-  },
-  {
     "tienda": "La Torre",
     "nombre": "Papaya Tainung Jakovi Peso Máximo 4Lb.",
     "precio": 4.54,
     "antes": 25.65,
     "descuento": 0.823,
     "url": "https://www.latorre.com.gt/papaya-tainung-jakovi-peso-maximo-4lb--66647/p"
-  },
-  {
-    "tienda": "Walmart GT",
-    "nombre": "Espejo de vanidad LED para visera de coche espejo de maquillaje portátil con pantalla táctil luz ajustable de 3 Modos  Recargable por USB",
-    "precio": 90.0,
-    "antes": 350.0,
-    "descuento": 0.743,
-    "url": "https://www.walmart.com.gt/espejo-de-vanidad-led-para-visera-de-coche-espejo-de-maquillaje-116061/p"
-  },
-  {
-    "tienda": "Walmart GT",
-    "nombre": "Foco LED universal para faro de motocicleta, luz blanca brillante (alta y baja), con disipador de calor y driver estabilizador",
-    "precio": 84.0,
-    "antes": 290.0,
-    "descuento": 0.71,
-    "url": "https://www.walmart.com.gt/foco-led-universal-para-faro-de-motocicleta-luz-blanca-brillant-122856/p"
   },
   {
     "tienda": "Cemaco",
@@ -278,6 +254,22 @@
     "antes": 89.99,
     "descuento": 0.822,
     "url": "https://www.cemaco.com/tuerca-para-carro-12-mm-x-125-rh-herrero-659349/p"
+  },
+  {
+    "tienda": "Cemaco",
+    "nombre": "Pachón de Vidrio de 1.46 L con Medidor - Color Surtido",
+    "precio": 12.99,
+    "antes": 49.99,
+    "descuento": 0.74,
+    "url": "https://www.cemaco.com/pachon-transparente-con-medidor-146-l-colores-surtidos-1135023/p"
+  },
+  {
+    "tienda": "Cemaco",
+    "nombre": "Frasco de Vidrio de 1.25 L con Tapadera en Color Gris",
+    "precio": 9.99,
+    "antes": 39.99,
+    "descuento": 0.75,
+    "url": "https://www.cemaco.com/frasco-con-tapa-1-25-lt-1133464b/p"
   },
   {
     "tienda": "Cemaco",
@@ -330,9 +322,9 @@
   {
     "tienda": "Cemaco",
     "nombre": "Bombillo Empotrable Mr16 LED Gu5.3 Luz de Día",
-    "precio": 5.99,
+    "precio": 4.0,
     "antes": 20.0,
-    "descuento": 0.701,
+    "descuento": 0.8,
     "url": "https://www.cemaco.com/bombillo-mr16-led-6500k-gu53-7w-dim-550-ace-1045474/p"
   },
   {
@@ -345,18 +337,26 @@
   },
   {
     "tienda": "Cemaco",
-    "nombre": "Lámpara Mata Insectos Recargable Nomad para Exterior",
-    "precio": 70.0,
-    "antes": 699.99,
-    "descuento": 0.9,
-    "url": "https://www.cemaco.com/lampara-mata-insectos--nomad-para-exteri-1162485b/p"
+    "nombre": "Ventilador de Techo con Luz - Varios Tamaños",
+    "precio": 239.8,
+    "antes": 1199.0,
+    "descuento": 0.8,
+    "url": "https://www.cemaco.com/ventilador-de-techo-con-luz-hunter-varios-tamanos-974886/p"
+  },
+  {
+    "tienda": "Cemaco",
+    "nombre": "Lámpara de Mesa Asimétrica E27 40W - Colores Surtidos",
+    "precio": 29.0,
+    "antes": 144.99,
+    "descuento": 0.8,
+    "url": "https://www.cemaco.com/lampara-asimetrica-moderna-de-mesa-colores-surtidos-zlumini-1112381/p"
   },
   {
     "tienda": "Cemaco",
     "nombre": "Bombilla LED MR16 Luz Fría GU5.3 6W 450 lm",
-    "precio": 5.99,
+    "precio": 4.0,
     "antes": 19.99,
-    "descuento": 0.7,
+    "descuento": 0.8,
     "url": "https://www.cemaco.com/bombillo-mr16-led-6500k-6w-450-lm-ace-1045471/p"
   },
   {
@@ -369,19 +369,27 @@
   },
   {
     "tienda": "Cemaco",
-    "nombre": "Timer Análogo para Uso en Interior 24 H 120V",
-    "precio": 29.99,
-    "antes": 124.99,
-    "descuento": 0.76,
-    "url": "https://www.cemaco.com/timer-analogo-para-uso-en-interior-prime-1031679/p"
-  },
-  {
-    "tienda": "Cemaco",
     "nombre": "Tubo Halógeno 118 mm 500W",
     "precio": 9.99,
     "antes": 39.99,
     "descuento": 0.75,
     "url": "https://www.cemaco.com/tubo-halogeno-de-118-mm-y-500-w-westinghouse-134102/p"
+  },
+  {
+    "tienda": "Walmart GT",
+    "nombre": "Espejo de vanidad LED para visera de coche espejo de maquillaje portátil con pantalla táctil luz ajustable de 3 Modos  Recargable por USB",
+    "precio": 90.0,
+    "antes": 350.0,
+    "descuento": 0.743,
+    "url": "https://www.walmart.com.gt/espejo-de-vanidad-led-para-visera-de-coche-espejo-de-maquillaje-116061/p"
+  },
+  {
+    "tienda": "Walmart GT",
+    "nombre": "Foco LED universal para faro de motocicleta, luz blanca brillante (alta y baja), con disipador de calor y driver estabilizador",
+    "precio": 84.0,
+    "antes": 290.0,
+    "descuento": 0.71,
+    "url": "https://www.walmart.com.gt/foco-led-universal-para-faro-de-motocicleta-luz-blanca-brillant-122856/p"
   },
   {
     "tienda": "EPA",
@@ -1809,27 +1817,35 @@
   },
   {
     "tienda": "Simán",
+    "nombre": "Toallitas Desmaquillantes Con Aloe Vera Piel Sensible 20 Unidades",
+    "precio": 8.0,
+    "antes": 29.0,
+    "descuento": 0.724,
+    "url": "https://gt.siman.com/toallitas-aloe-vera-20u-102109323/p"
+  },
+  {
+    "tienda": "Simán",
+    "nombre": "Toallitas Desmaquillantes Con Agua De Hamamelis & Flor De Naranjo Piel Grasa 20 Unidades",
+    "precio": 8.0,
+    "antes": 29.0,
+    "descuento": 0.724,
+    "url": "https://gt.siman.com/toallitas-desmaquillantes-agua-de-hamamelis-y-flor-de-naranjo-102109324/p"
+  },
+  {
+    "tienda": "Simán",
+    "nombre": "Toallitas Desmaquillantes Con Proteínas De Leche Todo Tipo De Piel 20 Unidades",
+    "precio": 8.0,
+    "antes": 29.0,
+    "descuento": 0.724,
+    "url": "https://gt.siman.com/toallitas-proteinas-de-leche-20u-102109322/p"
+  },
+  {
+    "tienda": "Simán",
     "nombre": "Vestido multicolor a rayas para niña",
     "precio": 41.0,
     "antes": 139.0,
     "descuento": 0.705,
     "url": "https://gt.siman.com/vestido-manga-corta-estampado-azul-navy-blazer-de-nia-104197329/p"
-  },
-  {
-    "tienda": "Tecnofácil",
-    "nombre": "Mueble de cocina color nogal con lavatrastos negro",
-    "precio": 1199.0,
-    "antes": 4499.0,
-    "descuento": 0.733,
-    "url": "https://www.tecnofacil.com.gt/mueble-de-cocina-color-nogal-con-lavatrastos-negro-7ee0ad87"
-  },
-  {
-    "tienda": "Tecnofácil",
-    "nombre": "Mueble de cocina color blanco con lavatrastos gris",
-    "precio": 1199.0,
-    "antes": 4499.0,
-    "descuento": 0.733,
-    "url": "https://www.tecnofacil.com.gt/mueble-de-cocina-color-blanco-con-lavatrastos-gris-abcd9d02"
   },
   {
     "tienda": "Max",
@@ -1856,27 +1872,19 @@
     "url": "https://www.max.com.gt/caja-educativa-colores-estimulacion-temprana-encjae-fa7363e6"
   },
   {
-    "tienda": "Novex",
-    "nombre": "Broca para esmerilado de metal hss 1/16 in",
-    "precio": 0.89,
-    "antes": 3.0,
-    "descuento": 0.703,
-    "url": "https://www.novex.com.gt/producto/59101/Broca-para-esmerilado-de-metal-hss-1|16-in.html"
+    "tienda": "Tecnofácil",
+    "nombre": "Mueble de cocina color nogal con lavatrastos negro",
+    "precio": 1199.0,
+    "antes": 4499.0,
+    "descuento": 0.733,
+    "url": "https://www.tecnofacil.com.gt/mueble-de-cocina-color-nogal-con-lavatrastos-negro-7ee0ad87"
   },
   {
-    "tienda": "Novex",
-    "nombre": "Broca para esmerilado de metal hss 21/64 pulgada",
-    "precio": 7.59,
-    "antes": 26.0,
-    "descuento": 0.708,
-    "url": "https://www.novex.com.gt/producto/59118/Broca-para-esmerilado-de-metal-hss-21|64-pulgada.html"
-  },
-  {
-    "tienda": "Novex",
-    "nombre": "Broca para esmerilado de metal hss 25/64 pulgada",
-    "precio": 10.19,
-    "antes": 34.0,
-    "descuento": 0.7,
-    "url": "https://www.novex.com.gt/producto/59122/Broca-para-esmerilado-de-metal-hss-25|64-pulgada.html"
+    "tienda": "Tecnofácil",
+    "nombre": "Mueble de cocina color blanco con lavatrastos gris",
+    "precio": 1199.0,
+    "antes": 4499.0,
+    "descuento": 0.733,
+    "url": "https://www.tecnofacil.com.gt/mueble-de-cocina-color-blanco-con-lavatrastos-gris-abcd9d02"
   }
 ]
