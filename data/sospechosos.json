@@ -193,6 +193,14 @@
   },
   {
     "tienda": "Office Depot",
+    "nombre": "SET CAVALIER ASTRONAUTA PARA",
+    "precio": 10.4,
+    "antes": 104.0,
+    "descuento": 0.9,
+    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Paquetes-escolares-y-sets/SET-CAVALIER-ASTRONAUTA-PARA/p/1218000439"
+  },
+  {
+    "tienda": "Office Depot",
     "nombre": "Marcador permanente marca Office Depot de tinta resistente al agua y al desvanecimiento. Escribe sobre papel, carton, plastico, metal, vidrio y madera. Ideal para etiquetar y rotular.",
     "precio": 4.62,
     "antes": 15.4,
@@ -254,22 +262,6 @@
     "antes": 69.99,
     "descuento": 0.714,
     "url": "https://www.cemaco.com/set-de-tuercas-para-llanta-5-pzas-ig-tuning-1106972/p"
-  },
-  {
-    "tienda": "Cemaco",
-    "nombre": "Filtro de Aceite P967",
-    "precio": 29.99,
-    "antes": 119.99,
-    "descuento": 0.75,
-    "url": "https://www.cemaco.com/filtro-de-aceite-p967-luber-finer-1008301/p"
-  },
-  {
-    "tienda": "Cemaco",
-    "nombre": "Set de 5 Tuercas de Seguridad para Rueda 12 mm x 1.25 RH",
-    "precio": 15.99,
-    "antes": 89.99,
-    "descuento": 0.822,
-    "url": "https://www.cemaco.com/tuerca-para-carro-12-mm-x-125-rh-herrero-659349/p"
   },
   {
     "tienda": "Cemaco",
@@ -360,14 +352,6 @@
     "url": "https://www.cemaco.com/tubo-halogeno-de-118-mm-y-500-w-westinghouse-134102/p"
   },
   {
-    "tienda": "La Torre",
-    "nombre": "Papaya Tainung Jakovi Peso Máximo 4Lb.",
-    "precio": 4.54,
-    "antes": 25.65,
-    "descuento": 0.823,
-    "url": "https://www.latorre.com.gt/papaya-tainung-jakovi-peso-maximo-4lb--66647/p"
-  },
-  {
     "tienda": "Walmart GT",
     "nombre": "Espejo de vanidad LED para visera de coche espejo de maquillaje portátil con pantalla táctil luz ajustable de 3 Modos  Recargable por USB",
     "precio": 90.0,
@@ -393,11 +377,35 @@
   },
   {
     "tienda": "Simán",
-    "nombre": "Vestido multicolor a rayas para niña",
-    "precio": 41.0,
-    "antes": 139.0,
-    "descuento": 0.705,
-    "url": "https://gt.siman.com/vestido-manga-corta-estampado-azul-navy-blazer-de-nia-104197329/p"
+    "nombre": "Cubrecama Detalles de poliéster diseño sólido",
+    "precio": 149.0,
+    "antes": 499.0,
+    "descuento": 0.701,
+    "url": "https://gt.siman.com/cubrecama-2pc-plein-air-celeste-twin-104984734/p"
+  },
+  {
+    "tienda": "Simán",
+    "nombre": "Copa de plástico",
+    "precio": 11.0,
+    "antes": 39.0,
+    "descuento": 0.718,
+    "url": "https://gt.siman.com/copa-de-cerveza-104224509/p"
+  },
+  {
+    "tienda": "Simán",
+    "nombre": "Follaje artificial 50 cm",
+    "precio": 20.0,
+    "antes": 69.0,
+    "descuento": 0.71,
+    "url": "https://gt.siman.com/follaje-artificial-50cm-104404500/p"
+  },
+  {
+    "tienda": "Simán",
+    "nombre": "Cucharón escurridor",
+    "precio": 10.0,
+    "antes": 35.0,
+    "descuento": 0.714,
+    "url": "https://gt.siman.com/toalla-lo-nuestro-100834708/p"
   },
   {
     "tienda": "EPA",
@@ -1816,6 +1824,22 @@
     "url": "https://gt.epaenlinea.com/juguete-para-masticadores-intensos-palo-de-goma-30-cm.html"
   },
   {
+    "tienda": "Tecnofácil",
+    "nombre": "Mueble de cocina color nogal con lavatrastos negro",
+    "precio": 1199.0,
+    "antes": 4499.0,
+    "descuento": 0.733,
+    "url": "https://www.tecnofacil.com.gt/mueble-de-cocina-color-nogal-con-lavatrastos-negro-7ee0ad87"
+  },
+  {
+    "tienda": "Tecnofácil",
+    "nombre": "Mueble de cocina color blanco con lavatrastos gris",
+    "precio": 1199.0,
+    "antes": 4499.0,
+    "descuento": 0.733,
+    "url": "https://www.tecnofacil.com.gt/mueble-de-cocina-color-blanco-con-lavatrastos-gris-abcd9d02"
+  },
+  {
     "tienda": "Max",
     "nombre": "Mueble de cocina color blanco con lavatrastos gris",
     "precio": 1199.0,
@@ -1838,21 +1862,5 @@
     "antes": 335.0,
     "descuento": 0.704,
     "url": "https://www.max.com.gt/caja-educativa-colores-estimulacion-temprana-encjae-fa7363e6"
-  },
-  {
-    "tienda": "Tecnofácil",
-    "nombre": "Mueble de cocina color nogal con lavatrastos negro",
-    "precio": 1199.0,
-    "antes": 4499.0,
-    "descuento": 0.733,
-    "url": "https://www.tecnofacil.com.gt/mueble-de-cocina-color-nogal-con-lavatrastos-negro-7ee0ad87"
-  },
-  {
-    "tienda": "Tecnofácil",
-    "nombre": "Mueble de cocina color blanco con lavatrastos gris",
-    "precio": 1199.0,
-    "antes": 4499.0,
-    "descuento": 0.733,
-    "url": "https://www.tecnofacil.com.gt/mueble-de-cocina-color-blanco-con-lavatrastos-gris-abcd9d02"
   }
 ]
