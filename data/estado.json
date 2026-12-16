@@ -1,96 +1,86 @@
 {
-  "ultima_corrida": "2026-12-15T23:42:55-06:00",
-  "duracion_seg": 457.6,
-  "productos_leidos": 46332,
-  "dias_historial": 50,
+  "ultima_corrida": "2026-12-16T10:43:52-06:00",
+  "duracion_seg": 434.6,
+  "productos_leidos": 42931,
+  "dias_historial": 51,
   "con_ean": {
-    "Elektra GT": 671,
-    "La Torre": 5596,
-    "Cemaco": 2712,
-    "Walmart GT": 5944,
-    "Simán": 2318,
-    "Max": 1058,
-    "Tecnofácil": 986
+    "Elektra GT": 669,
+    "La Torre": 5741,
+    "Walmart GT": 5952,
+    "Cemaco": 2511,
+    "Simán": 2320,
+    "Tecnofácil": 890,
+    "Max": 990
   },
   "reporte_tiendas": {
-    "Click": {
-      "productos": 1463,
-      "con_ean": 0,
-      "dias_historial": 49
-    },
     "Elektra GT": {
-      "productos": 941,
-      "con_ean": 671,
-      "dias_historial": 50
-    },
-    "Office Depot": {
-      "productos": 3514,
-      "con_ean": 0,
-      "dias_historial": 49
+      "productos": 939,
+      "con_ean": 669,
+      "dias_historial": 51
     },
     "La Curacao": {
       "productos": 269,
+      "con_ean": 0,
+      "dias_historial": 51
+    },
+    "Office Depot": {
+      "productos": 3334,
       "con_ean": 0,
       "dias_historial": 50
     },
     "El Gallo más Gallo": {
       "productos": 56,
       "con_ean": 0,
-      "dias_historial": 49
+      "dias_historial": 50
     },
     "La Torre": {
-      "productos": 5993,
-      "con_ean": 5596,
-      "dias_historial": 50
-    },
-    "Cemaco": {
-      "productos": 5889,
-      "con_ean": 2712,
-      "dias_historial": 50
+      "productos": 5959,
+      "con_ean": 5741,
+      "dias_historial": 51
     },
     "Walmart GT": {
-      "productos": 5945,
-      "con_ean": 5944,
-      "dias_historial": 50
+      "productos": 5953,
+      "con_ean": 5952,
+      "dias_historial": 51
+    },
+    "Cemaco": {
+      "productos": 5835,
+      "con_ean": 2511,
+      "dias_historial": 51
     },
     "PriceSmart": {
-      "productos": 477,
+      "productos": 478,
       "con_ean": 0,
-      "dias_historial": 49
-    },
-    "Simán": {
-      "productos": 5832,
-      "con_ean": 2318,
       "dias_historial": 50
     },
     "EPA": {
-      "productos": 9482,
-      "con_ean": 0,
-      "dias_historial": 49
-    },
-    "Intelaf": {
-      "productos": 175,
+      "productos": 9477,
       "con_ean": 0,
       "dias_historial": 50
     },
-    "Max": {
-      "productos": 3146,
-      "con_ean": 1058,
-      "dias_historial": 49
+    "Simán": {
+      "productos": 5836,
+      "con_ean": 2320,
+      "dias_historial": 51
+    },
+    "Intelaf": {
+      "productos": 172,
+      "con_ean": 0,
+      "dias_historial": 50
     },
     "Tecnofácil": {
-      "productos": 2986,
-      "con_ean": 986,
-      "dias_historial": 49
+      "productos": 2392,
+      "con_ean": 890,
+      "dias_historial": 50
     },
-    "Novex": {
-      "productos": 164,
-      "con_ean": 0,
-      "dias_historial": 49
+    "Max": {
+      "productos": 2231,
+      "con_ean": 990,
+      "dias_historial": 50
     }
   },
-  "coincidencias": 3812,
-  "antes_inflado": 1240,
+  "coincidencias": 3883,
+  "antes_inflado": 1219,
   "inflado_ejemplos": [
     {
       "nombre": "Ventilador de Pared Navia M018P",
@@ -117,44 +107,43 @@
       "url": "https://www.elektra.com.gt/juego-de-sarten-picca-de-3-piezas-pi003ssmu-c-10004534/p"
     },
     {
-      "nombre": "Bocina Portátil LG Stage 301",
-      "tienda": "Elektra GT",
-      "antes": 2299.0,
-      "precio": 1895.0,
-      "max_otro": 1796.0,
-      "url": "https://www.elektra.com.gt/bocina-portatil-lg-stage-301-5004933/p"
-    },
-    {
       "nombre": "Minicomponente Vertical LG, RNC9, Woofer Dual para Graves, S",
       "tienda": "Elektra GT",
       "antes": 4299.0,
       "precio": 2995.0,
       "max_otro": 2996.0,
       "url": "https://www.elektra.com.gt/minicomponente-vertical-lg-rnc9-5004423/p"
+    },
+    {
+      "nombre": "Frijoles Volteados Negros La Chula Doypack",
+      "tienda": "La Torre",
+      "antes": 10.9,
+      "precio": 10.9,
+      "max_otro": 8.9,
+      "url": "https://www.latorre.com.gt/frijoles-volteados-negros-la-chula-doypack-2047782/p"
     }
   ],
   "ofertas_por_nivel": {
-    "error": 4,
-    "muy_buena": 174,
-    "loca": 8,
-    "buena": 74,
-    "agotado": 22
+    "muy_buena": 145,
+    "loca": 10,
+    "buena": 139,
+    "agotado": 26
   },
   "fuentes": {
     "recolectores.click": {
-      "productos": 1634,
-      "estado": "OK"
+      "productos": 0,
+      "estado": "ROTA"
     },
     "recolectores.elektra": {
-      "productos": 993,
-      "estado": "OK"
-    },
-    "recolectores.officedepot": {
-      "productos": 3752,
+      "productos": 991,
       "estado": "OK"
     },
     "recolectores.lacuracao": {
       "productos": 286,
+      "estado": "OK"
+    },
+    "recolectores.officedepot": {
+      "productos": 3574,
       "estado": "OK"
     },
     "recolectores.elgallo": {
@@ -162,44 +151,44 @@
       "estado": "OK"
     },
     "recolectores.la_torre": {
-      "productos": 6012,
-      "estado": "OK"
-    },
-    "recolectores.cemaco": {
-      "productos": 6043,
+      "productos": 6001,
       "estado": "OK"
     },
     "recolectores.walmart": {
-      "productos": 6030,
+      "productos": 6039,
+      "estado": "OK"
+    },
+    "recolectores.cemaco": {
+      "productos": 6001,
       "estado": "OK"
     },
     "recolectores.pricesmart": {
-      "productos": 496,
-      "estado": "OK"
-    },
-    "recolectores.siman": {
-      "productos": 6025,
+      "productos": 497,
       "estado": "OK"
     },
     "recolectores.epa": {
-      "productos": 9795,
+      "productos": 9790,
+      "estado": "OK"
+    },
+    "recolectores.siman": {
+      "productos": 6029,
       "estado": "OK"
     },
     "recolectores.intelaf": {
-      "productos": 239,
-      "estado": "OK"
-    },
-    "recolectores.max_gt": {
-      "productos": 3312,
+      "productos": 234,
       "estado": "OK"
     },
     "recolectores.tecnofacil": {
-      "productos": 3170,
+      "productos": 2528,
+      "estado": "OK"
+    },
+    "recolectores.max_gt": {
+      "productos": 2369,
       "estado": "OK"
     },
     "recolectores.novex": {
-      "productos": 164,
-      "estado": "OK"
+      "productos": 0,
+      "estado": "ROTA"
     }
   },
   "fallos": []
