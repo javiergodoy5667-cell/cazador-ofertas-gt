@@ -27,7 +27,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:59-06:00",
+    "visto_en": "2026-12-17T15:48:42-06:00",
     "alerta_nueva": true
   },
   {
@@ -57,8 +57,70 @@
     "puntaje": 83.2,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-16T00:00:00Z",
-    "visto_en": "2026-12-17T11:40:57-06:00",
+    "fin_oferta": "2027-12-17T00:00:00Z",
+    "visto_en": "2026-12-17T15:48:37-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "max-gt-FHDD5033Y1",
+    "tienda": "Max",
+    "nombre": "Deshumidificador de 23 litros o 50 pintas, Frigidaire",
+    "categoria": "🛒 Supermercado",
+    "url": "https://www.max.com.gt/deshumidificador-de-23-litros-o-50-pintas-frigidaire-frigidaire-fhdd5033y1",
+    "imagen": "https://backoffice.max.com.gt/media/catalog/product/F/H/FHDD5033Y1_1_1.jpg?optimize=high&fit=bounds&height=&width=",
+    "moneda": "GTQ",
+    "precio_actual": 2996.0,
+    "precio_referencia": 4995.0,
+    "precio_antes_tienda": 4995.0,
+    "descuento_real": 0.4002,
+    "ahorro_q": 1999.0,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "muy_buena",
+    "nivel_emoji": "⚡",
+    "nivel_label": "MUY BUENA",
+    "puntaje": 80.0,
+    "disponible": true,
+    "modo_compra": "en_linea",
+    "fin_oferta": null,
+    "visto_en": "2026-12-17T15:51:57-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "max-gt-FHDD2234W1",
+    "tienda": "Max",
+    "nombre": "Deshumidificador de 10 litros, Frigidaire",
+    "categoria": "🛒 Supermercado",
+    "url": "https://www.max.com.gt/deshumidificador-de-10-litros-frigidaire-frigidaire-fhdd2234w1",
+    "imagen": "https://backoffice.max.com.gt/media/catalog/product/placeholder/default/place-holder_2.jpg",
+    "moneda": "GTQ",
+    "precio_actual": 2496.0,
+    "precio_referencia": 3995.0,
+    "precio_antes_tienda": 3995.0,
+    "descuento_real": 0.3752,
+    "ahorro_q": 1499.0,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "muy_buena",
+    "nivel_emoji": "⚡",
+    "nivel_label": "MUY BUENA",
+    "puntaje": 77.5,
+    "disponible": true,
+    "modo_compra": "en_linea",
+    "fin_oferta": null,
+    "visto_en": "2026-12-17T15:51:57-06:00",
     "alerta_nueva": true
   },
   {
@@ -89,7 +151,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:40-06:00",
+    "visto_en": "2026-12-17T15:48:26-06:00",
     "alerta_nueva": true
   },
   {
@@ -119,8 +181,8 @@
     "puntaje": 72.0,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:40:00Z",
-    "visto_en": "2026-12-17T11:41:01-06:00",
+    "fin_oferta": "2027-12-17T21:48:44Z",
+    "visto_en": "2026-12-17T15:48:44-06:00",
     "alerta_nueva": false
   },
   {
@@ -151,7 +213,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:41:08-06:00",
+    "visto_en": "2026-12-17T15:48:55-06:00",
     "alerta_nueva": true
   },
   {
@@ -181,8 +243,8 @@
     "puntaje": 67.0,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:40:23Z",
-    "visto_en": "2026-12-17T11:41:14-06:00",
+    "fin_oferta": "2027-12-17T21:37:31Z",
+    "visto_en": "2026-12-17T15:48:54-06:00",
     "alerta_nueva": false
   },
   {
@@ -212,8 +274,8 @@
     "puntaje": 67.0,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:37:59Z",
-    "visto_en": "2026-12-17T11:41:14-06:00",
+    "fin_oferta": "2027-12-17T21:45:41Z",
+    "visto_en": "2026-12-17T15:48:54-06:00",
     "alerta_nueva": false
   },
   {
@@ -243,8 +305,8 @@
     "puntaje": 67.0,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:38:39Z",
-    "visto_en": "2026-12-17T11:41:14-06:00",
+    "fin_oferta": "2027-12-17T21:36:16Z",
+    "visto_en": "2026-12-17T15:48:54-06:00",
     "alerta_nueva": false
   },
   {
@@ -275,7 +337,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:42:21-06:00",
+    "visto_en": "2026-12-17T15:50:38-06:00",
     "alerta_nueva": true
   },
   {
@@ -306,7 +368,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:42:49-06:00",
+    "visto_en": "2026-12-17T15:50:52-06:00",
     "alerta_nueva": true
   },
   {
@@ -337,7 +399,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:42:50-06:00",
+    "visto_en": "2026-12-17T15:50:53-06:00",
     "alerta_nueva": true
   },
   {
@@ -368,7 +430,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:41:04-06:00",
+    "visto_en": "2026-12-17T15:48:50-06:00",
     "alerta_nueva": true
   },
   {
@@ -398,8 +460,8 @@
     "puntaje": 61.9,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:40:23Z",
-    "visto_en": "2026-12-17T11:41:14-06:00",
+    "fin_oferta": "2027-12-17T21:38:42Z",
+    "visto_en": "2026-12-17T15:48:54-06:00",
     "alerta_nueva": false
   },
   {
@@ -429,8 +491,8 @@
     "puntaje": 61.9,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:37:42Z",
-    "visto_en": "2026-12-17T11:41:16-06:00",
+    "fin_oferta": "2027-12-17T21:37:26Z",
+    "visto_en": "2026-12-17T15:48:55-06:00",
     "alerta_nueva": false
   },
   {
@@ -460,8 +522,8 @@
     "puntaje": 61.9,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:37:42Z",
-    "visto_en": "2026-12-17T11:41:16-06:00",
+    "fin_oferta": "2027-12-17T21:45:51Z",
+    "visto_en": "2026-12-17T15:48:55-06:00",
     "alerta_nueva": false
   },
   {
@@ -491,8 +553,8 @@
     "puntaje": 61.9,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:38:34Z",
-    "visto_en": "2026-12-17T11:41:16-06:00",
+    "fin_oferta": "2027-12-17T21:46:43Z",
+    "visto_en": "2026-12-17T15:48:55-06:00",
     "alerta_nueva": false
   },
   {
@@ -523,7 +585,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-15T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:01-06:00",
+    "visto_en": "2026-12-17T15:48:44-06:00",
     "alerta_nueva": false
   },
   {
@@ -554,7 +616,38 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:43:51-06:00",
+    "visto_en": "2026-12-17T15:52:31-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "max-gt-e82a4e1b",
+    "tienda": "Max",
+    "nombre": "Churrasquera Napoleon Freestyle 425 F425DPGT",
+    "categoria": "🛏️ Hogar y muebles",
+    "url": "https://www.max.com.gt/parilla-freestyle-425-napoleon-f425dpgt-e82a4e1b",
+    "imagen": "https://backoffice.max.com.gt/media/catalog/product/c/4/c4328a163d6b4ef1.jpg?optimize=high&fit=bounds&height=&width=",
+    "moneda": "GTQ",
+    "precio_actual": 5999.0,
+    "precio_referencia": 7499.0,
+    "precio_antes_tienda": 7499.0,
+    "descuento_real": 0.2,
+    "ahorro_q": 1500.0,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "muy_buena",
+    "nivel_emoji": "⚡",
+    "nivel_label": "MUY BUENA",
+    "puntaje": 60.0,
+    "disponible": true,
+    "modo_compra": "en_linea",
+    "fin_oferta": null,
+    "visto_en": "2026-12-17T15:53:55-06:00",
     "alerta_nueva": true
   },
   {
@@ -585,7 +678,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:42-06:00",
+    "visto_en": "2026-12-17T15:48:25-06:00",
     "alerta_nueva": true
   },
   {
@@ -616,7 +709,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:47-06:00",
+    "visto_en": "2026-12-17T15:48:31-06:00",
     "alerta_nueva": true
   },
   {
@@ -647,7 +740,38 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-15T00:00:00Z",
-    "visto_en": "2026-12-17T11:40:56-06:00",
+    "visto_en": "2026-12-17T15:48:38-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "pricesmart-506346",
+    "tienda": "PriceSmart",
+    "nombre": "Member's Selection Santa Claus Musical Navideño con Luces LED y Movimiento",
+    "categoria": "📦 Otros",
+    "url": "https://www.pricesmart.com/es-gt/producto/members-selection-santa-claus-musical-navideno-con-luces-led-y-movimiento-506346/506346",
+    "imagen": null,
+    "moneda": "GTQ",
+    "precio_actual": 649.7,
+    "precio_referencia": 1049.95,
+    "precio_antes_tienda": null,
+    "descuento_real": 0.3812,
+    "ahorro_q": 400.25,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "muy_buena",
+    "nivel_emoji": "⚡",
+    "nivel_label": "MUY BUENA",
+    "puntaje": 56.1,
+    "disponible": true,
+    "modo_compra": "club",
+    "fin_oferta": null,
+    "visto_en": "2026-12-17T15:50:19-06:00",
     "alerta_nueva": true
   },
   {
@@ -678,22 +802,22 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:42:21-06:00",
+    "visto_en": "2026-12-17T15:50:38-06:00",
     "alerta_nueva": true
   },
   {
-    "id": "tecnofacil-a8ba6902",
-    "tienda": "Tecnofácil",
-    "nombre": "Sistema de Viaje ZELIA2 Luxe Max Pure Cosi",
+    "id": "max-gt-HFEJ415JWMF22",
+    "tienda": "Max",
+    "nombre": "Black+Decker, HFEJ415JWMF22, Aspiradora de mano, 2 en 1",
     "categoria": "🛏️ Hogar y muebles",
-    "url": "https://www.tecnofacil.com.gt/sistema-de-viaje-zelia2-luxe-max-pure-cosi-azul-a8ba6902",
-    "imagen": "https://backoffice.max.com.gt/media/catalog/product/4/d/4dd62dbfdebb0fe2.png",
+    "url": "https://www.max.com.gt/black-decker-hfej415jwmf22-aspiradora-de-mano-2-en-1",
+    "imagen": "https://backoffice.max.com.gt/media/catalog/product/h/f/hfej415jwmf22.jpg?optimize=high&fit=bounds&height=&width=",
     "moneda": "GTQ",
-    "precio_actual": 5092.0,
-    "precio_referencia": 6365.0,
-    "precio_antes_tienda": 6365.0,
-    "descuento_real": 0.2,
-    "ahorro_q": 1273.0,
+    "precio_actual": 1499.0,
+    "precio_referencia": 2195.0,
+    "precio_antes_tienda": 2195.0,
+    "descuento_real": 0.3171,
+    "ahorro_q": 696.0,
     "minimo_historico": true,
     "sin_historial": false,
     "fuente_referencia": "historial",
@@ -705,11 +829,11 @@
     "nivel": "muy_buena",
     "nivel_emoji": "⚡",
     "nivel_label": "MUY BUENA",
-    "puntaje": 55.5,
+    "puntaje": 55.6,
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:46:10-06:00",
+    "visto_en": "2026-12-17T15:54:18-06:00",
     "alerta_nueva": true
   },
   {
@@ -740,7 +864,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-17T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:40-06:00",
+    "visto_en": "2026-12-17T15:49:24-06:00",
     "alerta_nueva": true
   },
   {
@@ -771,38 +895,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-16T00:00:00Z",
-    "visto_en": "2026-12-17T11:42:00-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "max-gt-121c307b",
-    "tienda": "Max",
-    "nombre": "Camiseta deportiva masculina con tecnología de secado rápido",
-    "categoria": "⚽ Deportes, bicis y motos",
-    "url": "https://www.max.com.gt/camiseta-deportiva-masculina-con-tecnologia-de-secado-rapido-121c307b",
-    "imagen": "https://backoffice.max.com.gt/media/catalog/product/7/e/7e237dee43394726.jpg",
-    "moneda": "GTQ",
-    "precio_actual": 149.0,
-    "precio_referencia": 259.0,
-    "precio_antes_tienda": 259.0,
-    "descuento_real": 0.4247,
-    "ahorro_q": 110.0,
-    "minimo_historico": true,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "muy_buena",
-    "nivel_emoji": "⚡",
-    "nivel_label": "MUY BUENA",
-    "puntaje": 54.7,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": null,
-    "visto_en": "2026-12-17T11:46:14-06:00",
+    "visto_en": "2026-12-17T15:49:46-06:00",
     "alerta_nueva": true
   },
   {
@@ -833,7 +926,38 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:44-06:00",
+    "visto_en": "2026-12-17T15:48:28-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "pricesmart-379212",
+    "tienda": "PriceSmart",
+    "nombre": "Pozuelo Galletas Navideñas Surtidas 3 Unidades / 366 g",
+    "categoria": "🛒 Supermercado",
+    "url": "https://www.pricesmart.com/es-gt/producto/pozuelo-galletas-navidenas-surtidas-3-unidades-366-g-379212/379212",
+    "imagen": null,
+    "moneda": "GTQ",
+    "precio_actual": 47.7,
+    "precio_referencia": 84.95,
+    "precio_antes_tienda": null,
+    "descuento_real": 0.4385,
+    "ahorro_q": 37.25,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "muy_buena",
+    "nivel_emoji": "⚡",
+    "nivel_label": "MUY BUENA",
+    "puntaje": 54.6,
+    "disponible": true,
+    "modo_compra": "club",
+    "fin_oferta": null,
+    "visto_en": "2026-12-17T15:50:04-06:00",
     "alerta_nueva": true
   },
   {
@@ -864,7 +988,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-15T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:01-06:00",
+    "visto_en": "2026-12-17T15:48:44-06:00",
     "alerta_nueva": true
   },
   {
@@ -895,7 +1019,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:42:21-06:00",
+    "visto_en": "2026-12-17T15:50:38-06:00",
     "alerta_nueva": true
   },
   {
@@ -926,7 +1050,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:42:21-06:00",
+    "visto_en": "2026-12-17T15:50:38-06:00",
     "alerta_nueva": true
   },
   {
@@ -957,7 +1081,38 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-16T00:00:00Z",
-    "visto_en": "2026-12-17T11:40:51-06:00",
+    "visto_en": "2026-12-17T15:48:31-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "pricesmart-504051",
+    "tienda": "PriceSmart",
+    "nombre": "Member's Selection Renos Decorativos Navideños con Luz LED 3 Piezas",
+    "categoria": "📦 Otros",
+    "url": "https://www.pricesmart.com/es-gt/producto/members-selection-renos-decorativos-navidenos-con-luz-led-3-piezas-504051/504051",
+    "imagen": null,
+    "moneda": "GTQ",
+    "precio_actual": 859.7,
+    "precio_referencia": 1299.7,
+    "precio_antes_tienda": null,
+    "descuento_real": 0.3385,
+    "ahorro_q": 440.0,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "muy_buena",
+    "nivel_emoji": "⚡",
+    "nivel_label": "MUY BUENA",
+    "puntaje": 52.7,
+    "disponible": true,
+    "modo_compra": "club",
+    "fin_oferta": null,
+    "visto_en": "2026-12-17T15:50:16-06:00",
     "alerta_nueva": true
   },
   {
@@ -988,7 +1143,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-16T00:00:00Z",
-    "visto_en": "2026-12-17T11:40:53-06:00",
+    "visto_en": "2026-12-17T15:48:38-06:00",
     "alerta_nueva": true
   },
   {
@@ -1019,7 +1174,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-16T00:00:00Z",
-    "visto_en": "2026-12-17T11:40:54-06:00",
+    "visto_en": "2026-12-17T15:48:39-06:00",
     "alerta_nueva": true
   },
   {
@@ -1049,8 +1204,8 @@
     "puntaje": 51.0,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:42:07Z",
-    "visto_en": "2026-12-17T11:42:07-06:00",
+    "fin_oferta": "2027-12-17T21:49:24Z",
+    "visto_en": "2026-12-17T15:49:53-06:00",
     "alerta_nueva": true
   },
   {
@@ -1080,8 +1235,8 @@
     "puntaje": 50.0,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:42:09Z",
-    "visto_en": "2026-12-17T11:42:10-06:00",
+    "fin_oferta": "2027-12-17T21:42:38Z",
+    "visto_en": "2026-12-17T15:49:54-06:00",
     "alerta_nueva": true
   },
   {
@@ -1112,7 +1267,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-16T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:16-06:00",
+    "visto_en": "2026-12-17T15:48:55-06:00",
     "alerta_nueva": true
   },
   {
@@ -1143,7 +1298,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-16T00:00:00Z",
-    "visto_en": "2026-12-17T11:40:55-06:00",
+    "visto_en": "2026-12-17T15:48:34-06:00",
     "alerta_nueva": true
   },
   {
@@ -1174,7 +1329,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:41-06:00",
+    "visto_en": "2026-12-17T15:48:24-06:00",
     "alerta_nueva": true
   },
   {
@@ -1204,8 +1359,8 @@
     "puntaje": 48.9,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:33:01Z",
-    "visto_en": "2026-12-17T11:41:21-06:00",
+    "fin_oferta": "2027-12-17T21:41:54Z",
+    "visto_en": "2026-12-17T15:49:01-06:00",
     "alerta_nueva": true
   },
   {
@@ -1236,7 +1391,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-01-01T06:00:00Z",
-    "visto_en": "2026-12-17T11:42:58-06:00",
+    "visto_en": "2026-12-17T15:50:36-06:00",
     "alerta_nueva": true
   },
   {
@@ -1267,7 +1422,38 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-01-01T06:00:00Z",
-    "visto_en": "2026-12-17T11:42:58-06:00",
+    "visto_en": "2026-12-17T15:50:36-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "pricesmart-504846",
+    "tienda": "PriceSmart",
+    "nombre": "Member's Selection Juego de Muñecos Navideños de Nieve 2 Unidades",
+    "categoria": "👶 Bebés y juguetes",
+    "url": "https://www.pricesmart.com/es-gt/producto/members-selection-juego-de-munecos-navidenos-de-nieve-2-unidades-504846/504846",
+    "imagen": null,
+    "moneda": "GTQ",
+    "precio_actual": 99.7,
+    "precio_referencia": 159.7,
+    "precio_antes_tienda": null,
+    "descuento_real": 0.3757,
+    "ahorro_q": 60.0,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "muy_buena",
+    "nivel_emoji": "⚡",
+    "nivel_label": "MUY BUENA",
+    "puntaje": 48.8,
+    "disponible": true,
+    "modo_compra": "club",
+    "fin_oferta": null,
+    "visto_en": "2026-12-17T15:50:19-06:00",
     "alerta_nueva": true
   },
   {
@@ -1298,22 +1484,22 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:49-06:00",
+    "visto_en": "2026-12-17T15:48:33-06:00",
     "alerta_nueva": true
   },
   {
-    "id": "tecnofacil-1a51bffe",
-    "tienda": "Tecnofácil",
-    "nombre": "Sistema de Viaje Grow And Go Deluxe",
-    "categoria": "🛏️ Hogar y muebles",
-    "url": "https://www.tecnofacil.com.gt/sistema-de-viaje-grow-and-go-deluxe-beige-con-corinto-1a51bffe",
-    "imagen": "https://backoffice.max.com.gt/media/catalog/product/9/b/9b4d39c9e2416e83.jpg",
+    "id": "siman-4257267",
+    "tienda": "Simán",
+    "nombre": "Limpiador Facial La Roche Posay Toleriane Ultra 40ml",
+    "categoria": "💄 Belleza y cuidado personal",
+    "url": "https://gt.siman.com/toleriane-ultra-40-ml-100698335/p",
+    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8095560/100698335-2A.jpg?v=639141023786000000",
     "moneda": "GTQ",
-    "precio_actual": 3700.0,
-    "precio_referencia": 4625.0,
-    "precio_antes_tienda": 4625.0,
-    "descuento_real": 0.2,
-    "ahorro_q": 925.0,
+    "precio_actual": 308.75,
+    "precio_referencia": 475.0,
+    "precio_antes_tienda": 475.0,
+    "descuento_real": 0.35,
+    "ahorro_q": 166.25,
     "minimo_historico": true,
     "sin_historial": false,
     "fuente_referencia": "historial",
@@ -1325,11 +1511,11 @@
     "nivel": "muy_buena",
     "nivel_emoji": "⚡",
     "nivel_label": "MUY BUENA",
-    "puntaje": 48.5,
+    "puntaje": 48.3,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": null,
-    "visto_en": "2026-12-17T11:46:10-06:00",
+    "fin_oferta": "2027-12-17T21:45:38Z",
+    "visto_en": "2026-12-17T15:49:09-06:00",
     "alerta_nueva": true
   },
   {
@@ -1360,7 +1546,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:42:21-06:00",
+    "visto_en": "2026-12-17T15:50:38-06:00",
     "alerta_nueva": true
   },
   {
@@ -1391,38 +1577,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:42:21-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-4257267",
-    "tienda": "Simán",
-    "nombre": "Limpiador Facial La Roche Posay Toleriane Ultra 40ml",
-    "categoria": "💄 Belleza y cuidado personal",
-    "url": "https://gt.siman.com/toleriane-ultra-40-ml-100698335/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8095560/100698335-2A.jpg?v=639141023786000000",
-    "moneda": "GTQ",
-    "precio_actual": 308.75,
-    "precio_referencia": 475.0,
-    "precio_antes_tienda": 475.0,
-    "descuento_real": 0.35,
-    "ahorro_q": 166.25,
-    "minimo_historico": true,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "muy_buena",
-    "nivel_emoji": "⚡",
-    "nivel_label": "MUY BUENA",
-    "puntaje": 48.3,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:40:09Z",
-    "visto_en": "2026-12-17T11:41:27-06:00",
+    "visto_en": "2026-12-17T15:50:38-06:00",
     "alerta_nueva": true
   },
   {
@@ -1453,7 +1608,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-17T00:00:00Z",
-    "visto_en": "2026-12-17T11:40:52-06:00",
+    "visto_en": "2026-12-17T15:48:32-06:00",
     "alerta_nueva": true
   },
   {
@@ -1483,8 +1638,8 @@
     "puntaje": 47.7,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-01-11T06:00:00Z",
-    "visto_en": "2026-12-17T11:40:44-06:00",
+    "fin_oferta": "2027-01-11T00:00:00Z",
+    "visto_en": "2026-12-17T15:48:27-06:00",
     "alerta_nueva": true
   },
   {
@@ -1514,8 +1669,8 @@
     "puntaje": 47.4,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:35:38Z",
-    "visto_en": "2026-12-17T11:41:20-06:00",
+    "fin_oferta": "2027-12-17T21:41:08Z",
+    "visto_en": "2026-12-17T15:48:59-06:00",
     "alerta_nueva": true
   },
   {
@@ -1545,39 +1700,8 @@
     "puntaje": 47.4,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:35:38Z",
-    "visto_en": "2026-12-17T11:41:33-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "tecnofacil-156f6614",
-    "tienda": "Tecnofácil",
-    "nombre": "Sistema de Viaje Grow And Go Flex 8 en 1",
-    "categoria": "🛏️ Hogar y muebles",
-    "url": "https://www.tecnofacil.com.gt/sistema-de-viaje-grow-and-go-flex-8-en-1-verde-metalico-156f6614",
-    "imagen": "https://backoffice.max.com.gt/media/catalog/product/5/8/58b3712ff317b5d4.jpg",
-    "moneda": "GTQ",
-    "precio_actual": 3439.2,
-    "precio_referencia": 4299.0,
-    "precio_antes_tienda": 4299.0,
-    "descuento_real": 0.2,
-    "ahorro_q": 859.8,
-    "minimo_historico": true,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "muy_buena",
-    "nivel_emoji": "⚡",
-    "nivel_label": "MUY BUENA",
-    "puntaje": 47.2,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": null,
-    "visto_en": "2026-12-17T11:46:10-06:00",
+    "fin_oferta": "2027-12-17T21:41:08Z",
+    "visto_en": "2026-12-17T15:49:15-06:00",
     "alerta_nueva": true
   },
   {
@@ -1607,8 +1731,8 @@
     "puntaje": 47.1,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:43:31Z",
-    "visto_en": "2026-12-17T11:43:32-06:00",
+    "fin_oferta": "2027-12-17T21:50:26Z",
+    "visto_en": "2026-12-17T15:50:53-06:00",
     "alerta_nueva": true
   },
   {
@@ -1639,7 +1763,38 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:41-06:00",
+    "visto_en": "2026-12-17T15:48:24-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "pricesmart-486817",
+    "tienda": "PriceSmart",
+    "nombre": "Member's Selection Luces LED C6 de Colores Cambiantes con Corte de Diamante 200 Luces para Interiores y Exteriores",
+    "categoria": "🛒 Supermercado",
+    "url": "https://www.pricesmart.com/es-gt/producto/members-selection-luces-led-c6-de-colores-cambiantes-con-corte-de-diamante-200-luces-para-interiores-y-exteriores-486817/486817",
+    "imagen": null,
+    "moneda": "GTQ",
+    "precio_actual": 89.7,
+    "precio_referencia": 139.7,
+    "precio_antes_tienda": null,
+    "descuento_real": 0.3579,
+    "ahorro_q": 50.0,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "muy_buena",
+    "nivel_emoji": "⚡",
+    "nivel_label": "MUY BUENA",
+    "puntaje": 46.8,
+    "disponible": true,
+    "modo_compra": "club",
+    "fin_oferta": null,
+    "visto_en": "2026-12-17T15:50:19-06:00",
     "alerta_nueva": true
   },
   {
@@ -1670,7 +1825,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:49-06:00",
+    "visto_en": "2026-12-17T15:48:33-06:00",
     "alerta_nueva": true
   },
   {
@@ -1700,23 +1855,23 @@
     "puntaje": 46.5,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-15T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:01-06:00",
+    "fin_oferta": "2027-12-17T00:00:00Z",
+    "visto_en": "2026-12-17T15:48:44-06:00",
     "alerta_nueva": true
   },
   {
-    "id": "tecnofacil-24489af2",
-    "tienda": "Tecnofácil",
-    "nombre": "Sistema de Viaje Smooth Ride Qcm - 3 en 1",
-    "categoria": "🛏️ Hogar y muebles",
-    "url": "https://www.tecnofacil.com.gt/sistema-de-viaje-smooth-ride-qcm-3-en-1-24489af2",
-    "imagen": "https://backoffice.max.com.gt/media/catalog/product/8/0/80606b2170ede2de.jpg",
+    "id": "pricesmart-507403",
+    "tienda": "PriceSmart",
+    "nombre": "Member's Selection Luces Decorativas de Copos de Nieve para Jardín 8 Unidades",
+    "categoria": "🔧 Ferretería y herramientas",
+    "url": "https://www.pricesmart.com/es-gt/producto/members-selection-luces-decorativas-de-copos-de-nieve-para-jardin-8-unidades-507403/507403",
+    "imagen": null,
     "moneda": "GTQ",
-    "precio_actual": 3192.0,
-    "precio_referencia": 3990.0,
-    "precio_antes_tienda": 3990.0,
-    "descuento_real": 0.2,
-    "ahorro_q": 798.0,
+    "precio_actual": 129.7,
+    "precio_referencia": 199.7,
+    "precio_antes_tienda": null,
+    "descuento_real": 0.3505,
+    "ahorro_q": 70.0,
     "minimo_historico": true,
     "sin_historial": false,
     "fuente_referencia": "historial",
@@ -1728,11 +1883,197 @@
     "nivel": "muy_buena",
     "nivel_emoji": "⚡",
     "nivel_label": "MUY BUENA",
-    "puntaje": 46.0,
+    "puntaje": 46.5,
+    "disponible": true,
+    "modo_compra": "club",
+    "fin_oferta": null,
+    "visto_en": "2026-12-17T15:50:16-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "pricesmart-506474",
+    "tienda": "PriceSmart",
+    "nombre": "Member's Selection Cascanueces Musical Navideño con Luces",
+    "categoria": "🛒 Supermercado",
+    "url": "https://www.pricesmart.com/es-gt/producto/members-selection-cascanueces-musical-navideno-con-luces-506474/506474",
+    "imagen": null,
+    "moneda": "GTQ",
+    "precio_actual": 164.7,
+    "precio_referencia": 249.7,
+    "precio_antes_tienda": null,
+    "descuento_real": 0.3404,
+    "ahorro_q": 85.0,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "muy_buena",
+    "nivel_emoji": "⚡",
+    "nivel_label": "MUY BUENA",
+    "puntaje": 45.7,
+    "disponible": true,
+    "modo_compra": "club",
+    "fin_oferta": null,
+    "visto_en": "2026-12-17T15:50:13-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "pricesmart-471877",
+    "tienda": "PriceSmart",
+    "nombre": "Member’s Selection Luces LED Blanco Frío en Forma de Copos de Nieve",
+    "categoria": "🛏️ Hogar y muebles",
+    "url": "https://www.pricesmart.com/es-gt/producto/members-selection-luces-led-blanco-frio-en-forma-de-copos-de-nieve-471877/471877",
+    "imagen": null,
+    "moneda": "GTQ",
+    "precio_actual": 94.7,
+    "precio_referencia": 144.7,
+    "precio_antes_tienda": null,
+    "descuento_real": 0.3455,
+    "ahorro_q": 50.0,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "muy_buena",
+    "nivel_emoji": "⚡",
+    "nivel_label": "MUY BUENA",
+    "puntaje": 45.6,
+    "disponible": true,
+    "modo_compra": "club",
+    "fin_oferta": null,
+    "visto_en": "2026-12-17T15:50:07-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "max-gt-FTE2404AFB",
+    "tienda": "Max",
+    "nombre": "Cooktop eléctrico de 24\", Frigidaire",
+    "categoria": "🍳 Electrodomésticos de cocina",
+    "url": "https://www.max.com.gt/cooktop-electrico-de-24-frigidaire-frigidaire-fte2404afb",
+    "imagen": "https://backoffice.max.com.gt/media/catalog/product/F/T/FTE2404AFB_1.jpg?optimize=high&fit=bounds&height=&width=",
+    "moneda": "GTQ",
+    "precio_actual": 2996.0,
+    "precio_referencia": 3995.0,
+    "precio_antes_tienda": 3995.0,
+    "descuento_real": 0.2501,
+    "ahorro_q": 999.0,
+    "minimo_historico": false,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "buena",
+    "nivel_emoji": "✅",
+    "nivel_label": "BUENA",
+    "puntaje": 45.0,
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:46:10-06:00",
+    "visto_en": "2026-12-17T15:51:43-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "pricesmart-486823",
+    "tienda": "PriceSmart",
+    "nombre": "Member's Selection Luces LED Navideñas",
+    "categoria": "📦 Otros",
+    "url": "https://www.pricesmart.com/es-gt/producto/members-selection-luces-led-navidenas-486823/486823",
+    "imagen": null,
+    "moneda": "GTQ",
+    "precio_actual": 55.7,
+    "precio_referencia": 84.7,
+    "precio_antes_tienda": null,
+    "descuento_real": 0.3424,
+    "ahorro_q": 29.0,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "muy_buena",
+    "nivel_emoji": "⚡",
+    "nivel_label": "MUY BUENA",
+    "puntaje": 44.8,
+    "disponible": true,
+    "modo_compra": "club",
+    "fin_oferta": null,
+    "visto_en": "2026-12-17T15:50:13-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "tecnofacil-4537f32d",
+    "tienda": "Tecnofácil",
+    "nombre": "Control Remoto Drift Escala 1/10 Hpi Bmw E30 Driftworks Sport 3 Rtr 4w",
+    "categoria": "🚗 Automotriz",
+    "url": "https://www.tecnofacil.com.gt/control-remoto-drift-escala-1-10-hpi-bmw-e30-driftworks-sport-3-rtr-4w-4537f32d",
+    "imagen": "https://backoffice.max.com.gt/media/catalog/product/c/c/cc3ed6d22c97af53.jpg",
+    "moneda": "GTQ",
+    "precio_actual": 2952.0,
+    "precio_referencia": 3690.0,
+    "precio_antes_tienda": 3690.0,
+    "descuento_real": 0.2,
+    "ahorro_q": 738.0,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "muy_buena",
+    "nivel_emoji": "⚡",
+    "nivel_label": "MUY BUENA",
+    "puntaje": 44.8,
+    "disponible": true,
+    "modo_compra": "en_linea",
+    "fin_oferta": null,
+    "visto_en": "2026-12-17T15:53:50-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "pricesmart-471873",
+    "tienda": "PriceSmart",
+    "nombre": "Member's Selection Luces LED Blancas en Forma de Carámbano",
+    "categoria": "💻 Computación y videojuegos",
+    "url": "https://www.pricesmart.com/es-gt/producto/members-selection-luces-led-blancas-en-forma-de-carambano-471873/471873",
+    "imagen": null,
+    "moneda": "GTQ",
+    "precio_actual": 109.7,
+    "precio_referencia": 164.7,
+    "precio_antes_tienda": null,
+    "descuento_real": 0.3339,
+    "ahorro_q": 55.0,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "muy_buena",
+    "nivel_emoji": "⚡",
+    "nivel_label": "MUY BUENA",
+    "puntaje": 44.5,
+    "disponible": true,
+    "modo_compra": "club",
+    "fin_oferta": null,
+    "visto_en": "2026-12-17T15:50:07-06:00",
     "alerta_nueva": true
   },
   {
@@ -1763,7 +2104,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:41:15-06:00",
+    "visto_en": "2026-12-17T15:49:23-06:00",
     "alerta_nueva": true
   },
   {
@@ -1793,23 +2134,23 @@
     "puntaje": 43.6,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:38:44Z",
-    "visto_en": "2026-12-17T11:41:14-06:00",
+    "fin_oferta": "2027-12-17T21:45:16Z",
+    "visto_en": "2026-12-17T15:48:54-06:00",
     "alerta_nueva": true
   },
   {
-    "id": "tecnofacil-9240a2aa",
-    "tienda": "Tecnofácil",
-    "nombre": "Sistema de viaje smooth ride Cherry Safety First",
-    "categoria": "🛏️ Hogar y muebles",
-    "url": "https://www.tecnofacil.com.gt/sistema-de-viaje-smooth-ride-3-en-1-cherry-9240a2aa",
-    "imagen": "https://backoffice.max.com.gt/media/catalog/product/0/c/0c8b8ede0ea0da26.jpg",
+    "id": "pricesmart-504046",
+    "tienda": "PriceSmart",
+    "nombre": "Member's Selection Caballo Mecedor Decorativo Iluminado para Navidad",
+    "categoria": "📦 Otros",
+    "url": "https://www.pricesmart.com/es-gt/producto/members-selection-caballo-mecedor-decorativo-iluminado-para-navidad-504046/504046",
+    "imagen": null,
     "moneda": "GTQ",
-    "precio_actual": 2719.2,
-    "precio_referencia": 3399.0,
-    "precio_antes_tienda": 3399.0,
-    "descuento_real": 0.2,
-    "ahorro_q": 679.8,
+    "precio_actual": 369.7,
+    "precio_referencia": 529.7,
+    "precio_antes_tienda": null,
+    "descuento_real": 0.3021,
+    "ahorro_q": 160.0,
     "minimo_historico": true,
     "sin_historial": false,
     "fuente_referencia": "historial",
@@ -1821,11 +2162,11 @@
     "nivel": "muy_buena",
     "nivel_emoji": "⚡",
     "nivel_label": "MUY BUENA",
-    "puntaje": 43.6,
+    "puntaje": 43.4,
     "disponible": true,
-    "modo_compra": "en_linea",
+    "modo_compra": "club",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:46:10-06:00",
+    "visto_en": "2026-12-17T15:50:13-06:00",
     "alerta_nueva": true
   },
   {
@@ -1856,7 +2197,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-17T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:24-06:00",
+    "visto_en": "2026-12-17T15:49:04-06:00",
     "alerta_nueva": true
   },
   {
@@ -1886,8 +2227,8 @@
     "puntaje": 43.2,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:29:48Z",
-    "visto_en": "2026-12-17T11:41:14-06:00",
+    "fin_oferta": "2027-12-17T21:45:27Z",
+    "visto_en": "2026-12-17T15:48:54-06:00",
     "alerta_nueva": true
   },
   {
@@ -1917,8 +2258,8 @@
     "puntaje": 43.2,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:29:48Z",
-    "visto_en": "2026-12-17T11:41:14-06:00",
+    "fin_oferta": "2027-12-17T21:48:53Z",
+    "visto_en": "2026-12-17T15:48:54-06:00",
     "alerta_nueva": true
   },
   {
@@ -1948,8 +2289,8 @@
     "puntaje": 43.2,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:29:44Z",
-    "visto_en": "2026-12-17T11:41:16-06:00",
+    "fin_oferta": "2027-12-17T21:48:54Z",
+    "visto_en": "2026-12-17T15:48:55-06:00",
     "alerta_nueva": true
   },
   {
@@ -1979,8 +2320,8 @@
     "puntaje": 43.2,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:29:48Z",
-    "visto_en": "2026-12-17T11:41:16-06:00",
+    "fin_oferta": "2027-12-17T21:48:54Z",
+    "visto_en": "2026-12-17T15:48:55-06:00",
     "alerta_nueva": true
   },
   {
@@ -2010,8 +2351,8 @@
     "puntaje": 43.2,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:29:48Z",
-    "visto_en": "2026-12-17T11:41:16-06:00",
+    "fin_oferta": "2027-12-17T21:48:54Z",
+    "visto_en": "2026-12-17T15:48:55-06:00",
     "alerta_nueva": true
   },
   {
@@ -2041,8 +2382,8 @@
     "puntaje": 43.2,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:29:44Z",
-    "visto_en": "2026-12-17T11:41:16-06:00",
+    "fin_oferta": "2027-12-17T21:48:54Z",
+    "visto_en": "2026-12-17T15:48:55-06:00",
     "alerta_nueva": true
   },
   {
@@ -2072,8 +2413,8 @@
     "puntaje": 43.2,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:33:34Z",
-    "visto_en": "2026-12-17T11:41:18-06:00",
+    "fin_oferta": "2027-12-17T21:48:56Z",
+    "visto_en": "2026-12-17T15:48:56-06:00",
     "alerta_nueva": true
   },
   {
@@ -2103,8 +2444,8 @@
     "puntaje": 43.2,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:35:01Z",
-    "visto_en": "2026-12-17T11:41:18-06:00",
+    "fin_oferta": "2027-12-17T00:00:00Z",
+    "visto_en": "2026-12-17T15:48:57-06:00",
     "alerta_nueva": true
   },
   {
@@ -2134,8 +2475,8 @@
     "puntaje": 43.2,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:29:48Z",
-    "visto_en": "2026-12-17T11:41:22-06:00",
+    "fin_oferta": "2027-12-17T21:46:07Z",
+    "visto_en": "2026-12-17T15:49:02-06:00",
     "alerta_nueva": true
   },
   {
@@ -2165,8 +2506,8 @@
     "puntaje": 43.2,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:29:48Z",
-    "visto_en": "2026-12-17T11:41:22-06:00",
+    "fin_oferta": "2027-12-17T21:48:02Z",
+    "visto_en": "2026-12-17T15:49:02-06:00",
     "alerta_nueva": true
   },
   {
@@ -2196,8 +2537,8 @@
     "puntaje": 43.2,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:33:34Z",
-    "visto_en": "2026-12-17T11:41:27-06:00",
+    "fin_oferta": "2027-12-17T21:49:08Z",
+    "visto_en": "2026-12-17T15:49:09-06:00",
     "alerta_nueva": true
   },
   {
@@ -2227,8 +2568,8 @@
     "puntaje": 43.0,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:31:05Z",
-    "visto_en": "2026-12-17T11:41:14-06:00",
+    "fin_oferta": "2027-12-17T21:42:38Z",
+    "visto_en": "2026-12-17T15:48:54-06:00",
     "alerta_nueva": true
   },
   {
@@ -2259,7 +2600,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-01-01T00:00:00Z",
-    "visto_en": "2026-12-17T11:42:40-06:00",
+    "visto_en": "2026-12-17T15:50:19-06:00",
     "alerta_nueva": true
   },
   {
@@ -2289,8 +2630,8 @@
     "puntaje": 42.3,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-15T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:49-06:00",
+    "fin_oferta": "2027-12-17T00:00:00Z",
+    "visto_en": "2026-12-17T15:49:35-06:00",
     "alerta_nueva": true
   },
   {
@@ -2321,7 +2662,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-16T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:49-06:00",
+    "visto_en": "2026-12-17T15:49:35-06:00",
     "alerta_nueva": true
   },
   {
@@ -2352,7 +2693,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-16T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:52-06:00",
+    "visto_en": "2026-12-17T15:49:38-06:00",
     "alerta_nueva": true
   },
   {
@@ -2382,8 +2723,39 @@
     "puntaje": 42.2,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:36:07Z",
-    "visto_en": "2026-12-17T11:41:34-06:00",
+    "fin_oferta": "2027-12-17T21:45:03Z",
+    "visto_en": "2026-12-17T15:49:16-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "max-gt-MOTOEDGE70FGR2",
+    "tienda": "Max",
+    "nombre": "Motorola, Edge 70 Fusion, 12+256GB, E-SIM+SIM, Liberado -Verde-",
+    "categoria": "📱 Celulares y tablets",
+    "url": "https://www.max.com.gt/motorola-edge-70-fusion-12-256gb-e-sim-sim-liberado-verde-motorola-motoedge70fgr2",
+    "imagen": "https://backoffice.max.com.gt/media/catalog/product/M/O/MOTOEDGE70FGR2_1_1.jpg",
+    "moneda": "GTQ",
+    "precio_actual": 3496.0,
+    "precio_referencia": 4495.0,
+    "precio_antes_tienda": 4495.0,
+    "descuento_real": 0.2222,
+    "ahorro_q": 999.0,
+    "minimo_historico": false,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "buena",
+    "nivel_emoji": "✅",
+    "nivel_label": "BUENA",
+    "puntaje": 42.2,
+    "disponible": true,
+    "modo_compra": "en_linea",
+    "fin_oferta": null,
+    "visto_en": "2026-12-17T15:48:55-06:00",
     "alerta_nueva": true
   },
   {
@@ -2413,8 +2785,8 @@
     "puntaje": 42.0,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:24Z",
-    "visto_en": "2026-12-17T11:41:25-06:00",
+    "fin_oferta": "2027-12-17T21:46:14Z",
+    "visto_en": "2026-12-17T15:49:04-06:00",
     "alerta_nueva": true
   },
   {
@@ -2444,8 +2816,8 @@
     "puntaje": 42.0,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:46Z",
-    "visto_en": "2026-12-17T11:41:46-06:00",
+    "fin_oferta": "2027-12-17T21:49:24Z",
+    "visto_en": "2026-12-17T15:49:31-06:00",
     "alerta_nueva": true
   },
   {
@@ -2475,8 +2847,8 @@
     "puntaje": 41.6,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:38:25Z",
-    "visto_en": "2026-12-17T11:41:46-06:00",
+    "fin_oferta": "2027-12-17T21:49:05Z",
+    "visto_en": "2026-12-17T15:49:31-06:00",
     "alerta_nueva": true
   },
   {
@@ -2506,8 +2878,8 @@
     "puntaje": 41.6,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:43:05Z",
-    "visto_en": "2026-12-17T11:43:06-06:00",
+    "fin_oferta": "2027-12-17T21:49:10Z",
+    "visto_en": "2026-12-17T15:50:37-06:00",
     "alerta_nueva": true
   },
   {
@@ -2537,8 +2909,8 @@
     "puntaje": 41.4,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:36:58Z",
-    "visto_en": "2026-12-17T11:41:24-06:00",
+    "fin_oferta": "2027-12-17T21:49:04Z",
+    "visto_en": "2026-12-17T15:49:04-06:00",
     "alerta_nueva": true
   },
   {
@@ -2568,8 +2940,8 @@
     "puntaje": 41.4,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:37:03Z",
-    "visto_en": "2026-12-17T11:41:40-06:00",
+    "fin_oferta": "2027-12-17T21:40:24Z",
+    "visto_en": "2026-12-17T15:49:22-06:00",
     "alerta_nueva": true
   },
   {
@@ -2599,8 +2971,8 @@
     "puntaje": 41.4,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:54Z",
-    "visto_en": "2026-12-17T11:41:54-06:00",
+    "fin_oferta": "2027-12-17T21:44:12Z",
+    "visto_en": "2026-12-17T15:49:40-06:00",
     "alerta_nueva": true
   },
   {
@@ -2630,8 +3002,8 @@
     "puntaje": 41.4,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:32:38Z",
-    "visto_en": "2026-12-17T11:41:54-06:00",
+    "fin_oferta": "2027-12-17T21:40:24Z",
+    "visto_en": "2026-12-17T15:49:40-06:00",
     "alerta_nueva": true
   },
   {
@@ -2661,8 +3033,8 @@
     "puntaje": 41.2,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:37-06:00",
+    "fin_oferta": "2027-12-17T21:48:01Z",
+    "visto_en": "2026-12-17T15:49:20-06:00",
     "alerta_nueva": true
   },
   {
@@ -2692,8 +3064,8 @@
     "puntaje": 41.2,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:32:09Z",
-    "visto_en": "2026-12-17T11:41:52-06:00",
+    "fin_oferta": "2027-12-17T21:47:55Z",
+    "visto_en": "2026-12-17T15:49:37-06:00",
     "alerta_nueva": true
   },
   {
@@ -2723,8 +3095,8 @@
     "puntaje": 41.1,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:37:28Z",
-    "visto_en": "2026-12-17T11:41:33-06:00",
+    "fin_oferta": "2027-12-17T21:48:17Z",
+    "visto_en": "2026-12-17T15:49:15-06:00",
     "alerta_nueva": true
   },
   {
@@ -2754,8 +3126,8 @@
     "puntaje": 41.1,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:37:30Z",
-    "visto_en": "2026-12-17T11:41:40-06:00",
+    "fin_oferta": "2027-12-17T21:48:17Z",
+    "visto_en": "2026-12-17T15:49:24-06:00",
     "alerta_nueva": true
   },
   {
@@ -2785,8 +3157,8 @@
     "puntaje": 41.0,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:32:36Z",
-    "visto_en": "2026-12-17T11:41:27-06:00",
+    "fin_oferta": "2027-12-17T21:45:09Z",
+    "visto_en": "2026-12-17T15:49:09-06:00",
     "alerta_nueva": true
   },
   {
@@ -2817,69 +3189,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-17T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:37-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-7947552",
-    "tienda": "Simán",
-    "nombre": "Set Cassandra Rose Intense Eau de Parfum",
-    "categoria": "💄 Belleza y cuidado personal",
-    "url": "https://gt.siman.com/cofre-cassandra-rose-intense-edp-100ml-y-lait-corps-150ml-104432132/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/5083049/104432132-1.jpg?v=638409550835730000",
-    "moneda": "GTQ",
-    "precio_actual": 115.5,
-    "precio_referencia": 165.0,
-    "precio_antes_tienda": 165.0,
-    "descuento_real": 0.3,
-    "ahorro_q": 49.5,
-    "minimo_historico": true,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "muy_buena",
-    "nivel_emoji": "⚡",
-    "nivel_label": "MUY BUENA",
-    "puntaje": 41.0,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:33:46Z",
-    "visto_en": "2026-12-17T11:41:40-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-7947551",
-    "tienda": "Simán",
-    "nombre": "Set Cassandra Rose Blanche Eau de Parfum",
-    "categoria": "💄 Belleza y cuidado personal",
-    "url": "https://gt.siman.com/cofre-cassandra-rose-blanche-edp-100ml-y-lait-corps-150ml-104432133/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/5083052/104432133-1.jpg?v=638409550847000000",
-    "moneda": "GTQ",
-    "precio_actual": 115.5,
-    "precio_referencia": 165.0,
-    "precio_antes_tienda": 165.0,
-    "descuento_real": 0.3,
-    "ahorro_q": 49.5,
-    "minimo_historico": true,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "muy_buena",
-    "nivel_emoji": "⚡",
-    "nivel_label": "MUY BUENA",
-    "puntaje": 41.0,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:37:03Z",
-    "visto_en": "2026-12-17T11:41:40-06:00",
+    "visto_en": "2026-12-17T15:49:20-06:00",
     "alerta_nueva": true
   },
   {
@@ -2909,8 +3219,8 @@
     "puntaje": 41.0,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:42Z",
-    "visto_en": "2026-12-17T11:41:43-06:00",
+    "fin_oferta": "2027-12-17T21:39:49Z",
+    "visto_en": "2026-12-17T15:49:27-06:00",
     "alerta_nueva": true
   },
   {
@@ -2940,8 +3250,8 @@
     "puntaje": 40.7,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:22Z",
-    "visto_en": "2026-12-17T11:41:27-06:00",
+    "fin_oferta": "2027-12-17T21:41:47Z",
+    "visto_en": "2026-12-17T15:49:09-06:00",
     "alerta_nueva": true
   },
   {
@@ -2981,7 +3291,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:44:04-06:00",
+    "visto_en": "2026-12-17T15:52:17-06:00",
     "alerta_nueva": true
   },
   {
@@ -3011,8 +3321,8 @@
     "puntaje": 40.2,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:37:52Z",
-    "visto_en": "2026-12-17T11:41:34-06:00",
+    "fin_oferta": "2027-12-17T21:38:21Z",
+    "visto_en": "2026-12-17T15:49:16-06:00",
     "alerta_nueva": true
   },
   {
@@ -3043,7 +3353,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-16T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:38-06:00",
+    "visto_en": "2026-12-17T15:49:22-06:00",
     "alerta_nueva": true
   },
   {
@@ -3073,8 +3383,8 @@
     "puntaje": 40.1,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:12Z",
-    "visto_en": "2026-12-17T11:41:18-06:00",
+    "fin_oferta": "2027-12-17T21:45:03Z",
+    "visto_en": "2026-12-17T15:48:57-06:00",
     "alerta_nueva": true
   },
   {
@@ -3104,8 +3414,8 @@
     "puntaje": 40.1,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:40:59Z",
-    "visto_en": "2026-12-17T11:41:22-06:00",
+    "fin_oferta": "2027-12-17T21:45:07Z",
+    "visto_en": "2026-12-17T15:49:02-06:00",
     "alerta_nueva": true
   },
   {
@@ -3135,8 +3445,8 @@
     "puntaje": 39.8,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:36:07Z",
-    "visto_en": "2026-12-17T11:41:33-06:00",
+    "fin_oferta": "2027-12-17T21:45:03Z",
+    "visto_en": "2026-12-17T15:49:15-06:00",
     "alerta_nueva": true
   },
   {
@@ -3166,8 +3476,8 @@
     "puntaje": 39.8,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:30:54Z",
-    "visto_en": "2026-12-17T11:41:36-06:00",
+    "fin_oferta": "2027-12-17T21:44:49Z",
+    "visto_en": "2026-12-17T15:49:18-06:00",
     "alerta_nueva": true
   },
   {
@@ -3198,7 +3508,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-17T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:38-06:00",
+    "visto_en": "2026-12-17T15:49:22-06:00",
     "alerta_nueva": true
   },
   {
@@ -3228,8 +3538,8 @@
     "puntaje": 39.8,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:30:54Z",
-    "visto_en": "2026-12-17T11:41:58-06:00",
+    "fin_oferta": "2027-12-17T21:44:49Z",
+    "visto_en": "2026-12-17T15:49:44-06:00",
     "alerta_nueva": true
   },
   {
@@ -3260,7 +3570,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-17T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:51-06:00",
+    "visto_en": "2026-12-17T15:49:29-06:00",
     "alerta_nueva": true
   },
   {
@@ -3290,8 +3600,8 @@
     "puntaje": 39.4,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:36:07Z",
-    "visto_en": "2026-12-17T11:41:27-06:00",
+    "fin_oferta": "2027-12-17T21:38:21Z",
+    "visto_en": "2026-12-17T15:49:09-06:00",
     "alerta_nueva": true
   },
   {
@@ -3321,8 +3631,8 @@
     "puntaje": 39.4,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:13Z",
-    "visto_en": "2026-12-17T11:41:37-06:00",
+    "fin_oferta": "2027-12-17T00:00:00Z",
+    "visto_en": "2026-12-17T15:49:20-06:00",
     "alerta_nueva": true
   },
   {
@@ -3352,8 +3662,8 @@
     "puntaje": 39.2,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:30:08Z",
-    "visto_en": "2026-12-17T11:41:22-06:00",
+    "fin_oferta": "2027-12-17T21:46:38Z",
+    "visto_en": "2026-12-17T15:49:02-06:00",
     "alerta_nueva": true
   },
   {
@@ -3383,8 +3693,8 @@
     "puntaje": 39.2,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:40:50Z",
-    "visto_en": "2026-12-17T11:41:40-06:00",
+    "fin_oferta": "2027-12-17T21:49:22Z",
+    "visto_en": "2026-12-17T15:49:23-06:00",
     "alerta_nueva": true
   },
   {
@@ -3415,7 +3725,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:43:48-06:00",
+    "visto_en": "2026-12-17T15:52:04-06:00",
     "alerta_nueva": true
   },
   {
@@ -3446,7 +3756,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2026-12-24T06:00:00Z",
-    "visto_en": "2026-12-17T11:40:44-06:00",
+    "visto_en": "2026-12-17T15:48:27-06:00",
     "alerta_nueva": true
   },
   {
@@ -3476,8 +3786,8 @@
     "puntaje": 39.0,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:30:08Z",
-    "visto_en": "2026-12-17T11:41:22-06:00",
+    "fin_oferta": "2027-12-17T21:49:02Z",
+    "visto_en": "2026-12-17T15:49:02-06:00",
     "alerta_nueva": true
   },
   {
@@ -3507,8 +3817,8 @@
     "puntaje": 38.7,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:13Z",
-    "visto_en": "2026-12-17T11:41:18-06:00",
+    "fin_oferta": "2027-12-17T21:45:03Z",
+    "visto_en": "2026-12-17T15:48:57-06:00",
     "alerta_nueva": true
   },
   {
@@ -3538,8 +3848,8 @@
     "puntaje": 38.6,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:32:34Z",
-    "visto_en": "2026-12-17T11:42:10-06:00",
+    "fin_oferta": "2027-12-17T21:45:18Z",
+    "visto_en": "2026-12-17T15:49:55-06:00",
     "alerta_nueva": true
   },
   {
@@ -3570,7 +3880,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-17T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:30-06:00",
+    "visto_en": "2026-12-17T15:49:11-06:00",
     "alerta_nueva": true
   },
   {
@@ -3600,39 +3910,8 @@
     "puntaje": 38.4,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:56Z",
-    "visto_en": "2026-12-17T11:41:56-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "tecnofacil-5b311244",
-    "tienda": "Tecnofácil",
-    "nombre": "Carruaje easy fold safety first ligero y fácil de maniobrar - Plateado",
-    "categoria": "🛏️ Hogar y muebles",
-    "url": "https://www.tecnofacil.com.gt/carruaje-easy-fold-safety-first-ligero-y-facil-de-maniobrar-plateado-5b311244",
-    "imagen": "https://backoffice.max.com.gt/media/catalog/product/1/4/14955621082a8bf0.jpg",
-    "moneda": "GTQ",
-    "precio_actual": 1684.0,
-    "precio_referencia": 2105.0,
-    "precio_antes_tienda": 2105.0,
-    "descuento_real": 0.2,
-    "ahorro_q": 421.0,
-    "minimo_historico": true,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "muy_buena",
-    "nivel_emoji": "⚡",
-    "nivel_label": "MUY BUENA",
-    "puntaje": 38.4,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": null,
-    "visto_en": "2026-12-17T11:46:10-06:00",
+    "fin_oferta": "2027-12-17T21:48:35Z",
+    "visto_en": "2026-12-17T15:49:42-06:00",
     "alerta_nueva": true
   },
   {
@@ -3663,7 +3942,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-17T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:22-06:00",
+    "visto_en": "2026-12-17T15:49:03-06:00",
     "alerta_nueva": true
   },
   {
@@ -3694,7 +3973,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-16T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:30-06:00",
+    "visto_en": "2026-12-17T15:49:11-06:00",
     "alerta_nueva": true
   },
   {
@@ -3724,8 +4003,8 @@
     "puntaje": 38.2,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:37:53Z",
-    "visto_en": "2026-12-17T11:41:27-06:00",
+    "fin_oferta": "2027-12-17T21:49:08Z",
+    "visto_en": "2026-12-17T15:49:09-06:00",
     "alerta_nueva": true
   },
   {
@@ -3756,7 +4035,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:43:46-06:00",
+    "visto_en": "2026-12-17T15:52:01-06:00",
     "alerta_nueva": true
   },
   {
@@ -3787,7 +4066,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:45:11-06:00",
+    "visto_en": "2026-12-17T15:53:05-06:00",
     "alerta_nueva": true
   },
   {
@@ -3818,7 +4097,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:45:11-06:00",
+    "visto_en": "2026-12-17T15:53:05-06:00",
     "alerta_nueva": true
   },
   {
@@ -3849,7 +4128,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-15T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:52-06:00",
+    "visto_en": "2026-12-17T15:49:38-06:00",
     "alerta_nueva": true
   },
   {
@@ -3880,7 +4159,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:42-06:00",
+    "visto_en": "2026-12-17T15:48:26-06:00",
     "alerta_nueva": true
   },
   {
@@ -3911,7 +4190,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:49-06:00",
+    "visto_en": "2026-12-17T15:48:33-06:00",
     "alerta_nueva": true
   },
   {
@@ -3941,8 +4220,8 @@
     "puntaje": 37.0,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:32:10Z",
-    "visto_en": "2026-12-17T11:41:22-06:00",
+    "fin_oferta": "2027-12-17T21:43:55Z",
+    "visto_en": "2026-12-17T15:49:02-06:00",
     "alerta_nueva": true
   },
   {
@@ -3973,38 +4252,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-17T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:24-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "officedepot-1303000118",
-    "tienda": "Office Depot",
-    "nombre": "MOUSE TARGUS INALAMBRICO AMW584GL",
-    "categoria": "💻 Computación y videojuegos",
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Mouse-inal%C3%A1mbrico/MOUSE-TARGUS-INALAMBRICO-AMW584GL/p/1303000118",
-    "imagen": null,
-    "moneda": "GTQ",
-    "precio_actual": 276.75,
-    "precio_referencia": 369.0,
-    "precio_antes_tienda": 369.0,
-    "descuento_real": 0.25,
-    "ahorro_q": 92.25,
-    "minimo_historico": true,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "muy_buena",
-    "nivel_emoji": "⚡",
-    "nivel_label": "MUY BUENA",
-    "puntaje": 36.8,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:47-06:00",
+    "visto_en": "2026-12-17T15:49:04-06:00",
     "alerta_nueva": true
   },
   {
@@ -4035,7 +4283,38 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:50-06:00",
+    "visto_en": "2026-12-17T15:48:31-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "officedepot-1303000118",
+    "tienda": "Office Depot",
+    "nombre": "MOUSE TARGUS INALAMBRICO AMW584GL",
+    "categoria": "💻 Computación y videojuegos",
+    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Mouse-inal%C3%A1mbrico/MOUSE-TARGUS-INALAMBRICO-AMW584GL/p/1303000118",
+    "imagen": null,
+    "moneda": "GTQ",
+    "precio_actual": 276.75,
+    "precio_referencia": 369.0,
+    "precio_antes_tienda": 369.0,
+    "descuento_real": 0.25,
+    "ahorro_q": 92.25,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "muy_buena",
+    "nivel_emoji": "⚡",
+    "nivel_label": "MUY BUENA",
+    "puntaje": 36.8,
+    "disponible": true,
+    "modo_compra": "en_linea",
+    "fin_oferta": null,
+    "visto_en": "2026-12-17T15:48:31-06:00",
     "alerta_nueva": true
   },
   {
@@ -4065,8 +4344,8 @@
     "puntaje": 36.7,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:39:49Z",
-    "visto_en": "2026-12-17T11:41:40-06:00",
+    "fin_oferta": "2027-12-17T21:49:23Z",
+    "visto_en": "2026-12-17T15:49:24-06:00",
     "alerta_nueva": true
   },
   {
@@ -4096,23 +4375,23 @@
     "puntaje": 36.4,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:15Z",
-    "visto_en": "2026-12-17T11:41:16-06:00",
+    "fin_oferta": "2027-12-17T21:48:54Z",
+    "visto_en": "2026-12-17T15:48:55-06:00",
     "alerta_nueva": true
   },
   {
-    "id": "siman-2002147",
-    "tienda": "Simán",
-    "nombre": "Gentle Eye Makeup Remover",
-    "categoria": "💄 Belleza y cuidado personal",
-    "url": "https://gt.siman.com/gentle-eye-makeup-remover-034468/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/790491/403446800195.jpg?v=637327785251430000",
+    "id": "tecnofacil-b757cffe",
+    "tienda": "Tecnofácil",
+    "nombre": "Bicicleta rali tierra 12\" negro rojo",
+    "categoria": "⚽ Deportes, bicis y motos",
+    "url": "https://www.tecnofacil.com.gt/bicicleta-rali-tierra-12-negro-rojo-b757cffe",
+    "imagen": "https://backoffice.max.com.gt/media/catalog/product/4/c/4c8b8e514a311117.jpg",
     "moneda": "GTQ",
-    "precio_actual": 202.5,
-    "precio_referencia": 270.0,
-    "precio_antes_tienda": 270.0,
-    "descuento_real": 0.25,
-    "ahorro_q": 67.5,
+    "precio_actual": 546.0,
+    "precio_referencia": 710.0,
+    "precio_antes_tienda": 710.0,
+    "descuento_real": 0.231,
+    "ahorro_q": 164.0,
     "minimo_historico": true,
     "sin_historial": false,
     "fuente_referencia": "historial",
@@ -4127,8 +4406,8 @@
     "puntaje": 36.4,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:29:02Z",
-    "visto_en": "2026-12-17T11:41:29-06:00",
+    "fin_oferta": null,
+    "visto_en": "2026-12-17T15:54:21-06:00",
     "alerta_nueva": true
   },
   {
@@ -4159,7 +4438,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:41-06:00",
+    "visto_en": "2026-12-17T15:48:24-06:00",
     "alerta_nueva": true
   },
   {
@@ -4190,7 +4469,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:49-06:00",
+    "visto_en": "2026-12-17T15:48:31-06:00",
     "alerta_nueva": true
   },
   {
@@ -4220,16 +4499,16 @@
     "puntaje": 36.2,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:23Z",
-    "visto_en": "2026-12-17T11:41:24-06:00",
+    "fin_oferta": "2027-12-17T21:48:54Z",
+    "visto_en": "2026-12-17T15:49:04-06:00",
     "alerta_nueva": true
   },
   {
-    "id": "tecnofacil-69933e42",
-    "tienda": "Tecnofácil",
+    "id": "max-gt-69933e42",
+    "tienda": "Max",
     "nombre": "Árbol de Navidad Artificial Pino Detroit 200 cm (6.5 pies) 843 Puntas",
-    "categoria": "🔌 Eléctrico",
-    "url": "https://www.tecnofacil.com.gt/arbol-de-navidad-artificial-pino-detroit-200-cm-6-5-pies-843-puntas-69933e42",
+    "categoria": "🛏️ Hogar y muebles",
+    "url": "https://www.max.com.gt/arbol-de-navidad-artificial-pino-detroit-200-cm-6-5-pies-843-puntas-69933e42",
     "imagen": "https://backoffice.max.com.gt/media/catalog/product/b/0/b031393e6360101f.jpg",
     "moneda": "GTQ",
     "precio_actual": 699.0,
@@ -4252,7 +4531,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:46:38-06:00",
+    "visto_en": "2026-12-17T15:53:41-06:00",
     "alerta_nueva": true
   },
   {
@@ -4283,7 +4562,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:47-06:00",
+    "visto_en": "2026-12-17T15:48:31-06:00",
     "alerta_nueva": true
   },
   {
@@ -4314,7 +4593,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-01-16T00:00:00Z",
-    "visto_en": "2026-12-17T11:42:16-06:00",
+    "visto_en": "2026-12-17T15:49:56-06:00",
     "alerta_nueva": true
   },
   {
@@ -4345,7 +4624,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2026-12-24T06:00:00Z",
-    "visto_en": "2026-12-17T11:40:41-06:00",
+    "visto_en": "2026-12-17T15:48:24-06:00",
     "alerta_nueva": true
   },
   {
@@ -4375,8 +4654,8 @@
     "puntaje": 36.0,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:40:46Z",
-    "visto_en": "2026-12-17T11:42:17-06:00",
+    "fin_oferta": "2027-12-16T00:00:00Z",
+    "visto_en": "2026-12-17T15:49:57-06:00",
     "alerta_nueva": true
   },
   {
@@ -4406,8 +4685,8 @@
     "puntaje": 36.0,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:40:48Z",
-    "visto_en": "2026-12-17T11:43:51-06:00",
+    "fin_oferta": "2027-12-17T21:46:44Z",
+    "visto_en": "2026-12-17T15:51:11-06:00",
     "alerta_nueva": true
   },
   {
@@ -4437,8 +4716,8 @@
     "puntaje": 36.0,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:40:48Z",
-    "visto_en": "2026-12-17T11:43:51-06:00",
+    "fin_oferta": "2027-12-17T21:46:44Z",
+    "visto_en": "2026-12-17T15:51:11-06:00",
     "alerta_nueva": true
   },
   {
@@ -4468,8 +4747,8 @@
     "puntaje": 36.0,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:38:35Z",
-    "visto_en": "2026-12-17T11:43:51-06:00",
+    "fin_oferta": "2027-12-17T21:46:44Z",
+    "visto_en": "2026-12-17T15:51:11-06:00",
     "alerta_nueva": true
   },
   {
@@ -4500,7 +4779,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:49-06:00",
+    "visto_en": "2026-12-17T15:48:33-06:00",
     "alerta_nueva": true
   },
   {
@@ -4530,39 +4809,8 @@
     "puntaje": 35.7,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:32Z",
-    "visto_en": "2026-12-17T11:41:33-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "officedepot-1303000081",
-    "tienda": "Office Depot",
-    "nombre": "HUB TARGUS  ACH124US",
-    "categoria": "💻 Computación y videojuegos",
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Hub-USB%C2%B4s/HUB-TARGUS-ACH124US/p/1303000081",
-    "imagen": null,
-    "moneda": "GTQ",
-    "precio_actual": 96.75,
-    "precio_referencia": 129.0,
-    "precio_antes_tienda": 129.0,
-    "descuento_real": 0.25,
-    "ahorro_q": 32.25,
-    "minimo_historico": true,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "muy_buena",
-    "nivel_emoji": "⚡",
-    "nivel_label": "MUY BUENA",
-    "puntaje": 35.6,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:46-06:00",
+    "fin_oferta": "2027-12-17T21:49:14Z",
+    "visto_en": "2026-12-17T15:49:15-06:00",
     "alerta_nueva": true
   },
   {
@@ -4592,8 +4840,8 @@
     "puntaje": 35.6,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:33:59Z",
-    "visto_en": "2026-12-17T11:43:51-06:00",
+    "fin_oferta": "2027-12-17T21:46:44Z",
+    "visto_en": "2026-12-17T15:51:11-06:00",
     "alerta_nueva": true
   },
   {
@@ -4624,7 +4872,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:46-06:00",
+    "visto_en": "2026-12-17T15:48:29-06:00",
     "alerta_nueva": true
   },
   {
@@ -4654,8 +4902,8 @@
     "puntaje": 35.5,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:30:49Z",
-    "visto_en": "2026-12-17T11:43:51-06:00",
+    "fin_oferta": "2027-12-17T21:47:49Z",
+    "visto_en": "2026-12-17T15:51:11-06:00",
     "alerta_nueva": true
   },
   {
@@ -4685,8 +4933,39 @@
     "puntaje": 35.5,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:30:49Z",
-    "visto_en": "2026-12-17T11:43:51-06:00",
+    "fin_oferta": "2027-12-17T21:47:49Z",
+    "visto_en": "2026-12-17T15:51:11-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "pricesmart-640328",
+    "tienda": "PriceSmart",
+    "nombre": "Palmer Caramelo Cookies and Creme 1.9 kg / 42 oz",
+    "categoria": "💻 Computación y videojuegos",
+    "url": "https://www.pricesmart.com/es-gt/producto/palmer-caramelo-cookies-creme-1-9-kg-42-oz-640328/640328",
+    "imagen": null,
+    "moneda": "GTQ",
+    "precio_actual": 59.7,
+    "precio_referencia": 79.7,
+    "precio_antes_tienda": null,
+    "descuento_real": 0.2509,
+    "ahorro_q": 20.0,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "muy_buena",
+    "nivel_emoji": "⚡",
+    "nivel_label": "MUY BUENA",
+    "puntaje": 35.5,
+    "disponible": true,
+    "modo_compra": "club",
+    "fin_oferta": null,
+    "visto_en": "2026-12-17T15:50:07-06:00",
     "alerta_nueva": true
   },
   {
@@ -4716,8 +4995,8 @@
     "puntaje": 35.0,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:33Z",
-    "visto_en": "2026-12-17T11:41:34-06:00",
+    "fin_oferta": "2027-12-17T21:46:36Z",
+    "visto_en": "2026-12-17T15:49:16-06:00",
     "alerta_nueva": true
   },
   {
@@ -4748,7 +5027,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-17T00:00:00Z",
-    "visto_en": "2026-12-17T11:40:53-06:00",
+    "visto_en": "2026-12-17T15:48:38-06:00",
     "alerta_nueva": false
   },
   {
@@ -4778,8 +5057,8 @@
     "puntaje": 34.8,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-16T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:01-06:00",
+    "fin_oferta": "2027-12-17T21:48:44Z",
+    "visto_en": "2026-12-17T15:48:44-06:00",
     "alerta_nueva": true
   },
   {
@@ -4810,7 +5089,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2026-12-24T00:00:00Z",
-    "visto_en": "2026-12-17T11:40:41-06:00",
+    "visto_en": "2026-12-17T15:48:24-06:00",
     "alerta_nueva": true
   },
   {
@@ -4841,7 +5120,38 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2026-12-24T06:00:00Z",
-    "visto_en": "2026-12-17T11:40:41-06:00",
+    "visto_en": "2026-12-17T15:48:24-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "max-gt-b1bcf5d4",
+    "tienda": "Max",
+    "nombre": "Árbol de Navidad Artificial Pino Detroit 225 cm (7.3 pies) 1145 Puntas",
+    "categoria": "🛏️ Hogar y muebles",
+    "url": "https://www.max.com.gt/arbol-de-navidad-artificial-pino-detroit-225-cm-7-5-pies-1145-puntas-b1bcf5d4",
+    "imagen": "https://backoffice.max.com.gt/media/catalog/product/c/8/c8a0e07a2331d385.jpg?optimize=high&fit=bounds&height=&width=",
+    "moneda": "GTQ",
+    "precio_actual": 799.0,
+    "precio_referencia": 999.0,
+    "precio_antes_tienda": 2199.0,
+    "descuento_real": 0.2002,
+    "ahorro_q": 200.0,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "muy_buena",
+    "nivel_emoji": "⚡",
+    "nivel_label": "MUY BUENA",
+    "puntaje": 34.0,
+    "disponible": true,
+    "modo_compra": "en_linea",
+    "fin_oferta": null,
+    "visto_en": "2026-12-17T15:53:41-06:00",
     "alerta_nueva": true
   },
   {
@@ -4872,7 +5182,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-17T00:00:00Z",
-    "visto_en": "2026-12-17T11:40:55-06:00",
+    "visto_en": "2026-12-17T15:48:40-06:00",
     "alerta_nueva": true
   },
   {
@@ -4902,8 +5212,8 @@
     "puntaje": 33.8,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:38:12Z",
-    "visto_en": "2026-12-17T11:41:11-06:00",
+    "fin_oferta": "2027-12-17T00:00:00Z",
+    "visto_en": "2026-12-17T15:48:52-06:00",
     "alerta_nueva": true
   },
   {
@@ -4934,7 +5244,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-15T00:00:00Z",
-    "visto_en": "2026-12-17T11:42:28-06:00",
+    "visto_en": "2026-12-17T15:50:04-06:00",
     "alerta_nueva": true
   },
   {
@@ -4964,8 +5274,8 @@
     "puntaje": 33.6,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:40:38Z",
-    "visto_en": "2026-12-17T11:41:14-06:00",
+    "fin_oferta": "2027-12-17T21:36:49Z",
+    "visto_en": "2026-12-17T15:48:54-06:00",
     "alerta_nueva": true
   },
   {
@@ -4995,8 +5305,8 @@
     "puntaje": 33.6,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:40:13Z",
-    "visto_en": "2026-12-17T11:41:16-06:00",
+    "fin_oferta": "2027-12-17T21:40:13Z",
+    "visto_en": "2026-12-17T15:48:55-06:00",
     "alerta_nueva": true
   },
   {
@@ -5026,8 +5336,8 @@
     "puntaje": 33.6,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:40:19Z",
-    "visto_en": "2026-12-17T11:41:16-06:00",
+    "fin_oferta": "2027-12-17T21:37:51Z",
+    "visto_en": "2026-12-17T15:48:55-06:00",
     "alerta_nueva": true
   },
   {
@@ -5067,7 +5377,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-17T00:00:00Z",
-    "visto_en": "2026-12-17T11:42:24-06:00",
+    "visto_en": "2026-12-17T15:50:00-06:00",
     "alerta_nueva": true
   },
   {
@@ -5098,7 +5408,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:42:17-06:00",
+    "visto_en": "2026-12-17T15:50:33-06:00",
     "alerta_nueva": true
   },
   {
@@ -5129,7 +5439,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2026-12-26T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:54-06:00",
+    "visto_en": "2026-12-17T15:49:37-06:00",
     "alerta_nueva": true
   },
   {
@@ -5160,7 +5470,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2026-12-26T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:54-06:00",
+    "visto_en": "2026-12-17T15:49:38-06:00",
     "alerta_nueva": true
   },
   {
@@ -5191,7 +5501,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:42-06:00",
+    "visto_en": "2026-12-17T15:48:26-06:00",
     "alerta_nueva": true
   },
   {
@@ -5222,7 +5532,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-16T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:30-06:00",
+    "visto_en": "2026-12-17T15:49:11-06:00",
     "alerta_nueva": true
   },
   {
@@ -5252,8 +5562,8 @@
     "puntaje": 33.0,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:35:17Z",
-    "visto_en": "2026-12-17T11:42:41-06:00",
+    "fin_oferta": "2027-12-17T21:42:16Z",
+    "visto_en": "2026-12-17T15:50:19-06:00",
     "alerta_nueva": true
   },
   {
@@ -5283,8 +5593,8 @@
     "puntaje": 32.7,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T00:00:00Z",
-    "visto_en": "2026-12-17T11:42:13-06:00",
+    "fin_oferta": "2027-12-17T21:49:52Z",
+    "visto_en": "2026-12-17T15:49:52-06:00",
     "alerta_nueva": true
   },
   {
@@ -5315,7 +5625,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:49-06:00",
+    "visto_en": "2026-12-17T15:48:33-06:00",
     "alerta_nueva": true
   },
   {
@@ -5345,8 +5655,8 @@
     "puntaje": 32.5,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:40:09Z",
-    "visto_en": "2026-12-17T11:41:18-06:00",
+    "fin_oferta": "2027-12-17T21:40:44Z",
+    "visto_en": "2026-12-17T15:48:57-06:00",
     "alerta_nueva": true
   },
   {
@@ -5377,7 +5687,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:41-06:00",
+    "visto_en": "2026-12-17T15:48:24-06:00",
     "alerta_nueva": true
   },
   {
@@ -5408,7 +5718,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-16T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:30-06:00",
+    "visto_en": "2026-12-17T15:49:11-06:00",
     "alerta_nueva": true
   },
   {
@@ -5438,8 +5748,8 @@
     "puntaje": 32.3,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-16T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:52-06:00",
+    "fin_oferta": "2027-12-17T21:49:38Z",
+    "visto_en": "2026-12-17T15:49:38-06:00",
     "alerta_nueva": true
   },
   {
@@ -5470,7 +5780,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-16T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:52-06:00",
+    "visto_en": "2026-12-17T15:49:38-06:00",
     "alerta_nueva": true
   },
   {
@@ -5500,8 +5810,8 @@
     "puntaje": 32.3,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:52Z",
-    "visto_en": "2026-12-17T11:41:52-06:00",
+    "fin_oferta": "2027-12-17T21:49:38Z",
+    "visto_en": "2026-12-17T15:49:38-06:00",
     "alerta_nueva": true
   },
   {
@@ -5532,7 +5842,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-15T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:52-06:00",
+    "visto_en": "2026-12-17T15:49:38-06:00",
     "alerta_nueva": true
   },
   {
@@ -5563,7 +5873,69 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:47-06:00",
+    "visto_en": "2026-12-17T15:48:31-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "tecnofacil-b6ef6a61",
+    "tienda": "Tecnofácil",
+    "nombre": "Carrera Juego de bucles, accesorio de pista de coche de ranura",
+    "categoria": "🚗 Automotriz",
+    "url": "https://www.tecnofacil.com.gt/carrera-juego-de-bucles-accesorio-de-pista-de-coche-de-ranura-b6ef6a61",
+    "imagen": "https://backoffice.max.com.gt/media/catalog/product/3/9/39ba118185b60f1e.jpg",
+    "moneda": "GTQ",
+    "precio_actual": 400.0,
+    "precio_referencia": 501.0,
+    "precio_antes_tienda": 462.0,
+    "descuento_real": 0.2016,
+    "ahorro_q": 101.0,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "muy_buena",
+    "nivel_emoji": "⚡",
+    "nivel_label": "MUY BUENA",
+    "puntaje": 32.2,
+    "disponible": true,
+    "modo_compra": "en_linea",
+    "fin_oferta": null,
+    "visto_en": "2026-12-17T15:53:53-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "officedepot-1303000253",
+    "tienda": "Office Depot",
+    "nombre": "ADAPTADOR APPLE AV MD826AM/A",
+    "categoria": "💻 Computación y videojuegos",
+    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Adaptadores-e-inversores/ADAPTADOR-APPLE-AV-MD826AM-A/p/1303000253",
+    "imagen": null,
+    "moneda": "GTQ",
+    "precio_actual": 399.2,
+    "precio_referencia": 499.0,
+    "precio_antes_tienda": 499.0,
+    "descuento_real": 0.2,
+    "ahorro_q": 99.8,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "muy_buena",
+    "nivel_emoji": "⚡",
+    "nivel_label": "MUY BUENA",
+    "puntaje": 32.0,
+    "disponible": true,
+    "modo_compra": "en_linea",
+    "fin_oferta": null,
+    "visto_en": "2026-12-17T15:48:31-06:00",
     "alerta_nueva": true
   },
   {
@@ -5594,7 +5966,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:46-06:00",
+    "visto_en": "2026-12-17T15:48:34-06:00",
     "alerta_nueva": true
   },
   {
@@ -5625,7 +5997,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-15T00:00:00Z",
-    "visto_en": "2026-12-17T11:40:42-06:00",
+    "visto_en": "2026-12-17T15:48:25-06:00",
     "alerta_nueva": true
   },
   {
@@ -5656,7 +6028,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-14T00:00:00Z",
-    "visto_en": "2026-12-17T11:40:48-06:00",
+    "visto_en": "2026-12-17T15:48:31-06:00",
     "alerta_nueva": true
   },
   {
@@ -5686,8 +6058,8 @@
     "puntaje": 32.0,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:35:43Z",
-    "visto_en": "2026-12-17T11:41:36-06:00",
+    "fin_oferta": "2027-12-17T21:42:38Z",
+    "visto_en": "2026-12-17T15:49:16-06:00",
     "alerta_nueva": true
   },
   {
@@ -5718,7 +6090,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:41:41-06:00",
+    "visto_en": "2026-12-17T15:49:17-06:00",
     "alerta_nueva": true
   },
   {
@@ -5749,7 +6121,38 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-17T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:18-06:00",
+    "visto_en": "2026-12-17T15:48:58-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "max-gt-ad428089",
+    "tienda": "Max",
+    "nombre": "Almohada de aire TPE morada con diseño de panal y soporte cervical",
+    "categoria": "🛏️ Hogar y muebles",
+    "url": "https://www.max.com.gt/almohada-de-aire-tpe-morada-con-diseno-de-panal-y-soporte-cervical-ad428089",
+    "imagen": "https://backoffice.max.com.gt/media/catalog/product/0/c/0cdc035f244e256d.jpg",
+    "moneda": "GTQ",
+    "precio_actual": 388.0,
+    "precio_referencia": 485.0,
+    "precio_antes_tienda": 485.0,
+    "descuento_real": 0.2,
+    "ahorro_q": 97.0,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "muy_buena",
+    "nivel_emoji": "⚡",
+    "nivel_label": "MUY BUENA",
+    "puntaje": 31.9,
+    "disponible": true,
+    "modo_compra": "en_linea",
+    "fin_oferta": null,
+    "visto_en": "2026-12-17T15:54:21-06:00",
     "alerta_nueva": true
   },
   {
@@ -5780,7 +6183,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:42:46-06:00",
+    "visto_en": "2026-12-17T15:50:48-06:00",
     "alerta_nueva": true
   },
   {
@@ -5810,8 +6213,8 @@
     "puntaje": 31.8,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:19Z",
-    "visto_en": "2026-12-17T11:41:20-06:00",
+    "fin_oferta": "2027-12-17T21:39:48Z",
+    "visto_en": "2026-12-17T15:48:59-06:00",
     "alerta_nueva": true
   },
   {
@@ -5841,8 +6244,8 @@
     "puntaje": 31.6,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:30:53Z",
-    "visto_en": "2026-12-17T11:42:05-06:00",
+    "fin_oferta": "2027-12-17T21:49:24Z",
+    "visto_en": "2026-12-17T15:49:49-06:00",
     "alerta_nueva": true
   },
   {
@@ -5873,38 +6276,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:41-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "officedepot-1303000056",
-    "tienda": "Office Depot",
-    "nombre": "MOUSE LOGITECH POP HEARTBREAKER ROSA 910-006545",
-    "categoria": "💻 Computación y videojuegos",
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Mouse-inal%C3%A1mbrico/MOUSE-LOGITECH-POP-HEARTBREAKER-ROSA-910-006545/p/1303000056",
-    "imagen": null,
-    "moneda": "GTQ",
-    "precio_actual": 271.2,
-    "precio_referencia": 339.0,
-    "precio_antes_tienda": 339.0,
-    "descuento_real": 0.2,
-    "ahorro_q": 67.8,
-    "minimo_historico": true,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "muy_buena",
-    "nivel_emoji": "⚡",
-    "nivel_label": "MUY BUENA",
-    "puntaje": 31.4,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:47-06:00",
+    "visto_en": "2026-12-17T15:48:24-06:00",
     "alerta_nueva": true
   },
   {
@@ -5935,7 +6307,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:47-06:00",
+    "visto_en": "2026-12-17T15:48:31-06:00",
     "alerta_nueva": true
   },
   {
@@ -5966,7 +6338,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:47-06:00",
+    "visto_en": "2026-12-17T15:48:31-06:00",
     "alerta_nueva": true
   },
   {
@@ -5997,7 +6369,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-16T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:20-06:00",
+    "visto_en": "2026-12-17T15:48:59-06:00",
     "alerta_nueva": true
   },
   {
@@ -6027,8 +6399,8 @@
     "puntaje": 31.4,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:37:28Z",
-    "visto_en": "2026-12-17T11:41:54-06:00",
+    "fin_oferta": "2027-12-17T21:49:40Z",
+    "visto_en": "2026-12-17T15:49:41-06:00",
     "alerta_nueva": true
   },
   {
@@ -6059,7 +6431,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-17T00:00:00Z",
-    "visto_en": "2026-12-17T11:40:53-06:00",
+    "visto_en": "2026-12-17T15:48:38-06:00",
     "alerta_nueva": true
   },
   {
@@ -6090,7 +6462,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:47-06:00",
+    "visto_en": "2026-12-17T15:48:31-06:00",
     "alerta_nueva": true
   },
   {
@@ -6120,8 +6492,8 @@
     "puntaje": 31.2,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:40:51Z",
-    "visto_en": "2026-12-17T11:41:40-06:00",
+    "fin_oferta": "2027-12-17T21:42:15Z",
+    "visto_en": "2026-12-17T15:49:22-06:00",
     "alerta_nueva": true
   },
   {
@@ -6151,8 +6523,8 @@
     "puntaje": 31.2,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:42Z",
-    "visto_en": "2026-12-17T11:41:43-06:00",
+    "fin_oferta": "2027-12-17T21:40:29Z",
+    "visto_en": "2026-12-17T15:49:27-06:00",
     "alerta_nueva": true
   },
   {
@@ -6182,8 +6554,8 @@
     "puntaje": 31.2,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:54Z",
-    "visto_en": "2026-12-17T11:41:54-06:00",
+    "fin_oferta": "2027-12-17T21:49:39Z",
+    "visto_en": "2026-12-17T15:49:40-06:00",
     "alerta_nueva": true
   },
   {
@@ -6213,8 +6585,8 @@
     "puntaje": 31.2,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:54Z",
-    "visto_en": "2026-12-17T11:41:54-06:00",
+    "fin_oferta": "2027-12-17T21:48:17Z",
+    "visto_en": "2026-12-17T15:49:40-06:00",
     "alerta_nueva": true
   },
   {
@@ -6244,8 +6616,8 @@
     "puntaje": 31.2,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:30:48Z",
-    "visto_en": "2026-12-17T11:41:54-06:00",
+    "fin_oferta": "2027-12-17T21:42:09Z",
+    "visto_en": "2026-12-17T15:49:40-06:00",
     "alerta_nueva": true
   },
   {
@@ -6275,8 +6647,8 @@
     "puntaje": 31.2,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:54Z",
-    "visto_en": "2026-12-17T11:41:54-06:00",
+    "fin_oferta": "2027-12-17T21:49:39Z",
+    "visto_en": "2026-12-17T15:49:40-06:00",
     "alerta_nueva": true
   },
   {
@@ -6306,8 +6678,39 @@
     "puntaje": 31.2,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:33:51Z",
-    "visto_en": "2026-12-17T11:41:54-06:00",
+    "fin_oferta": "2027-12-17T21:47:22Z",
+    "visto_en": "2026-12-17T15:49:41-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "latorre-20740",
+    "tienda": "La Torre",
+    "nombre": "Chorizo Parrillero Delicia",
+    "categoria": "🛒 Supermercado",
+    "url": "https://www.latorre.com.gt/chorizo-parrillero-delicia-2066678/p",
+    "imagen": "https://latorremx.vteximg.com.br/arquivos/ids/191330/2066678-frontal.jpg?v=638564454689400000",
+    "moneda": "GTQ",
+    "precio_actual": 31.05,
+    "precio_referencia": 39.25,
+    "precio_antes_tienda": 31.05,
+    "descuento_real": 0.2089,
+    "ahorro_q": 8.2,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "muy_buena",
+    "nivel_emoji": "⚡",
+    "nivel_label": "MUY BUENA",
+    "puntaje": 31.1,
+    "disponible": true,
+    "modo_compra": "en_linea",
+    "fin_oferta": "2027-12-17T00:00:00Z",
+    "visto_en": "2026-12-17T15:49:52-06:00",
     "alerta_nueva": true
   },
   {
@@ -6337,8 +6740,8 @@
     "puntaje": 31.1,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:40:13Z",
-    "visto_en": "2026-12-17T11:41:33-06:00",
+    "fin_oferta": "2027-12-17T21:42:15Z",
+    "visto_en": "2026-12-17T15:49:15-06:00",
     "alerta_nueva": true
   },
   {
@@ -6368,8 +6771,8 @@
     "puntaje": 31.1,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:37:28Z",
-    "visto_en": "2026-12-17T11:41:33-06:00",
+    "fin_oferta": "2027-12-17T21:48:17Z",
+    "visto_en": "2026-12-17T15:49:15-06:00",
     "alerta_nueva": true
   },
   {
@@ -6399,8 +6802,8 @@
     "puntaje": 31.1,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:39Z",
-    "visto_en": "2026-12-17T11:41:40-06:00",
+    "fin_oferta": "2027-12-17T21:38:45Z",
+    "visto_en": "2026-12-17T15:49:23-06:00",
     "alerta_nueva": true
   },
   {
@@ -6430,8 +6833,8 @@
     "puntaje": 31.1,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:37:21Z",
-    "visto_en": "2026-12-17T11:41:40-06:00",
+    "fin_oferta": "2027-12-17T21:45:16Z",
+    "visto_en": "2026-12-17T15:49:24-06:00",
     "alerta_nueva": true
   },
   {
@@ -6461,8 +6864,8 @@
     "puntaje": 31.1,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:40:13Z",
-    "visto_en": "2026-12-17T11:42:00-06:00",
+    "fin_oferta": "2027-12-17T21:48:17Z",
+    "visto_en": "2026-12-17T15:49:45-06:00",
     "alerta_nueva": true
   },
   {
@@ -6492,8 +6895,8 @@
     "puntaje": 31.1,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:37:28Z",
-    "visto_en": "2026-12-17T11:42:00-06:00",
+    "fin_oferta": "2027-12-17T21:48:17Z",
+    "visto_en": "2026-12-17T15:49:45-06:00",
     "alerta_nueva": true
   },
   {
@@ -6524,7 +6927,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:41-06:00",
+    "visto_en": "2026-12-17T15:48:24-06:00",
     "alerta_nueva": true
   },
   {
@@ -6555,7 +6958,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-16T00:00:00Z",
-    "visto_en": "2026-12-17T11:40:56-06:00",
+    "visto_en": "2026-12-17T15:48:38-06:00",
     "alerta_nueva": true
   },
   {
@@ -6585,8 +6988,8 @@
     "puntaje": 30.9,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:13Z",
-    "visto_en": "2026-12-17T11:41:14-06:00",
+    "fin_oferta": "2027-12-17T21:48:53Z",
+    "visto_en": "2026-12-17T15:48:54-06:00",
     "alerta_nueva": true
   },
   {
@@ -6616,8 +7019,8 @@
     "puntaje": 30.9,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:16Z",
-    "visto_en": "2026-12-17T11:41:18-06:00",
+    "fin_oferta": "2027-12-17T21:48:56Z",
+    "visto_en": "2026-12-17T15:48:57-06:00",
     "alerta_nueva": true
   },
   {
@@ -6647,8 +7050,8 @@
     "puntaje": 30.9,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:37:30Z",
-    "visto_en": "2026-12-17T11:41:24-06:00",
+    "fin_oferta": "2027-12-17T21:49:04Z",
+    "visto_en": "2026-12-17T15:49:04-06:00",
     "alerta_nueva": true
   },
   {
@@ -6678,8 +7081,8 @@
     "puntaje": 30.9,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:37:28Z",
-    "visto_en": "2026-12-17T11:41:25-06:00",
+    "fin_oferta": "2027-12-17T21:38:45Z",
+    "visto_en": "2026-12-17T15:49:06-06:00",
     "alerta_nueva": true
   },
   {
@@ -6709,8 +7112,8 @@
     "puntaje": 30.9,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:25Z",
-    "visto_en": "2026-12-17T11:41:26-06:00",
+    "fin_oferta": "2027-12-17T21:49:05Z",
+    "visto_en": "2026-12-17T15:49:06-06:00",
     "alerta_nueva": true
   },
   {
@@ -6740,8 +7143,8 @@
     "puntaje": 30.9,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:40:13Z",
-    "visto_en": "2026-12-17T11:41:33-06:00",
+    "fin_oferta": "2027-12-17T21:41:44Z",
+    "visto_en": "2026-12-17T15:49:15-06:00",
     "alerta_nueva": true
   },
   {
@@ -6771,8 +7174,8 @@
     "puntaje": 30.9,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:35Z",
-    "visto_en": "2026-12-17T11:41:36-06:00",
+    "fin_oferta": "2027-12-17T21:39:48Z",
+    "visto_en": "2026-12-17T15:49:18-06:00",
     "alerta_nueva": true
   },
   {
@@ -6802,8 +7205,8 @@
     "puntaje": 30.9,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:37:30Z",
-    "visto_en": "2026-12-17T11:41:40-06:00",
+    "fin_oferta": "2027-12-17T21:49:23Z",
+    "visto_en": "2026-12-17T15:49:24-06:00",
     "alerta_nueva": true
   },
   {
@@ -6833,8 +7236,8 @@
     "puntaje": 30.9,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:40Z",
-    "visto_en": "2026-12-17T11:41:40-06:00",
+    "fin_oferta": "2027-12-17T21:41:44Z",
+    "visto_en": "2026-12-17T15:49:24-06:00",
     "alerta_nueva": true
   },
   {
@@ -6864,8 +7267,8 @@
     "puntaje": 30.9,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:37:28Z",
-    "visto_en": "2026-12-17T11:41:52-06:00",
+    "fin_oferta": "2027-12-17T21:49:37Z",
+    "visto_en": "2026-12-17T15:49:37-06:00",
     "alerta_nueva": true
   },
   {
@@ -6896,7 +7299,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:41-06:00",
+    "visto_en": "2026-12-17T15:48:24-06:00",
     "alerta_nueva": true
   },
   {
@@ -6927,7 +7330,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:47-06:00",
+    "visto_en": "2026-12-17T15:48:31-06:00",
     "alerta_nueva": true
   },
   {
@@ -6957,8 +7360,8 @@
     "puntaje": 30.8,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:40Z",
-    "visto_en": "2026-12-17T11:41:40-06:00",
+    "fin_oferta": "2027-12-17T21:48:17Z",
+    "visto_en": "2026-12-17T15:49:24-06:00",
     "alerta_nueva": true
   },
   {
@@ -6988,8 +7391,39 @@
     "puntaje": 30.8,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:45Z",
-    "visto_en": "2026-12-17T11:41:46-06:00",
+    "fin_oferta": "2027-12-17T21:49:28Z",
+    "visto_en": "2026-12-17T15:49:29-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "max-gt-c8568da0",
+    "tienda": "Max",
+    "nombre": "Almohada Ergonómica de Memory Foam con Soporte Cervical",
+    "categoria": "🛏️ Hogar y muebles",
+    "url": "https://www.max.com.gt/almohada-ergonomica-de-memory-foam-con-soporte-cervical-c8568da0",
+    "imagen": "https://backoffice.max.com.gt/media/catalog/product/a/d/ad530a4ec1868a23.jpg",
+    "moneda": "GTQ",
+    "precio_actual": 159.2,
+    "precio_referencia": 199.0,
+    "precio_antes_tienda": 199.0,
+    "descuento_real": 0.2,
+    "ahorro_q": 39.8,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "muy_buena",
+    "nivel_emoji": "⚡",
+    "nivel_label": "MUY BUENA",
+    "puntaje": 30.8,
+    "disponible": true,
+    "modo_compra": "en_linea",
+    "fin_oferta": null,
+    "visto_en": "2026-12-17T15:54:21-06:00",
     "alerta_nueva": true
   },
   {
@@ -7020,7 +7454,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:42:46-06:00",
+    "visto_en": "2026-12-17T15:50:48-06:00",
     "alerta_nueva": true
   },
   {
@@ -7050,39 +7484,8 @@
     "puntaje": 30.4,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:36:07Z",
-    "visto_en": "2026-12-17T11:41:43-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "officedepot-1303000455",
-    "tienda": "Office Depot",
-    "nombre": "INTERRUPTOR NEXXT INTELIGENTE RELE NHE-R100",
-    "categoria": "🍷 Licores",
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Hogar-Inteligente/INTERRUPTOR-NEXXT-INTELIGENTE-RELE-NHE-R100/p/1303000455",
-    "imagen": null,
-    "moneda": "GTQ",
-    "precio_actual": 67.12,
-    "precio_referencia": 83.9,
-    "precio_antes_tienda": 83.9,
-    "descuento_real": 0.2,
-    "ahorro_q": 16.78,
-    "minimo_historico": true,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "muy_buena",
-    "nivel_emoji": "⚡",
-    "nivel_label": "MUY BUENA",
-    "puntaje": 30.3,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:41-06:00",
+    "fin_oferta": "2027-12-17T21:38:21Z",
+    "visto_en": "2026-12-17T15:49:27-06:00",
     "alerta_nueva": true
   },
   {
@@ -7113,7 +7516,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-17T00:00:00Z",
-    "visto_en": "2026-12-17T11:40:55-06:00",
+    "visto_en": "2026-12-17T15:48:40-06:00",
     "alerta_nueva": true
   },
   {
@@ -7144,7 +7547,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:41:15-06:00",
+    "visto_en": "2026-12-17T15:49:23-06:00",
     "alerta_nueva": true
   },
   {
@@ -7174,8 +7577,8 @@
     "puntaje": 29.9,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:30:53Z",
-    "visto_en": "2026-12-17T11:41:34-06:00",
+    "fin_oferta": "2027-12-17T21:42:03Z",
+    "visto_en": "2026-12-17T15:49:16-06:00",
     "alerta_nueva": true
   },
   {
@@ -7205,8 +7608,8 @@
     "puntaje": 29.9,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:37:39Z",
-    "visto_en": "2026-12-17T11:41:40-06:00",
+    "fin_oferta": "2027-12-17T21:49:22Z",
+    "visto_en": "2026-12-17T15:49:23-06:00",
     "alerta_nueva": true
   },
   {
@@ -7236,8 +7639,8 @@
     "puntaje": 29.6,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:39:27Z",
-    "visto_en": "2026-12-17T11:41:31-06:00",
+    "fin_oferta": "2027-12-16T00:00:00Z",
+    "visto_en": "2026-12-17T15:49:13-06:00",
     "alerta_nueva": true
   },
   {
@@ -7268,7 +7671,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-17T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:20-06:00",
+    "visto_en": "2026-12-17T15:48:58-06:00",
     "alerta_nueva": true
   },
   {
@@ -7298,8 +7701,8 @@
     "puntaje": 29.4,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:13Z",
-    "visto_en": "2026-12-17T11:42:05-06:00",
+    "fin_oferta": "2027-12-17T21:44:14Z",
+    "visto_en": "2026-12-17T15:49:51-06:00",
     "alerta_nueva": true
   },
   {
@@ -7329,8 +7732,8 @@
     "puntaje": 29.2,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:32Z",
-    "visto_en": "2026-12-17T11:41:33-06:00",
+    "fin_oferta": "2027-12-17T21:39:49Z",
+    "visto_en": "2026-12-17T15:49:15-06:00",
     "alerta_nueva": true
   },
   {
@@ -7361,7 +7764,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-16T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:50-06:00",
+    "visto_en": "2026-12-17T15:49:36-06:00",
     "alerta_nueva": true
   },
   {
@@ -7392,7 +7795,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-16T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:52-06:00",
+    "visto_en": "2026-12-17T15:49:37-06:00",
     "alerta_nueva": true
   },
   {
@@ -7422,8 +7825,8 @@
     "puntaje": 29.1,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:30:36Z",
-    "visto_en": "2026-12-17T11:42:07-06:00",
+    "fin_oferta": "2027-12-17T21:43:13Z",
+    "visto_en": "2026-12-17T15:49:53-06:00",
     "alerta_nueva": true
   },
   {
@@ -7453,8 +7856,8 @@
     "puntaje": 29.0,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:34:03Z",
-    "visto_en": "2026-12-17T11:41:57-06:00",
+    "fin_oferta": "2027-12-17T21:39:46Z",
+    "visto_en": "2026-12-17T15:49:44-06:00",
     "alerta_nueva": true
   },
   {
@@ -7484,8 +7887,8 @@
     "puntaje": 28.9,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:25Z",
-    "visto_en": "2026-12-17T11:41:26-06:00",
+    "fin_oferta": "2027-12-17T21:39:48Z",
+    "visto_en": "2026-12-17T15:49:07-06:00",
     "alerta_nueva": true
   },
   {
@@ -7515,8 +7918,8 @@
     "puntaje": 28.8,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:25Z",
-    "visto_en": "2026-12-17T11:41:26-06:00",
+    "fin_oferta": "2027-12-17T21:46:28Z",
+    "visto_en": "2026-12-17T15:49:07-06:00",
     "alerta_nueva": true
   },
   {
@@ -7546,8 +7949,8 @@
     "puntaje": 28.7,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:24Z",
-    "visto_en": "2026-12-17T11:41:25-06:00",
+    "fin_oferta": "2027-12-17T21:46:48Z",
+    "visto_en": "2026-12-17T15:49:06-06:00",
     "alerta_nueva": true
   },
   {
@@ -7577,8 +7980,8 @@
     "puntaje": 28.6,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:24Z",
-    "visto_en": "2026-12-17T11:41:25-06:00",
+    "fin_oferta": "2027-12-17T21:41:37Z",
+    "visto_en": "2026-12-17T15:49:06-06:00",
     "alerta_nueva": true
   },
   {
@@ -7608,8 +8011,8 @@
     "puntaje": 28.6,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:36:07Z",
-    "visto_en": "2026-12-17T11:42:05-06:00",
+    "fin_oferta": "2027-12-17T21:45:03Z",
+    "visto_en": "2026-12-17T15:49:51-06:00",
     "alerta_nueva": true
   },
   {
@@ -7640,7 +8043,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-16T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:30-06:00",
+    "visto_en": "2026-12-17T15:49:11-06:00",
     "alerta_nueva": true
   },
   {
@@ -7670,8 +8073,8 @@
     "puntaje": 28.4,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:31:53Z",
-    "visto_en": "2026-12-17T11:41:52-06:00",
+    "fin_oferta": "2027-12-16T00:00:00Z",
+    "visto_en": "2026-12-17T15:49:37-06:00",
     "alerta_nueva": true
   },
   {
@@ -7701,8 +8104,8 @@
     "puntaje": 28.4,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:26:37Z",
-    "visto_en": "2026-12-17T11:41:55-06:00",
+    "fin_oferta": "2027-12-17T21:45:18Z",
+    "visto_en": "2026-12-17T15:49:42-06:00",
     "alerta_nueva": true
   },
   {
@@ -7732,8 +8135,8 @@
     "puntaje": 28.2,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:35:50Z",
-    "visto_en": "2026-12-17T11:41:37-06:00",
+    "fin_oferta": "2027-12-17T21:49:17Z",
+    "visto_en": "2026-12-17T15:49:18-06:00",
     "alerta_nueva": true
   },
   {
@@ -7764,7 +8167,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:49-06:00",
+    "visto_en": "2026-12-17T15:48:33-06:00",
     "alerta_nueva": false
   },
   {
@@ -7794,8 +8197,8 @@
     "puntaje": 28.0,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:20Z",
-    "visto_en": "2026-12-17T11:41:21-06:00",
+    "fin_oferta": "2027-12-17T21:49:00Z",
+    "visto_en": "2026-12-17T15:49:01-06:00",
     "alerta_nueva": true
   },
   {
@@ -7825,8 +8228,8 @@
     "puntaje": 28.0,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:35:44Z",
-    "visto_en": "2026-12-17T11:41:27-06:00",
+    "fin_oferta": "2027-12-17T21:49:08Z",
+    "visto_en": "2026-12-17T15:49:09-06:00",
     "alerta_nueva": true
   },
   {
@@ -7856,8 +8259,8 @@
     "puntaje": 28.0,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:45Z",
-    "visto_en": "2026-12-17T11:41:46-06:00",
+    "fin_oferta": "2027-12-17T21:49:29Z",
+    "visto_en": "2026-12-17T15:49:30-06:00",
     "alerta_nueva": true
   },
   {
@@ -7888,7 +8291,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-16T00:00:00Z",
-    "visto_en": "2026-12-17T11:42:00-06:00",
+    "visto_en": "2026-12-17T15:49:46-06:00",
     "alerta_nueva": true
   },
   {
@@ -7918,8 +8321,8 @@
     "puntaje": 27.9,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-16T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:22-06:00",
+    "fin_oferta": "2027-12-17T21:49:03Z",
+    "visto_en": "2026-12-17T15:49:03-06:00",
     "alerta_nueva": true
   },
   {
@@ -7950,7 +8353,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-17T00:00:00Z",
-    "visto_en": "2026-12-17T11:40:53-06:00",
+    "visto_en": "2026-12-17T15:48:38-06:00",
     "alerta_nueva": true
   },
   {
@@ -7980,8 +8383,8 @@
     "puntaje": 27.7,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:39:24Z",
-    "visto_en": "2026-12-17T11:41:24-06:00",
+    "fin_oferta": "2027-12-16T00:00:00Z",
+    "visto_en": "2026-12-17T15:49:04-06:00",
     "alerta_nueva": true
   },
   {
@@ -8011,8 +8414,8 @@
     "puntaje": 27.7,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:33:17Z",
-    "visto_en": "2026-12-17T11:41:26-06:00",
+    "fin_oferta": "2027-12-17T21:44:36Z",
+    "visto_en": "2026-12-17T15:49:07-06:00",
     "alerta_nueva": true
   },
   {
@@ -8042,8 +8445,8 @@
     "puntaje": 27.7,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:30:54Z",
-    "visto_en": "2026-12-17T11:41:33-06:00",
+    "fin_oferta": "2027-12-17T21:41:50Z",
+    "visto_en": "2026-12-17T15:49:15-06:00",
     "alerta_nueva": true
   },
   {
@@ -8073,8 +8476,8 @@
     "puntaje": 27.6,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-15T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:18-06:00",
+    "fin_oferta": "2027-12-17T21:46:33Z",
+    "visto_en": "2026-12-17T15:48:58-06:00",
     "alerta_nueva": true
   },
   {
@@ -8105,7 +8508,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-16T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:24-06:00",
+    "visto_en": "2026-12-17T15:49:04-06:00",
     "alerta_nueva": true
   },
   {
@@ -8135,8 +8538,8 @@
     "puntaje": 27.6,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:39:24Z",
-    "visto_en": "2026-12-17T11:41:38-06:00",
+    "fin_oferta": "2027-12-17T00:00:00Z",
+    "visto_en": "2026-12-17T15:49:22-06:00",
     "alerta_nueva": true
   },
   {
@@ -8166,8 +8569,8 @@
     "puntaje": 27.5,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:36:59Z",
-    "visto_en": "2026-12-17T11:41:14-06:00",
+    "fin_oferta": "2027-12-17T00:00:00Z",
+    "visto_en": "2026-12-17T15:48:54-06:00",
     "alerta_nueva": true
   },
   {
@@ -8197,8 +8600,8 @@
     "puntaje": 27.5,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:39:11Z",
-    "visto_en": "2026-12-17T11:41:18-06:00",
+    "fin_oferta": "2027-12-17T21:48:56Z",
+    "visto_en": "2026-12-17T15:48:57-06:00",
     "alerta_nueva": true
   },
   {
@@ -8228,8 +8631,8 @@
     "puntaje": 27.4,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:16Z",
-    "visto_en": "2026-12-17T11:41:18-06:00",
+    "fin_oferta": "2027-12-17T21:45:16Z",
+    "visto_en": "2026-12-17T15:48:56-06:00",
     "alerta_nueva": true
   },
   {
@@ -8259,8 +8662,8 @@
     "puntaje": 27.4,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:28Z",
-    "visto_en": "2026-12-17T11:41:29-06:00",
+    "fin_oferta": "2027-12-17T21:46:47Z",
+    "visto_en": "2026-12-17T15:49:10-06:00",
     "alerta_nueva": true
   },
   {
@@ -8290,8 +8693,8 @@
     "puntaje": 27.4,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:39:49Z",
-    "visto_en": "2026-12-17T11:41:46-06:00",
+    "fin_oferta": "2027-12-17T21:46:52Z",
+    "visto_en": "2026-12-17T15:49:29-06:00",
     "alerta_nueva": true
   },
   {
@@ -8322,7 +8725,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-17T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:49-06:00",
+    "visto_en": "2026-12-17T15:49:35-06:00",
     "alerta_nueva": true
   },
   {
@@ -8353,7 +8756,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:47-06:00",
+    "visto_en": "2026-12-17T15:48:31-06:00",
     "alerta_nueva": true
   },
   {
@@ -8384,7 +8787,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:47-06:00",
+    "visto_en": "2026-12-17T15:48:31-06:00",
     "alerta_nueva": true
   },
   {
@@ -8414,8 +8817,8 @@
     "puntaje": 27.3,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:40:50Z",
-    "visto_en": "2026-12-17T11:41:26-06:00",
+    "fin_oferta": "2027-12-17T21:44:10Z",
+    "visto_en": "2026-12-17T15:49:07-06:00",
     "alerta_nueva": true
   },
   {
@@ -8445,8 +8848,8 @@
     "puntaje": 27.1,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:24Z",
-    "visto_en": "2026-12-17T11:41:25-06:00",
+    "fin_oferta": "2027-12-17T21:43:04Z",
+    "visto_en": "2026-12-17T15:49:06-06:00",
     "alerta_nueva": true
   },
   {
@@ -8476,8 +8879,8 @@
     "puntaje": 27.1,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:30Z",
-    "visto_en": "2026-12-17T11:41:31-06:00",
+    "fin_oferta": "2027-12-17T21:46:11Z",
+    "visto_en": "2026-12-17T15:49:13-06:00",
     "alerta_nueva": true
   },
   {
@@ -8507,8 +8910,8 @@
     "puntaje": 27.1,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:32Z",
-    "visto_en": "2026-12-17T11:41:33-06:00",
+    "fin_oferta": "2027-12-17T21:49:14Z",
+    "visto_en": "2026-12-17T15:49:15-06:00",
     "alerta_nueva": true
   },
   {
@@ -8539,7 +8942,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-16T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:38-06:00",
+    "visto_en": "2026-12-17T15:49:22-06:00",
     "alerta_nueva": true
   },
   {
@@ -8570,7 +8973,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-16T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:38-06:00",
+    "visto_en": "2026-12-17T15:49:22-06:00",
     "alerta_nueva": true
   },
   {
@@ -8600,8 +9003,8 @@
     "puntaje": 27.1,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:40Z",
-    "visto_en": "2026-12-17T11:41:40-06:00",
+    "fin_oferta": "2027-12-17T21:49:22Z",
+    "visto_en": "2026-12-17T15:49:23-06:00",
     "alerta_nueva": true
   },
   {
@@ -8632,7 +9035,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-17T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:14-06:00",
+    "visto_en": "2026-12-17T15:48:54-06:00",
     "alerta_nueva": true
   },
   {
@@ -8662,8 +9065,8 @@
     "puntaje": 26.9,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:37:59Z",
-    "visto_en": "2026-12-17T11:41:27-06:00",
+    "fin_oferta": "2027-12-17T21:38:28Z",
+    "visto_en": "2026-12-17T15:49:09-06:00",
     "alerta_nueva": true
   },
   {
@@ -8693,8 +9096,8 @@
     "puntaje": 26.8,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:35:59Z",
-    "visto_en": "2026-12-17T11:41:41-06:00",
+    "fin_oferta": "2027-12-17T21:45:39Z",
+    "visto_en": "2026-12-17T15:49:26-06:00",
     "alerta_nueva": true
   },
   {
@@ -8724,8 +9127,8 @@
     "puntaje": 26.7,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:31:33Z",
-    "visto_en": "2026-12-17T11:41:22-06:00",
+    "fin_oferta": "2027-12-17T21:36:38Z",
+    "visto_en": "2026-12-17T15:49:02-06:00",
     "alerta_nueva": true
   },
   {
@@ -8755,8 +9158,8 @@
     "puntaje": 26.7,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:36:59Z",
-    "visto_en": "2026-12-17T11:41:25-06:00",
+    "fin_oferta": "2027-12-17T21:43:00Z",
+    "visto_en": "2026-12-17T15:49:06-06:00",
     "alerta_nueva": true
   },
   {
@@ -8786,8 +9189,8 @@
     "puntaje": 26.7,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:19Z",
-    "visto_en": "2026-12-17T11:41:27-06:00",
+    "fin_oferta": "2027-12-17T21:49:08Z",
+    "visto_en": "2026-12-17T15:49:09-06:00",
     "alerta_nueva": true
   },
   {
@@ -8817,8 +9220,8 @@
     "puntaje": 26.6,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:40:50Z",
-    "visto_en": "2026-12-17T11:41:20-06:00",
+    "fin_oferta": "2027-12-17T21:46:19Z",
+    "visto_en": "2026-12-17T15:48:59-06:00",
     "alerta_nueva": true
   },
   {
@@ -8848,8 +9251,8 @@
     "puntaje": 26.6,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:39:42Z",
-    "visto_en": "2026-12-17T11:41:22-06:00",
+    "fin_oferta": "2027-12-17T21:49:02Z",
+    "visto_en": "2026-12-17T15:49:02-06:00",
     "alerta_nueva": true
   },
   {
@@ -8879,8 +9282,8 @@
     "puntaje": 26.6,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:39:12Z",
-    "visto_en": "2026-12-17T11:41:22-06:00",
+    "fin_oferta": "2027-12-17T21:49:02Z",
+    "visto_en": "2026-12-17T15:49:02-06:00",
     "alerta_nueva": true
   },
   {
@@ -8911,7 +9314,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-16T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:22-06:00",
+    "visto_en": "2026-12-17T15:49:02-06:00",
     "alerta_nueva": true
   },
   {
@@ -8941,8 +9344,8 @@
     "puntaje": 26.6,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:39:28Z",
-    "visto_en": "2026-12-17T11:41:37-06:00",
+    "fin_oferta": "2027-12-17T21:38:46Z",
+    "visto_en": "2026-12-17T15:49:18-06:00",
     "alerta_nueva": true
   },
   {
@@ -8972,8 +9375,8 @@
     "puntaje": 26.6,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:42:50Z",
-    "visto_en": "2026-12-17T11:42:53-06:00",
+    "fin_oferta": "2027-12-17T21:48:07Z",
+    "visto_en": "2026-12-17T15:50:25-06:00",
     "alerta_nueva": true
   },
   {
@@ -9003,8 +9406,8 @@
     "puntaje": 26.6,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:42:50Z",
-    "visto_en": "2026-12-17T11:42:53-06:00",
+    "fin_oferta": "2027-12-17T21:48:12Z",
+    "visto_en": "2026-12-17T15:50:28-06:00",
     "alerta_nueva": true
   },
   {
@@ -9034,8 +9437,8 @@
     "puntaje": 26.5,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:35:38Z",
-    "visto_en": "2026-12-17T11:41:40-06:00",
+    "fin_oferta": "2027-12-17T21:49:23Z",
+    "visto_en": "2026-12-17T15:49:24-06:00",
     "alerta_nueva": true
   },
   {
@@ -9065,8 +9468,8 @@
     "puntaje": 26.5,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:35:38Z",
-    "visto_en": "2026-12-17T11:42:01-06:00",
+    "fin_oferta": "2027-12-17T21:49:46Z",
+    "visto_en": "2026-12-17T15:49:47-06:00",
     "alerta_nueva": true
   },
   {
@@ -9097,7 +9500,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-16T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:18-06:00",
+    "visto_en": "2026-12-17T15:48:58-06:00",
     "alerta_nueva": true
   },
   {
@@ -9127,8 +9530,8 @@
     "puntaje": 26.4,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:19Z",
-    "visto_en": "2026-12-17T11:41:27-06:00",
+    "fin_oferta": "2027-12-17T21:49:08Z",
+    "visto_en": "2026-12-17T15:49:09-06:00",
     "alerta_nueva": true
   },
   {
@@ -9159,7 +9562,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-17T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:18-06:00",
+    "visto_en": "2026-12-17T15:48:58-06:00",
     "alerta_nueva": true
   },
   {
@@ -9190,7 +9593,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-16T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:22-06:00",
+    "visto_en": "2026-12-17T15:49:03-06:00",
     "alerta_nueva": true
   },
   {
@@ -9220,8 +9623,8 @@
     "puntaje": 26.2,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:38:37Z",
-    "visto_en": "2026-12-17T11:43:14-06:00",
+    "fin_oferta": "2027-12-17T21:50:41Z",
+    "visto_en": "2026-12-17T15:50:42-06:00",
     "alerta_nueva": true
   },
   {
@@ -9252,7 +9655,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:43:54-06:00",
+    "visto_en": "2026-12-17T15:52:07-06:00",
     "alerta_nueva": true
   },
   {
@@ -9283,7 +9686,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:41:20-06:00",
+    "visto_en": "2026-12-17T15:48:58-06:00",
     "alerta_nueva": true
   },
   {
@@ -9313,8 +9716,8 @@
     "puntaje": 25.8,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:35:49Z",
-    "visto_en": "2026-12-17T11:42:06-06:00",
+    "fin_oferta": "2027-12-17T21:49:08Z",
+    "visto_en": "2026-12-17T15:49:52-06:00",
     "alerta_nueva": true
   },
   {
@@ -9344,8 +9747,8 @@
     "puntaje": 25.8,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:43:12Z",
-    "visto_en": "2026-12-17T11:43:14-06:00",
+    "fin_oferta": "2027-12-17T21:50:41Z",
+    "visto_en": "2026-12-17T15:50:42-06:00",
     "alerta_nueva": true
   },
   {
@@ -9376,7 +9779,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:47-06:00",
+    "visto_en": "2026-12-17T15:48:29-06:00",
     "alerta_nueva": true
   },
   {
@@ -9407,7 +9810,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:47-06:00",
+    "visto_en": "2026-12-17T15:48:34-06:00",
     "alerta_nueva": true
   },
   {
@@ -9437,8 +9840,8 @@
     "puntaje": 25.4,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:44:14Z",
-    "visto_en": "2026-12-17T11:44:16-06:00",
+    "fin_oferta": "2027-12-17T21:42:20Z",
+    "visto_en": "2026-12-17T15:51:35-06:00",
     "alerta_nueva": true
   },
   {
@@ -9478,7 +9881,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:42:38-06:00",
+    "visto_en": "2026-12-17T15:50:03-06:00",
     "alerta_nueva": true
   },
   {
@@ -9509,7 +9912,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:42-06:00",
+    "visto_en": "2026-12-17T15:48:26-06:00",
     "alerta_nueva": true
   },
   {
@@ -9540,7 +9943,38 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-17T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:18-06:00",
+    "visto_en": "2026-12-17T15:48:58-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "tecnofacil-4c8f8a60",
+    "tienda": "Tecnofácil",
+    "nombre": "Bicicleta Rali Bella 12\" Niña Morado Bmx",
+    "categoria": "⚽ Deportes, bicis y motos",
+    "url": "https://www.tecnofacil.com.gt/bicicleta-rali-bella-12-nina-morado-bmx-4c8f8a60",
+    "imagen": "https://backoffice.max.com.gt/media/catalog/product/f/0/f008de8365ec083b.jpg",
+    "moneda": "GTQ",
+    "precio_actual": 546.0,
+    "precio_referencia": 685.0,
+    "precio_antes_tienda": 685.0,
+    "descuento_real": 0.2029,
+    "ahorro_q": 139.0,
+    "minimo_historico": false,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "buena",
+    "nivel_emoji": "✅",
+    "nivel_label": "BUENA",
+    "puntaje": 23.1,
+    "disponible": true,
+    "modo_compra": "en_linea",
+    "fin_oferta": null,
+    "visto_en": "2026-12-17T15:54:21-06:00",
     "alerta_nueva": true
   },
   {
@@ -9570,39 +10004,8 @@
     "puntaje": 23.0,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:36:40Z",
-    "visto_en": "2026-12-17T11:41:18-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "max-gt-SFG2040",
-    "tienda": "Max",
-    "nombre": "Afeitadora y Recortadora 9 en 1 para Cuerpo, Barba y Cabeza",
-    "categoria": "💄 Belleza y cuidado personal",
-    "url": "https://www.max.com.gt/afeitadora-y-recortadora-9-en-1-para-cuerpo-barba-y-cabeza-remington-sfg2040",
-    "imagen": "https://backoffice.max.com.gt/media/catalog/product/S/F/SFG2040_1.jpg?optimize=high&fit=bounds&height=&width=",
-    "moneda": "GTQ",
-    "precio_actual": 599.0,
-    "precio_referencia": 749.0,
-    "precio_antes_tienda": 875.0,
-    "descuento_real": 0.2003,
-    "ahorro_q": 150.0,
-    "minimo_historico": false,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "buena",
-    "nivel_emoji": "✅",
-    "nivel_label": "BUENA",
-    "puntaje": 23.0,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": null,
-    "visto_en": "2026-12-17T11:46:46-06:00",
+    "fin_oferta": "2027-12-15T00:00:00Z",
+    "visto_en": "2026-12-17T15:48:58-06:00",
     "alerta_nueva": true
   },
   {
@@ -9633,7 +10036,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-15T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:22-06:00",
+    "visto_en": "2026-12-17T15:49:03-06:00",
     "alerta_nueva": true
   },
   {
@@ -9673,7 +10076,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-15T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:52-06:00",
+    "visto_en": "2026-12-17T15:49:31-06:00",
     "alerta_nueva": true
   },
   {
@@ -9704,7 +10107,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:49-06:00",
+    "visto_en": "2026-12-17T15:48:33-06:00",
     "alerta_nueva": true
   },
   {
@@ -9735,7 +10138,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-17T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:22-06:00",
+    "visto_en": "2026-12-17T15:49:03-06:00",
     "alerta_nueva": true
   },
   {
@@ -9766,7 +10169,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-17T11:40:42-06:00",
+    "visto_en": "2026-12-17T15:48:26-06:00",
     "alerta_nueva": true
   },
   {
@@ -9797,7 +10200,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-17T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:18-06:00",
+    "visto_en": "2026-12-17T15:48:58-06:00",
     "alerta_nueva": true
   },
   {
@@ -9828,7 +10231,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-17T00:00:00Z",
-    "visto_en": "2026-12-17T11:42:35-06:00",
+    "visto_en": "2026-12-17T15:50:16-06:00",
     "alerta_nueva": true
   },
   {
@@ -9859,7 +10262,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-15T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:22-06:00",
+    "visto_en": "2026-12-17T15:49:03-06:00",
     "alerta_nueva": true
   },
   {
@@ -9890,7 +10293,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-15T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:22-06:00",
+    "visto_en": "2026-12-17T15:49:03-06:00",
     "alerta_nueva": true
   },
   {
@@ -9921,7 +10324,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-15T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:22-06:00",
+    "visto_en": "2026-12-17T15:49:03-06:00",
     "alerta_nueva": true
   },
   {
@@ -9952,193 +10355,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-17T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:16-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "latorre-20740",
-    "tienda": "La Torre",
-    "nombre": "Chorizo Parrillero Delicia",
-    "categoria": "🛒 Supermercado",
-    "url": "https://www.latorre.com.gt/chorizo-parrillero-delicia-2066678/p",
-    "imagen": "https://latorremx.vteximg.com.br/arquivos/ids/191330/2066678-frontal.jpg?v=638564454689400000",
-    "moneda": "GTQ",
-    "precio_actual": 31.05,
-    "precio_referencia": 39.25,
-    "precio_antes_tienda": 31.05,
-    "descuento_real": 0.2089,
-    "ahorro_q": 8.2,
-    "minimo_historico": true,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "agotado",
-    "nivel_emoji": "·",
-    "nivel_label": "agotado",
-    "puntaje": 31.1,
-    "disponible": false,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-16T00:00:00Z",
-    "visto_en": "2026-12-17T11:42:11-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "epa-GT-0807060",
-    "tienda": "EPA",
-    "nombre": "Pascua ejecutiva roja flora maceta 6\" (únicamente para retiro en tienda)",
-    "categoria": "📦 Otros",
-    "url": "https://gt.epaenlinea.com/pascua-ejecutiva-roja-flora-maceta-6-unicamente-para-retiro-en-tienda.html",
-    "imagen": "https://gt.epaenlinea.com/media/catalog/product/cache/200d1c1e4e9e1e0b76530de77567e779/2/b/2b4890cb-1d03-4b94-af36-6407808ebf54.jpg",
-    "moneda": "GTQ",
-    "precio_actual": 39.95,
-    "precio_referencia": 51.95,
-    "precio_antes_tienda": 59.95,
-    "descuento_real": 0.231,
-    "ahorro_q": 12.0,
-    "minimo_historico": true,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "agotado",
-    "nivel_emoji": "·",
-    "nivel_label": "agotado",
-    "puntaje": 33.3,
-    "disponible": false,
-    "modo_compra": "en_linea",
-    "fin_oferta": null,
-    "visto_en": "2026-12-17T11:42:17-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "epa-GT-0499082",
-    "tienda": "EPA",
-    "nombre": "Cascanuez tradicional de madera rojo y dorado 120 cm",
-    "categoria": "🛒 Supermercado",
-    "url": "https://gt.epaenlinea.com/cascanuez-tradicional-de-madera-rojo-y-dorado-120-cm.html",
-    "imagen": "https://gt.epaenlinea.com/media/catalog/product/cache/200d1c1e4e9e1e0b76530de77567e779/3/5/3557d1e5-eec0-4088-ab21-227d5f273bb7.jpg",
-    "moneda": "GTQ",
-    "precio_actual": 499.0,
-    "precio_referencia": 849.0,
-    "precio_antes_tienda": 1699.0,
-    "descuento_real": 0.4122,
-    "ahorro_q": 350.0,
-    "minimo_historico": true,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "agotado",
-    "nivel_emoji": "·",
-    "nivel_label": "agotado",
-    "puntaje": 58.2,
-    "disponible": false,
-    "modo_compra": "en_linea",
-    "fin_oferta": null,
-    "visto_en": "2026-12-17T11:42:21-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "epa-GT-0499062",
-    "tienda": "EPA",
-    "nombre": "Caja musical de 4 cascanueces de madera 20 cm",
-    "categoria": "🛒 Supermercado",
-    "url": "https://gt.epaenlinea.com/caja-musical-de-4-cascanueces-de-madera-20-cm.html",
-    "imagen": "https://gt.epaenlinea.com/media/catalog/product/cache/200d1c1e4e9e1e0b76530de77567e779/8/a/8a661269-67b5-405f-ac0c-c74baf405859.jpg",
-    "moneda": "GTQ",
-    "precio_actual": 89.25,
-    "precio_referencia": 149.0,
-    "precio_antes_tienda": 299.0,
-    "descuento_real": 0.401,
-    "ahorro_q": 59.75,
-    "minimo_historico": true,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "agotado",
-    "nivel_emoji": "·",
-    "nivel_label": "agotado",
-    "puntaje": 51.3,
-    "disponible": false,
-    "modo_compra": "en_linea",
-    "fin_oferta": null,
-    "visto_en": "2026-12-17T11:42:21-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "epa-GT-0494143",
-    "tienda": "EPA",
-    "nombre": "Luces Micro LED rama 627 luces 5 m blanco cálido",
-    "categoria": "🛏️ Hogar y muebles",
-    "url": "https://gt.epaenlinea.com/luces-micro-led-rama-627-luces-5-m-blanco-calido.html",
-    "imagen": "https://gt.epaenlinea.com/media/catalog/product/cache/200d1c1e4e9e1e0b76530de77567e779/5/a/5acf1f2e-db61-48de-97a5-913bb0f575fc.jpg",
-    "moneda": "GTQ",
-    "precio_actual": 93.95,
-    "precio_referencia": 155.0,
-    "precio_antes_tienda": 315.0,
-    "descuento_real": 0.3939,
-    "ahorro_q": 61.05,
-    "minimo_historico": true,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "agotado",
-    "nivel_emoji": "·",
-    "nivel_label": "agotado",
-    "puntaje": 50.6,
-    "disponible": false,
-    "modo_compra": "en_linea",
-    "fin_oferta": null,
-    "visto_en": "2026-12-17T11:42:21-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "epa-GT-0494128",
-    "tienda": "EPA",
-    "nombre": "Luces navideñas led copos 200 leds 12,6 m luz cálida",
-    "categoria": "📦 Otros",
-    "url": "https://gt.epaenlinea.com/luces-navidenas-led-copos-200-leds-12-6-m-luz-calida.html",
-    "imagen": "https://gt.epaenlinea.com/media/catalog/product/cache/200d1c1e4e9e1e0b76530de77567e779/6/6/66836aa8-06a9-43fc-aa81-e05351628e6e.jpg",
-    "moneda": "GTQ",
-    "precio_actual": 74.5,
-    "precio_referencia": 119.0,
-    "precio_antes_tienda": 249.0,
-    "descuento_real": 0.3739,
-    "ahorro_q": 44.5,
-    "minimo_historico": true,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "agotado",
-    "nivel_emoji": "·",
-    "nivel_label": "agotado",
-    "puntaje": 48.3,
-    "disponible": false,
-    "modo_compra": "en_linea",
-    "fin_oferta": null,
-    "visto_en": "2026-12-17T11:42:21-06:00",
+    "visto_en": "2026-12-17T15:48:55-06:00",
     "alerta_nueva": true
   },
   {
@@ -10169,7 +10386,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-17T00:00:00Z",
-    "visto_en": "2026-12-17T11:40:43-06:00",
+    "visto_en": "2026-12-17T15:48:26-06:00",
     "alerta_nueva": true
   },
   {
@@ -10199,8 +10416,8 @@
     "puntaje": 37.5,
     "disponible": false,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-16T00:00:00Z",
-    "visto_en": "2026-12-17T11:41:14-06:00",
+    "fin_oferta": "2027-12-17T21:46:30Z",
+    "visto_en": "2026-12-17T15:48:54-06:00",
     "alerta_nueva": true
   },
   {
@@ -10230,8 +10447,39 @@
     "puntaje": 36.5,
     "disponible": false,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:30:53Z",
-    "visto_en": "2026-12-17T11:41:21-06:00",
+    "fin_oferta": "2027-12-17T21:49:00Z",
+    "visto_en": "2026-12-17T15:49:01-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "siman-8658628",
+    "tienda": "Simán",
+    "nombre": "Estée Lauder  Blush en polvo Pure Color The Sculpting Blush",
+    "categoria": "💄 Belleza y cuidado personal",
+    "url": "https://gt.siman.com/pure-color-blush-matte-7gm-105024867/p",
+    "imagen": "https://siman.vteximg.com.br/arquivos/ids/7830965/105024874-1.jpg?v=639071273931800000",
+    "moneda": "GTQ",
+    "precio_actual": 322.5,
+    "precio_referencia": 430.0,
+    "precio_antes_tienda": 430.0,
+    "descuento_real": 0.25,
+    "ahorro_q": 107.5,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "agotado",
+    "nivel_emoji": "·",
+    "nivel_label": "agotado",
+    "puntaje": 37.1,
+    "disponible": false,
+    "modo_compra": "en_linea",
+    "fin_oferta": "2027-12-17T21:49:03Z",
+    "visto_en": "2026-12-17T15:49:03-06:00",
     "alerta_nueva": true
   },
   {
@@ -10261,8 +10509,8 @@
     "puntaje": 37.7,
     "disponible": false,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:31:32Z",
-    "visto_en": "2026-12-17T11:41:27-06:00",
+    "fin_oferta": "2027-12-17T21:41:24Z",
+    "visto_en": "2026-12-17T15:49:09-06:00",
     "alerta_nueva": true
   },
   {
@@ -10292,8 +10540,8 @@
     "puntaje": 37.5,
     "disponible": false,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:30:53Z",
-    "visto_en": "2026-12-17T11:41:46-06:00",
+    "fin_oferta": "2027-12-17T21:49:29Z",
+    "visto_en": "2026-12-17T15:49:30-06:00",
     "alerta_nueva": true
   },
   {
@@ -10323,8 +10571,8 @@
     "puntaje": 26.6,
     "disponible": false,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:42:31Z",
-    "visto_en": "2026-12-17T11:42:32-06:00",
+    "fin_oferta": "2027-12-17T21:45:07Z",
+    "visto_en": "2026-12-17T15:50:12-06:00",
     "alerta_nueva": true
   },
   {
@@ -10354,8 +10602,8 @@
     "puntaje": 36.2,
     "disponible": false,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:41:01Z",
-    "visto_en": "2026-12-17T11:43:14-06:00",
+    "fin_oferta": "2027-12-17T21:43:10Z",
+    "visto_en": "2026-12-17T15:50:42-06:00",
     "alerta_nueva": true
   },
   {
@@ -10385,8 +10633,8 @@
     "puntaje": 41.5,
     "disponible": false,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:38:37Z",
-    "visto_en": "2026-12-17T11:43:17-06:00",
+    "fin_oferta": "2027-12-17T21:50:43Z",
+    "visto_en": "2026-12-17T15:50:44-06:00",
     "alerta_nueva": true
   },
   {
@@ -10416,8 +10664,8 @@
     "puntaje": 40.9,
     "disponible": false,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:35:54Z",
-    "visto_en": "2026-12-17T11:43:29-06:00",
+    "fin_oferta": "2027-12-17T21:48:15Z",
+    "visto_en": "2026-12-17T15:50:48-06:00",
     "alerta_nueva": true
   },
   {
@@ -10447,8 +10695,8 @@
     "puntaje": 41.2,
     "disponible": false,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:43:41Z",
-    "visto_en": "2026-12-17T11:43:42-06:00",
+    "fin_oferta": "2027-12-17T21:50:22Z",
+    "visto_en": "2026-12-17T15:51:04-06:00",
     "alerta_nueva": true
   },
   {
@@ -10478,8 +10726,8 @@
     "puntaje": 41.9,
     "disponible": false,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:44:01Z",
-    "visto_en": "2026-12-17T11:44:03-06:00",
+    "fin_oferta": "2027-12-17T21:51:21Z",
+    "visto_en": "2026-12-17T15:51:22-06:00",
     "alerta_nueva": true
   },
   {
@@ -10509,8 +10757,8 @@
     "puntaje": 31.9,
     "disponible": false,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:44:08Z",
-    "visto_en": "2026-12-17T11:44:10-06:00",
+    "fin_oferta": "2027-12-17T21:48:40Z",
+    "visto_en": "2026-12-17T15:51:29-06:00",
     "alerta_nueva": true
   },
   {
@@ -10540,8 +10788,8 @@
     "puntaje": 41.4,
     "disponible": false,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:43:06Z",
-    "visto_en": "2026-12-17T11:44:12-06:00",
+    "fin_oferta": "2027-12-17T21:51:29Z",
+    "visto_en": "2026-12-17T15:51:31-06:00",
     "alerta_nueva": true
   },
   {
@@ -10571,8 +10819,8 @@
     "puntaje": 41.4,
     "disponible": false,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:43:06Z",
-    "visto_en": "2026-12-17T11:44:14-06:00",
+    "fin_oferta": "2027-12-17T21:42:34Z",
+    "visto_en": "2026-12-17T15:51:32-06:00",
     "alerta_nueva": true
   },
   {
@@ -10602,8 +10850,8 @@
     "puntaje": 41.1,
     "disponible": false,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:43:06Z",
-    "visto_en": "2026-12-17T11:44:14-06:00",
+    "fin_oferta": "2027-12-17T21:39:26Z",
+    "visto_en": "2026-12-17T15:51:32-06:00",
     "alerta_nueva": true
   },
   {
@@ -10633,8 +10881,163 @@
     "puntaje": 41.1,
     "disponible": false,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-17T17:35:54Z",
-    "visto_en": "2026-12-17T11:44:14-06:00",
+    "fin_oferta": "2027-12-17T21:51:31Z",
+    "visto_en": "2026-12-17T15:51:32-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "epa-GT-0807060",
+    "tienda": "EPA",
+    "nombre": "Pascua ejecutiva roja flora maceta 6\" (únicamente para retiro en tienda)",
+    "categoria": "📦 Otros",
+    "url": "https://gt.epaenlinea.com/pascua-ejecutiva-roja-flora-maceta-6-unicamente-para-retiro-en-tienda.html",
+    "imagen": "https://gt.epaenlinea.com/media/catalog/product/cache/200d1c1e4e9e1e0b76530de77567e779/2/b/2b4890cb-1d03-4b94-af36-6407808ebf54.jpg",
+    "moneda": "GTQ",
+    "precio_actual": 39.95,
+    "precio_referencia": 51.95,
+    "precio_antes_tienda": 59.95,
+    "descuento_real": 0.231,
+    "ahorro_q": 12.0,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "agotado",
+    "nivel_emoji": "·",
+    "nivel_label": "agotado",
+    "puntaje": 33.3,
+    "disponible": false,
+    "modo_compra": "en_linea",
+    "fin_oferta": null,
+    "visto_en": "2026-12-17T15:50:33-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "epa-GT-0499082",
+    "tienda": "EPA",
+    "nombre": "Cascanuez tradicional de madera rojo y dorado 120 cm",
+    "categoria": "🛒 Supermercado",
+    "url": "https://gt.epaenlinea.com/cascanuez-tradicional-de-madera-rojo-y-dorado-120-cm.html",
+    "imagen": "https://gt.epaenlinea.com/media/catalog/product/cache/200d1c1e4e9e1e0b76530de77567e779/3/5/3557d1e5-eec0-4088-ab21-227d5f273bb7.jpg",
+    "moneda": "GTQ",
+    "precio_actual": 499.0,
+    "precio_referencia": 849.0,
+    "precio_antes_tienda": 1699.0,
+    "descuento_real": 0.4122,
+    "ahorro_q": 350.0,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "agotado",
+    "nivel_emoji": "·",
+    "nivel_label": "agotado",
+    "puntaje": 58.2,
+    "disponible": false,
+    "modo_compra": "en_linea",
+    "fin_oferta": null,
+    "visto_en": "2026-12-17T15:50:38-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "epa-GT-0499062",
+    "tienda": "EPA",
+    "nombre": "Caja musical de 4 cascanueces de madera 20 cm",
+    "categoria": "🛒 Supermercado",
+    "url": "https://gt.epaenlinea.com/caja-musical-de-4-cascanueces-de-madera-20-cm.html",
+    "imagen": "https://gt.epaenlinea.com/media/catalog/product/cache/200d1c1e4e9e1e0b76530de77567e779/8/a/8a661269-67b5-405f-ac0c-c74baf405859.jpg",
+    "moneda": "GTQ",
+    "precio_actual": 89.25,
+    "precio_referencia": 149.0,
+    "precio_antes_tienda": 299.0,
+    "descuento_real": 0.401,
+    "ahorro_q": 59.75,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "agotado",
+    "nivel_emoji": "·",
+    "nivel_label": "agotado",
+    "puntaje": 51.3,
+    "disponible": false,
+    "modo_compra": "en_linea",
+    "fin_oferta": null,
+    "visto_en": "2026-12-17T15:50:38-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "epa-GT-0494143",
+    "tienda": "EPA",
+    "nombre": "Luces Micro LED rama 627 luces 5 m blanco cálido",
+    "categoria": "🛏️ Hogar y muebles",
+    "url": "https://gt.epaenlinea.com/luces-micro-led-rama-627-luces-5-m-blanco-calido.html",
+    "imagen": "https://gt.epaenlinea.com/media/catalog/product/cache/200d1c1e4e9e1e0b76530de77567e779/5/a/5acf1f2e-db61-48de-97a5-913bb0f575fc.jpg",
+    "moneda": "GTQ",
+    "precio_actual": 93.95,
+    "precio_referencia": 155.0,
+    "precio_antes_tienda": 315.0,
+    "descuento_real": 0.3939,
+    "ahorro_q": 61.05,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "agotado",
+    "nivel_emoji": "·",
+    "nivel_label": "agotado",
+    "puntaje": 50.6,
+    "disponible": false,
+    "modo_compra": "en_linea",
+    "fin_oferta": null,
+    "visto_en": "2026-12-17T15:50:38-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "epa-GT-0494128",
+    "tienda": "EPA",
+    "nombre": "Luces navideñas led copos 200 leds 12,6 m luz cálida",
+    "categoria": "📦 Otros",
+    "url": "https://gt.epaenlinea.com/luces-navidenas-led-copos-200-leds-12-6-m-luz-calida.html",
+    "imagen": "https://gt.epaenlinea.com/media/catalog/product/cache/200d1c1e4e9e1e0b76530de77567e779/6/6/66836aa8-06a9-43fc-aa81-e05351628e6e.jpg",
+    "moneda": "GTQ",
+    "precio_actual": 74.5,
+    "precio_referencia": 119.0,
+    "precio_antes_tienda": 249.0,
+    "descuento_real": 0.3739,
+    "ahorro_q": 44.5,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "agotado",
+    "nivel_emoji": "·",
+    "nivel_label": "agotado",
+    "puntaje": 48.3,
+    "disponible": false,
+    "modo_compra": "en_linea",
+    "fin_oferta": null,
+    "visto_en": "2026-12-17T15:50:38-06:00",
     "alerta_nueva": true
   }
 ]
