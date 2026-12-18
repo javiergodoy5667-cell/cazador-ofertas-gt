@@ -1,35 +1,35 @@
 {
-  "ultima_corrida": "2026-12-18T11:32:32-06:00",
-  "duracion_seg": 441.4,
-  "productos_leidos": 45098,
+  "ultima_corrida": "2026-12-18T15:44:29-06:00",
+  "duracion_seg": 435.7,
+  "productos_leidos": 42219,
   "dias_historial": 53,
   "con_ean": {
-    "Elektra GT": 688,
-    "Cemaco": 2703,
+    "Elektra GT": 689,
     "La Torre": 5601,
-    "Walmart GT": 5955,
-    "Simán": 2316,
-    "Tecnofácil": 914,
-    "Max": 1028
+    "Cemaco": 2701,
+    "Walmart GT": 5946,
+    "Simán": 2307,
+    "Tecnofácil": 682,
+    "Max": 946
   },
   "reporte_tiendas": {
     "Click": {
-      "productos": 1451,
+      "productos": 1452,
       "con_ean": 0,
-      "dias_historial": 50
+      "dias_historial": 52
     },
     "Elektra GT": {
-      "productos": 967,
-      "con_ean": 688,
+      "productos": 968,
+      "con_ean": 689,
       "dias_historial": 53
     },
     "Office Depot": {
-      "productos": 3559,
+      "productos": 3153,
       "con_ean": 0,
       "dias_historial": 52
     },
     "La Curacao": {
-      "productos": 217,
+      "productos": 201,
       "con_ean": 0,
       "dias_historial": 53
     },
@@ -38,59 +38,59 @@
       "con_ean": 0,
       "dias_historial": 52
     },
-    "Cemaco": {
-      "productos": 5893,
-      "con_ean": 2703,
-      "dias_historial": 53
-    },
     "La Torre": {
       "productos": 5999,
       "con_ean": 5601,
       "dias_historial": 53
     },
-    "Walmart GT": {
-      "productos": 5956,
-      "con_ean": 5955,
+    "Cemaco": {
+      "productos": 5855,
+      "con_ean": 2701,
       "dias_historial": 53
     },
-    "EPA": {
-      "productos": 9570,
-      "con_ean": 0,
-      "dias_historial": 52
+    "Walmart GT": {
+      "productos": 5947,
+      "con_ean": 5946,
+      "dias_historial": 53
     },
     "Simán": {
-      "productos": 5829,
-      "con_ean": 2316,
+      "productos": 5818,
+      "con_ean": 2307,
       "dias_historial": 53
     },
-    "Intelaf": {
-      "productos": 169,
+    "PriceSmart": {
+      "productos": 561,
       "con_ean": 0,
       "dias_historial": 52
     },
-    "PriceSmart": {
-      "productos": 799,
+    "EPA": {
+      "productos": 9561,
+      "con_ean": 0,
+      "dias_historial": 52
+    },
+    "Intelaf": {
+      "productos": 171,
       "con_ean": 0,
       "dias_historial": 52
     },
     "Tecnofácil": {
-      "productos": 2409,
-      "con_ean": 914,
-      "dias_historial": 52
-    },
-    "Max": {
-      "productos": 2164,
-      "con_ean": 1028,
+      "productos": 1175,
+      "con_ean": 682,
       "dias_historial": 52
     },
     "Novex": {
-      "productos": 60,
+      "productos": 69,
       "con_ean": 0,
+      "dias_historial": 52
+    },
+    "Max": {
+      "productos": 1233,
+      "con_ean": 946,
       "dias_historial": 52
     }
   },
-  "coincidencias": 3663,
-  "antes_inflado": 1130,
+  "coincidencias": 3448,
+  "antes_inflado": 976,
   "inflado_ejemplos": [
     {
       "nombre": "Ventilador de Pared Navia M018P",
@@ -117,87 +117,87 @@
       "url": "https://www.elektra.com.gt/minicomponente-vertical-lg-rnc9-5004423/p"
     },
     {
-      "nombre": "Procesador de Alimentos para 3 Tazas Color Negro",
-      "tienda": "Cemaco",
-      "antes": 229.99,
-      "precio": 229.99,
-      "max_otro": 199.0,
-      "url": "https://www.cemaco.com/procesador-de-3-tazas-negro-black-decker-1021884/p"
+      "nombre": "Frijoles Volteados Negros La Chula Doypack",
+      "tienda": "La Torre",
+      "antes": 10.9,
+      "precio": 10.9,
+      "max_otro": 8.9,
+      "url": "https://www.latorre.com.gt/frijoles-volteados-negros-la-chula-doypack-2047782/p"
     },
     {
-      "nombre": "Lavadora de Carga Superior de 19 Kg Color Blanco",
-      "tienda": "Cemaco",
-      "antes": 4399.0,
-      "precio": 4099.0,
-      "max_otro": 3696.0,
-      "url": "https://www.cemaco.com/lavadora-de-carga-superior-blanca-19-kg-whirpool-1096281/p"
+      "nombre": "Aceite Vegetal Girasol Y Soya Ideal",
+      "tienda": "La Torre",
+      "antes": 14.6,
+      "precio": 14.6,
+      "max_otro": 12.4,
+      "url": "https://www.latorre.com.gt/aceite-vegetal-girasol-y-soya-ideal-19628/p"
     }
   ],
   "ofertas_por_nivel": {
-    "muy_buena": 162,
+    "muy_buena": 199,
     "loca": 2,
-    "buena": 149,
+    "buena": 195,
     "agotado": 15
   },
   "fuentes": {
     "recolectores.click": {
-      "productos": 1620,
+      "productos": 1622,
       "estado": "OK"
     },
     "recolectores.elektra": {
-      "productos": 1019,
+      "productos": 1020,
       "estado": "OK"
     },
     "recolectores.officedepot": {
-      "productos": 3821,
+      "productos": 3384,
       "estado": "OK"
     },
     "recolectores.lacuracao": {
-      "productos": 229,
+      "productos": 209,
       "estado": "OK"
     },
     "recolectores.elgallo": {
       "productos": 61,
       "estado": "OK"
     },
-    "recolectores.cemaco": {
-      "productos": 6045,
+    "recolectores.la_torre": {
+      "productos": 6014,
       "estado": "OK"
     },
-    "recolectores.la_torre": {
-      "productos": 6013,
+    "recolectores.cemaco": {
+      "productos": 6008,
       "estado": "OK"
     },
     "recolectores.walmart": {
-      "productos": 6042,
-      "estado": "OK"
-    },
-    "recolectores.epa": {
-      "productos": 9888,
+      "productos": 6034,
       "estado": "OK"
     },
     "recolectores.siman": {
-      "productos": 6019,
-      "estado": "OK"
-    },
-    "recolectores.intelaf": {
-      "productos": 231,
+      "productos": 6008,
       "estado": "OK"
     },
     "recolectores.pricesmart": {
-      "productos": 817,
+      "productos": 587,
+      "estado": "OK"
+    },
+    "recolectores.epa": {
+      "productos": 9879,
+      "estado": "OK"
+    },
+    "recolectores.intelaf": {
+      "productos": 233,
       "estado": "OK"
     },
     "recolectores.tecnofacil": {
-      "productos": 2544,
-      "estado": "OK"
-    },
-    "recolectores.max_gt": {
-      "productos": 2296,
+      "productos": 1263,
       "estado": "OK"
     },
     "recolectores.novex": {
-      "productos": 60,
+      "productos": 78,
+      "estado": "OK"
+    },
+    "recolectores.max_gt": {
+      "productos": 1321,
       "estado": "OK"
     }
   },
