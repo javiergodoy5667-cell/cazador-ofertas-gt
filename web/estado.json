@@ -1,96 +1,96 @@
 {
-  "ultima_corrida": "2026-12-18T06:00:08-06:00",
-  "duracion_seg": 459.4,
-  "productos_leidos": 45099,
+  "ultima_corrida": "2026-12-18T11:32:32-06:00",
+  "duracion_seg": 441.4,
+  "productos_leidos": 45098,
   "dias_historial": 53,
   "con_ean": {
-    "Elektra GT": 687,
-    "La Torre": 5602,
-    "Walmart GT": 5949,
-    "Cemaco": 2699,
+    "Elektra GT": 688,
+    "Cemaco": 2703,
+    "La Torre": 5601,
+    "Walmart GT": 5955,
     "Simán": 2316,
-    "Max": 964,
-    "Tecnofácil": 884
+    "Tecnofácil": 914,
+    "Max": 1028
   },
   "reporte_tiendas": {
     "Click": {
-      "productos": 1452,
+      "productos": 1451,
       "con_ean": 0,
       "dias_historial": 50
     },
     "Elektra GT": {
       "productos": 967,
-      "con_ean": 687,
-      "dias_historial": 53
-    },
-    "La Curacao": {
-      "productos": 188,
-      "con_ean": 0,
+      "con_ean": 688,
       "dias_historial": 53
     },
     "Office Depot": {
-      "productos": 3532,
+      "productos": 3559,
       "con_ean": 0,
       "dias_historial": 52
+    },
+    "La Curacao": {
+      "productos": 217,
+      "con_ean": 0,
+      "dias_historial": 53
     },
     "El Gallo más Gallo": {
       "productos": 56,
       "con_ean": 0,
       "dias_historial": 52
     },
+    "Cemaco": {
+      "productos": 5893,
+      "con_ean": 2703,
+      "dias_historial": 53
+    },
     "La Torre": {
-      "productos": 6000,
-      "con_ean": 5602,
+      "productos": 5999,
+      "con_ean": 5601,
       "dias_historial": 53
     },
     "Walmart GT": {
-      "productos": 5950,
-      "con_ean": 5949,
-      "dias_historial": 53
-    },
-    "Cemaco": {
-      "productos": 5883,
-      "con_ean": 2699,
+      "productos": 5956,
+      "con_ean": 5955,
       "dias_historial": 53
     },
     "EPA": {
-      "productos": 9568,
-      "con_ean": 0,
-      "dias_historial": 51
-    },
-    "Intelaf": {
-      "productos": 174,
+      "productos": 9570,
       "con_ean": 0,
       "dias_historial": 52
     },
     "Simán": {
-      "productos": 5831,
+      "productos": 5829,
       "con_ean": 2316,
       "dias_historial": 53
     },
-    "PriceSmart": {
-      "productos": 936,
+    "Intelaf": {
+      "productos": 169,
       "con_ean": 0,
       "dias_historial": 52
     },
-    "Max": {
-      "productos": 2241,
-      "con_ean": 964,
+    "PriceSmart": {
+      "productos": 799,
+      "con_ean": 0,
       "dias_historial": 52
     },
     "Tecnofácil": {
-      "productos": 2228,
-      "con_ean": 884,
+      "productos": 2409,
+      "con_ean": 914,
+      "dias_historial": 52
+    },
+    "Max": {
+      "productos": 2164,
+      "con_ean": 1028,
       "dias_historial": 52
     },
     "Novex": {
-      "productos": 93,
+      "productos": 60,
       "con_ean": 0,
       "dias_historial": 52
     }
   },
-  "coincidencias": 3619,
-  "antes_inflado": 1076,
+  "coincidencias": 3663,
+  "antes_inflado": 1130,
   "inflado_ejemplos": [
     {
       "nombre": "Ventilador de Pared Navia M018P",
@@ -99,14 +99,6 @@
       "precio": 499.0,
       "max_otro": 499.99,
       "url": "https://www.elektra.com.gt/ventilador-de-pared-navia-m018p-12003124/p"
-    },
-    {
-      "nombre": "Cáfetera Black&Decker de 12 Tazas CM0916B",
-      "tienda": "Elektra GT",
-      "antes": 399.0,
-      "precio": 269.0,
-      "max_otro": 289.0,
-      "url": "https://www.elektra.com.gt/cafetera-black-and-decker-de-12-tazas-cm0916b-10005782/p"
     },
     {
       "nombre": "Set de 3 Sartenes Picca Gravina con Recubrimiento de Mármol ",
@@ -125,79 +117,87 @@
       "url": "https://www.elektra.com.gt/minicomponente-vertical-lg-rnc9-5004423/p"
     },
     {
-      "nombre": "Frijoles Volteados Negros La Chula Doypack",
-      "tienda": "La Torre",
-      "antes": 10.9,
-      "precio": 10.9,
-      "max_otro": 8.9,
-      "url": "https://www.latorre.com.gt/frijoles-volteados-negros-la-chula-doypack-2047782/p"
+      "nombre": "Procesador de Alimentos para 3 Tazas Color Negro",
+      "tienda": "Cemaco",
+      "antes": 229.99,
+      "precio": 229.99,
+      "max_otro": 199.0,
+      "url": "https://www.cemaco.com/procesador-de-3-tazas-negro-black-decker-1021884/p"
+    },
+    {
+      "nombre": "Lavadora de Carga Superior de 19 Kg Color Blanco",
+      "tienda": "Cemaco",
+      "antes": 4399.0,
+      "precio": 4099.0,
+      "max_otro": 3696.0,
+      "url": "https://www.cemaco.com/lavadora-de-carga-superior-blanca-19-kg-whirpool-1096281/p"
     }
   ],
   "ofertas_por_nivel": {
-    "muy_buena": 140,
+    "muy_buena": 162,
     "loca": 2,
-    "buena": 154,
-    "agotado": 11
+    "buena": 149,
+    "agotado": 15
   },
   "fuentes": {
     "recolectores.click": {
-      "productos": 1621,
+      "productos": 1620,
       "estado": "OK"
     },
     "recolectores.elektra": {
-      "productos": 1020,
-      "estado": "OK"
-    },
-    "recolectores.lacuracao": {
-      "productos": 189,
+      "productos": 1019,
       "estado": "OK"
     },
     "recolectores.officedepot": {
-      "productos": 3795,
+      "productos": 3821,
+      "estado": "OK"
+    },
+    "recolectores.lacuracao": {
+      "productos": 229,
       "estado": "OK"
     },
     "recolectores.elgallo": {
       "productos": 61,
       "estado": "OK"
     },
+    "recolectores.cemaco": {
+      "productos": 6045,
+      "estado": "OK"
+    },
     "recolectores.la_torre": {
-      "productos": 6015,
+      "productos": 6013,
       "estado": "OK"
     },
     "recolectores.walmart": {
-      "productos": 6037,
-      "estado": "OK"
-    },
-    "recolectores.cemaco": {
-      "productos": 6030,
+      "productos": 6042,
       "estado": "OK"
     },
     "recolectores.epa": {
-      "productos": 9886,
-      "estado": "OK"
-    },
-    "recolectores.intelaf": {
-      "productos": 238,
+      "productos": 9888,
       "estado": "OK"
     },
     "recolectores.siman": {
-      "productos": 6021,
+      "productos": 6019,
+      "estado": "OK"
+    },
+    "recolectores.intelaf": {
+      "productos": 231,
       "estado": "OK"
     },
     "recolectores.pricesmart": {
-      "productos": 959,
-      "estado": "OK"
-    },
-    "recolectores.max_gt": {
-      "productos": 2379,
+      "productos": 817,
       "estado": "OK"
     },
     "recolectores.tecnofacil": {
-      "productos": 2361,
+      "productos": 2544,
+      "estado": "OK"
+    },
+    "recolectores.max_gt": {
+      "productos": 2296,
       "estado": "OK"
     },
     "recolectores.novex": {
-      "productos": 94,
+      "productos": 60,
       "estado": "OK"
     }
   },
