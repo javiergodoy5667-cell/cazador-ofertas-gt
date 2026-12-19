@@ -145,14 +145,6 @@
   },
   {
     "tienda": "Office Depot",
-    "nombre": "Marcadores marca Artline con tinta de alta cobertura y colores vibrantes. Versatiles para escuela, oficina, arte y manualidades.",
-    "precio": 0.09,
-    "antes": 8.9,
-    "descuento": 0.99,
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Resaltador/Marcadores-marca-Artline-con-tinta-de-alta-cobertura-y-colores-vibrantes-Versatiles-para-escuela%2C-oficina%2C-arte-y-manualidades-/p/1214004485"
-  },
-  {
-    "tienda": "Office Depot",
     "nombre": "Boligrafo marca Office Depot de tinta fluida y trazo uniforme. Escritura comoda y duradera para uso diario en escuela y oficina.",
     "precio": 2.49,
     "antes": 24.9,
@@ -169,6 +161,14 @@
   },
   {
     "tienda": "Office Depot",
+    "nombre": "Yeso marca Crayola para escultura, manualidades y proyectos artisticos. Mezcla y aplicacion sencillas para crear figuras, moldes y acabados decorativos.",
+    "precio": 5.97,
+    "antes": 19.9,
+    "descuento": 0.7,
+    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Yeso/Yeso-marca-Crayola-para-escultura%2C-manualidades-y-proyectos-artisticos-Mezcla-y-aplicacion-sencillas-para-crear-figuras%2C-moldes-y-acabados-decorativos-/p/1214003759"
+  },
+  {
+    "tienda": "Office Depot",
     "nombre": "Lapices de colores marca Staedtler con mina pigmentada y resistente. Trazos suaves, intensos y mezclables, ideales para dibujo, coloreado y proyectos escolares.",
     "precio": 188.7,
     "antes": 629.0,
@@ -177,11 +177,19 @@
   },
   {
     "tienda": "Office Depot",
-    "nombre": "SET CAVALIER ASTRONAUTA PARA",
-    "precio": 10.4,
-    "antes": 104.0,
-    "descuento": 0.9,
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Paquetes-escolares-y-sets/SET-CAVALIER-ASTRONAUTA-PARA/p/1218000439"
+    "nombre": "Set escolar marca Staedtler con útiles complementarios listos para usar. Ahorra tiempo y dinero con productos coordinados para escuela, oficina o regalo.",
+    "precio": 149.7,
+    "antes": 499.0,
+    "descuento": 0.7,
+    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Paquetes-escolares-y-sets/Set-escolar-marca-Staedtler-con-%C3%BAtiles-complementarios-listos-para-usar-Ahorra-tiempo-y-dinero-con-productos-coordinados-para-escuela%2C-oficina-o-regalo-/p/1214003940"
+  },
+  {
+    "tienda": "Office Depot",
+    "nombre": "Marcadores marca Artline con tinta de alta cobertura y colores vibrantes. Versatiles para escuela, oficina, arte y manualidades.",
+    "precio": 0.09,
+    "antes": 8.9,
+    "descuento": 0.99,
+    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Resaltador/Marcadores-marca-Artline-con-tinta-de-alta-cobertura-y-colores-vibrantes-Versatiles-para-escuela%2C-oficina%2C-arte-y-manualidades-/p/1214004485"
   },
   {
     "tienda": "Office Depot",
@@ -326,14 +334,6 @@
     "antes": 1199.0,
     "descuento": 0.8,
     "url": "https://www.cemaco.com/ventilador-de-techo-con-luz-hunter-varios-tamanos-974886/p"
-  },
-  {
-    "tienda": "Cemaco",
-    "nombre": "Tubo Halógeno 118 mm 500W",
-    "precio": 9.99,
-    "antes": 39.99,
-    "descuento": 0.75,
-    "url": "https://www.cemaco.com/tubo-halogeno-de-118-mm-y-500-w-westinghouse-134102/p"
   },
   {
     "tienda": "Walmart GT",
@@ -1862,22 +1862,6 @@
     "antes": 335.0,
     "descuento": 0.704,
     "url": "https://www.max.com.gt/caja-educativa-colores-estimulacion-temprana-encjae-fa7363e6"
-  },
-  {
-    "tienda": "Max",
-    "nombre": "Árbol de Navidad Artificial Pino Hamburgo 180 cm (5.9 pies) 444 Puntas",
-    "precio": 719.0,
-    "antes": 2599.0,
-    "descuento": 0.723,
-    "url": "https://www.max.com.gt/arbol-de-navidad-artificial-pino-hamburgo-180-cm-6-pies-444-puntas-e74949b3"
-  },
-  {
-    "tienda": "Max",
-    "nombre": "Árbol de Navidad Artificial Pino Hamburgo 200 cm (6.5 pies) 520 Puntas",
-    "precio": 799.0,
-    "antes": 2799.0,
-    "descuento": 0.715,
-    "url": "https://www.max.com.gt/arbol-de-navidad-artificial-pino-hamburgo-200-cm-6-5-pies-520-puntas-5e9ad968"
   },
   {
     "tienda": "Tecnofácil",
