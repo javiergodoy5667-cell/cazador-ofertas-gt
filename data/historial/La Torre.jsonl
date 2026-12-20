@@ -5542,7 +5542,7 @@
 {"id": "latorre-757", "fecha": "2026-10-27", "precio": 6.0, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:48:47-06:00", "visto_hasta": "2026-12-20"}
 {"id": "latorre-671", "fecha": "2026-10-27", "precio": 5.3, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:48:47-06:00", "visto_hasta": "2026-12-20"}
 {"id": "latorre-216", "fecha": "2026-10-27", "precio": 8.9, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:48:47-06:00", "visto_hasta": "2026-11-09"}
-{"id": "latorre-202", "fecha": "2026-10-27", "precio": 13.85, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:48:47-06:00", "visto_hasta": "2026-12-18"}
+{"id": "latorre-202", "fecha": "2026-10-27", "precio": 13.85, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:48:47-06:00", "visto_hasta": "2026-12-20"}
 {"id": "latorre-187", "fecha": "2026-10-27", "precio": 4.25, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:48:47-06:00", "visto_hasta": "2026-12-20"}
 {"id": "latorre-184", "fecha": "2026-10-27", "precio": 4.25, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:48:47-06:00", "visto_hasta": "2026-12-20"}
 {"id": "latorre-109", "fecha": "2026-10-27", "precio": 26.65, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:48:47-06:00", "visto_hasta": "2026-12-09"}
@@ -5874,7 +5874,7 @@
 {"id": "latorre-2909", "fecha": "2026-10-27", "precio": 8.85, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:48:54-06:00", "visto_hasta": "2026-12-20"}
 {"id": "latorre-2892", "fecha": "2026-10-27", "precio": 28.85, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:48:54-06:00", "visto_hasta": "2026-12-20"}
 {"id": "latorre-2442", "fecha": "2026-10-27", "precio": 22.55, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:48:54-06:00", "visto_hasta": "2026-12-14"}
-{"id": "latorre-2359", "fecha": "2026-10-27", "precio": 64.1, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:48:54-06:00", "visto_hasta": "2026-12-14"}
+{"id": "latorre-2359", "fecha": "2026-10-27", "precio": 64.1, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:48:54-06:00", "visto_hasta": "2026-12-19"}
 {"id": "latorre-2217", "fecha": "2026-10-27", "precio": 94.15, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:48:54-06:00", "visto_hasta": "2026-12-20"}
 {"id": "latorre-1980", "fecha": "2026-10-27", "precio": 21.95, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:48:54-06:00", "visto_hasta": "2026-10-27"}
 {"id": "latorre-1953", "fecha": "2026-10-27", "precio": 16.5, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:48:54-06:00", "visto_hasta": "2026-12-20"}
@@ -19465,3 +19465,4 @@
 {"id": "latorre-5649", "fecha_inicio": "2026-12-20", "precio": 2.5, "visto_hasta": "2026-12-20", "precio_unidad": null, "unidad": null}
 {"id": "latorre-21631", "fecha_inicio": "2026-12-20", "precio": 149.2, "visto_hasta": "2026-12-20", "precio_unidad": null, "unidad": null}
 {"id": "latorre-13314", "fecha_inicio": "2026-12-20", "precio": 17.15, "visto_hasta": "2026-12-20", "precio_unidad": null, "unidad": null}
+{"id": "latorre-2359", "fecha_inicio": "2026-12-20", "precio": 59.1, "visto_hasta": "2026-12-20", "precio_unidad": null, "unidad": null}

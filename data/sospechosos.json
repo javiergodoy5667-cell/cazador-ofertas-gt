@@ -193,6 +193,14 @@
   },
   {
     "tienda": "Office Depot",
+    "nombre": "SET CAVALIER ASTRONAUTA PARA",
+    "precio": 10.4,
+    "antes": 104.0,
+    "descuento": 0.9,
+    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Paquetes-escolares-y-sets/SET-CAVALIER-ASTRONAUTA-PARA/p/1218000439"
+  },
+  {
+    "tienda": "Office Depot",
     "nombre": "Marcador permanente marca Office Depot de tinta resistente al agua y al desvanecimiento. Escribe sobre papel, carton, plastico, metal, vidrio y madera. Ideal para etiquetar y rotular.",
     "precio": 4.62,
     "antes": 15.4,
@@ -1878,22 +1886,6 @@
     "antes": 335.0,
     "descuento": 0.704,
     "url": "https://www.max.com.gt/caja-educativa-colores-estimulacion-temprana-encjae-fa7363e6"
-  },
-  {
-    "tienda": "Max",
-    "nombre": "Árbol de Navidad Artificial Pino Hamburgo 180 cm (5.9 pies) 444 Puntas",
-    "precio": 719.0,
-    "antes": 2599.0,
-    "descuento": 0.723,
-    "url": "https://www.max.com.gt/arbol-de-navidad-artificial-pino-hamburgo-180-cm-6-pies-444-puntas-e74949b3"
-  },
-  {
-    "tienda": "Max",
-    "nombre": "Árbol de Navidad Artificial Pino Hamburgo 200 cm (6.5 pies) 520 Puntas",
-    "precio": 799.0,
-    "antes": 2799.0,
-    "descuento": 0.715,
-    "url": "https://www.max.com.gt/arbol-de-navidad-artificial-pino-hamburgo-200-cm-6-5-pies-520-puntas-5e9ad968"
   },
   {
     "tienda": "Tecnofácil",

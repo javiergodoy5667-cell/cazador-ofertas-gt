@@ -1,91 +1,96 @@
 {
-  "ultima_corrida": "2026-12-20T10:59:22-06:00",
-  "duracion_seg": 438.5,
-  "productos_leidos": 44586,
+  "ultima_corrida": "2026-12-20T14:35:54-06:00",
+  "duracion_seg": 432.5,
+  "productos_leidos": 43188,
   "dias_historial": 55,
   "con_ean": {
-    "Elektra GT": 685,
-    "Cemaco": 2682,
+    "Elektra GT": 686,
     "La Torre": 5600,
-    "Walmart GT": 5957,
-    "Simán": 2321,
-    "Max": 987,
-    "Tecnofácil": 898
+    "Cemaco": 2683,
+    "Walmart GT": 5946,
+    "Simán": 2320,
+    "Max": 1004,
+    "Tecnofácil": 891
   },
   "reporte_tiendas": {
     "Click": {
-      "productos": 1442,
+      "productos": 1438,
       "con_ean": 0,
       "dias_historial": 53
     },
     "Elektra GT": {
-      "productos": 962,
-      "con_ean": 685,
+      "productos": 961,
+      "con_ean": 686,
       "dias_historial": 55
+    },
+    "Office Depot": {
+      "productos": 3394,
+      "con_ean": 0,
+      "dias_historial": 54
     },
     "La Curacao": {
       "productos": 271,
       "con_ean": 0,
       "dias_historial": 55
     },
-    "Office Depot": {
-      "productos": 3584,
-      "con_ean": 0,
-      "dias_historial": 54
-    },
     "El Gallo más Gallo": {
       "productos": 56,
       "con_ean": 0,
       "dias_historial": 52
-    },
-    "Cemaco": {
-      "productos": 5881,
-      "con_ean": 2682,
-      "dias_historial": 54
     },
     "La Torre": {
       "productos": 5998,
       "con_ean": 5600,
       "dias_historial": 55
     },
-    "Walmart GT": {
-      "productos": 5958,
-      "con_ean": 5957,
+    "Cemaco": {
+      "productos": 5883,
+      "con_ean": 2683,
       "dias_historial": 55
     },
-    "PriceSmart": {
-      "productos": 475,
-      "con_ean": 0,
-      "dias_historial": 54
+    "Walmart GT": {
+      "productos": 5947,
+      "con_ean": 5946,
+      "dias_historial": 55
     },
     "EPA": {
       "productos": 9555,
       "con_ean": 0,
       "dias_historial": 53
     },
+    "PriceSmart": {
+      "productos": 400,
+      "con_ean": 0,
+      "dias_historial": 54
+    },
     "Simán": {
-      "productos": 5821,
-      "con_ean": 2321,
+      "productos": 5822,
+      "con_ean": 2320,
       "dias_historial": 55
     },
     "Intelaf": {
-      "productos": 172,
+      "productos": 173,
       "con_ean": 0,
       "dias_historial": 54
     },
     "Max": {
-      "productos": 2031,
-      "con_ean": 987,
+      "productos": 1643,
+      "con_ean": 1004,
       "dias_historial": 54
     },
+    "Novex": {
+      "productos": 98,
+      "con_ean": 0,
+      "dias_historial": 53
+    },
     "Tecnofácil": {
-      "productos": 2380,
-      "con_ean": 898,
+      "productos": 1549,
+      "con_ean": 891,
       "dias_historial": 54
     }
   },
-  "coincidencias": 3715,
-  "antes_inflado": 1167,
+  "coincidencias": 3752,
+  "antes_inflado": 1188,
   "inflado_ejemplos": [
     {
       "nombre": "Ventilador de Pared Navia M018P",
@@ -112,67 +117,67 @@
       "url": "https://www.elektra.com.gt/minicomponente-vertical-lg-rnc9-5004423/p"
     },
     {
-      "nombre": "Procesador de Alimentos para 3 Tazas Color Negro",
-      "tienda": "Cemaco",
-      "antes": 229.99,
-      "precio": 229.99,
-      "max_otro": 199.0,
-      "url": "https://www.cemaco.com/procesador-de-3-tazas-negro-black-decker-1021884/p"
+      "nombre": "Frijoles Volteados Negros La Chula Doypack",
+      "tienda": "La Torre",
+      "antes": 10.9,
+      "precio": 10.9,
+      "max_otro": 8.9,
+      "url": "https://www.latorre.com.gt/frijoles-volteados-negros-la-chula-doypack-2047782/p"
     },
     {
-      "nombre": "Lavadora Carga Superior 22 Kg Xpert System 8MWTW2223WPM",
-      "tienda": "Cemaco",
-      "antes": 4299.0,
-      "precio": 4299.0,
-      "max_otro": 3596.0,
-      "url": "https://www.cemaco.com/lavadora-de-carga-superior-blanca-xpert-style-22-kg-whirpool-1096296/p"
+      "nombre": "Café Instantáneo Suave Musun",
+      "tienda": "La Torre",
+      "antes": 70.65,
+      "precio": 70.65,
+      "max_otro": 55.0,
+      "url": "https://www.latorre.com.gt/cafe-instantaneo-suave-musun-2053510/p"
     }
   ],
   "ofertas_por_nivel": {
-    "muy_buena": 50,
+    "muy_buena": 53,
     "loca": 2,
     "buena": 24,
     "agotado": 7
   },
   "fuentes": {
     "recolectores.click": {
-      "productos": 1612,
+      "productos": 1608,
       "estado": "OK"
     },
     "recolectores.elektra": {
-      "productos": 1014,
+      "productos": 1013,
+      "estado": "OK"
+    },
+    "recolectores.officedepot": {
+      "productos": 3641,
       "estado": "OK"
     },
     "recolectores.lacuracao": {
       "productos": 287,
       "estado": "OK"
     },
-    "recolectores.officedepot": {
-      "productos": 3846,
-      "estado": "OK"
-    },
     "recolectores.elgallo": {
       "productos": 61,
-      "estado": "OK"
-    },
-    "recolectores.cemaco": {
-      "productos": 6031,
       "estado": "OK"
     },
     "recolectores.la_torre": {
       "productos": 6015,
       "estado": "OK"
     },
-    "recolectores.walmart": {
-      "productos": 6046,
+    "recolectores.cemaco": {
+      "productos": 6033,
       "estado": "OK"
     },
-    "recolectores.pricesmart": {
-      "productos": 494,
+    "recolectores.walmart": {
+      "productos": 6034,
       "estado": "OK"
     },
     "recolectores.epa": {
       "productos": 9873,
+      "estado": "OK"
+    },
+    "recolectores.pricesmart": {
+      "productos": 416,
       "estado": "OK"
     },
     "recolectores.siman": {
@@ -180,20 +185,20 @@
       "estado": "OK"
     },
     "recolectores.intelaf": {
-      "productos": 236,
+      "productos": 237,
       "estado": "OK"
     },
     "recolectores.max_gt": {
-      "productos": 2164,
-      "estado": "OK"
-    },
-    "recolectores.tecnofacil": {
-      "productos": 2516,
+      "productos": 1752,
       "estado": "OK"
     },
     "recolectores.novex": {
-      "productos": 0,
-      "estado": "ROTA"
+      "productos": 100,
+      "estado": "OK"
+    },
+    "recolectores.tecnofacil": {
+      "productos": 1658,
+      "estado": "OK"
     }
   },
   "fallos": []
