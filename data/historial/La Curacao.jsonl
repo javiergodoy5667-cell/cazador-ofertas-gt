@@ -217,7 +217,7 @@
 {"id": "lacuracao-469080500013", "fecha": "2026-10-27", "precio": 179.0, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:47:45-06:00", "visto_hasta": "2026-10-27"}
 {"id": "lacuracao-469080400016", "fecha": "2026-10-27", "precio": 149.0, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:47:45-06:00", "visto_hasta": "2026-10-27"}
 {"id": "lacuracao-471441200012", "fecha": "2026-10-27", "precio": 259.0, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:47:45-06:00", "visto_hasta": "2026-12-19"}
-{"id": "lacuracao-471441000018", "fecha": "2026-10-27", "precio": 259.0, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:47:45-06:00", "visto_hasta": "2026-11-27"}
+{"id": "lacuracao-471441000018", "fecha": "2026-10-27", "precio": 259.0, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:47:45-06:00", "visto_hasta": "2026-12-19"}
 {"id": "lacuracao-469588700014", "fecha": "2026-10-27", "precio": 199.5, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:47:49-06:00", "visto_hasta": "2026-11-10"}
 {"id": "lacuracao-469590200014", "fecha": "2026-10-27", "precio": 249.5, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:47:49-06:00", "visto_hasta": "2026-11-04"}
 {"id": "lacuracao-471279400011", "fecha": "2026-10-27", "precio": 98.0, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:47:49-06:00", "visto_hasta": "2026-11-01"}
@@ -4131,7 +4131,7 @@
 {"id": "lacuracao-3765197818773886233", "fecha_inicio": "2026-12-19", "precio": 5108.0, "visto_hasta": "2026-12-19", "precio_unidad": null, "unidad": null}
 {"id": "lacuracao-5469710805783836268", "fecha_inicio": "2026-12-19", "precio": 2498.0, "visto_hasta": "2026-12-19", "precio_unidad": null, "unidad": null}
 {"id": "lacuracao-3099473488663815717", "fecha_inicio": "2026-12-19", "precio": 9999.0, "visto_hasta": "2026-12-19", "precio_unidad": null, "unidad": null}
-{"id": "lacuracao-475087300013", "fecha_inicio": "2026-12-19", "precio": 11999.0, "visto_hasta": "2026-12-19", "precio_unidad": null, "unidad": null}
+{"id": "lacuracao-475087300013", "fecha_inicio": "2026-12-19", "precio": 11999.0, "visto_hasta": "2026-12-18", "precio_unidad": null, "unidad": null}
 {"id": "lacuracao-7366431071693835275", "fecha_inicio": "2026-12-19", "precio": 1458.0, "visto_hasta": "2026-12-19", "precio_unidad": null, "unidad": null}
 {"id": "lacuracao-3559528536101755686", "fecha_inicio": "2026-12-19", "precio": 2698.0, "visto_hasta": "2026-12-19", "precio_unidad": null, "unidad": null}
 {"id": "lacuracao-474321200010", "fecha_inicio": "2026-12-19", "precio": 4399.0, "visto_hasta": "2026-12-19", "precio_unidad": null, "unidad": null}
@@ -4190,3 +4190,16 @@
 {"id": "lacuracao-4559460363414201598", "fecha_inicio": "2026-12-19", "precio": 350.0, "visto_hasta": "2026-12-19", "precio_unidad": null, "unidad": null}
 {"id": "lacuracao-8912346986059559708", "fecha_inicio": "2026-12-19", "precio": 100.0, "visto_hasta": "2026-12-19", "precio_unidad": null, "unidad": null}
 {"id": "lacuracao-3724350145760526127", "fecha_inicio": "2026-12-19", "precio": 50.0, "visto_hasta": "2026-12-19", "precio_unidad": null, "unidad": null}
+{"id": "lacuracao-5976691389165224515", "fecha_inicio": "2026-12-19", "precio": 5108.0, "visto_hasta": "2026-12-19", "precio_unidad": null, "unidad": null}
+{"id": "lacuracao-488974014358298255", "fecha_inicio": "2026-12-19", "precio": 2498.0, "visto_hasta": "2026-12-19", "precio_unidad": null, "unidad": null}
+{"id": "lacuracao-3184771863816367169", "fecha_inicio": "2026-12-19", "precio": 9999.0, "visto_hasta": "2026-12-19", "precio_unidad": null, "unidad": null}
+{"id": "lacuracao-475087300013", "fecha_inicio": "2026-12-19", "precio": 7898.0, "visto_hasta": "2026-12-19", "precio_unidad": null, "unidad": null}
+{"id": "lacuracao-793774615374257883", "fecha_inicio": "2026-12-19", "precio": 1458.0, "visto_hasta": "2026-12-19", "precio_unidad": null, "unidad": null}
+{"id": "lacuracao-845281945241460699", "fecha_inicio": "2026-12-19", "precio": 2698.0, "visto_hasta": "2026-12-19", "precio_unidad": null, "unidad": null}
+{"id": "lacuracao-300086214733915644", "fecha_inicio": "2026-12-19", "precio": 9999.0, "visto_hasta": "2026-12-19", "precio_unidad": null, "unidad": null}
+{"id": "lacuracao-314655813081919268", "fecha_inicio": "2026-12-19", "precio": 1500.0, "visto_hasta": "2026-12-19", "precio_unidad": null, "unidad": null}
+{"id": "lacuracao-4781250456151563434", "fecha_inicio": "2026-12-19", "precio": 1000.0, "visto_hasta": "2026-12-19", "precio_unidad": null, "unidad": null}
+{"id": "lacuracao-5638742140651985864", "fecha_inicio": "2026-12-19", "precio": 500.0, "visto_hasta": "2026-12-19", "precio_unidad": null, "unidad": null}
+{"id": "lacuracao-713121730250761388", "fecha_inicio": "2026-12-19", "precio": 350.0, "visto_hasta": "2026-12-19", "precio_unidad": null, "unidad": null}
+{"id": "lacuracao-7344343476062448027", "fecha_inicio": "2026-12-19", "precio": 100.0, "visto_hasta": "2026-12-19", "precio_unidad": null, "unidad": null}
+{"id": "lacuracao-7880135435826715514", "fecha_inicio": "2026-12-19", "precio": 50.0, "visto_hasta": "2026-12-19", "precio_unidad": null, "unidad": null}
