@@ -8,38 +8,6 @@
     "url": "https://www.click.gt/products/base-para-teclado-personalizado-full-gmmk-rgb-iso"
   },
   {
-    "tienda": "Click",
-    "nombre": "PORTA LLAVES S-BINER KRG2-11-R3",
-    "precio": 9.0,
-    "antes": 35.0,
-    "descuento": 0.743,
-    "url": "https://www.click.gt/products/porta-llaves-s-biner-krg2-11-r3"
-  },
-  {
-    "tienda": "Click",
-    "nombre": "JUEGO DE TECLAS GPBT - PASTEL",
-    "precio": 49.0,
-    "antes": 399.0,
-    "descuento": 0.877,
-    "url": "https://www.click.gt/products/juego-de-teclas-gpbt-pastel"
-  },
-  {
-    "tienda": "Click",
-    "nombre": "JUEGO DE TECLAS GPBT - NEBULA",
-    "precio": 49.0,
-    "antes": 399.0,
-    "descuento": 0.877,
-    "url": "https://www.click.gt/products/juego-de-teclas-gpbt-nebula"
-  },
-  {
-    "tienda": "Click",
-    "nombre": "JUEGO DE TECLAS AURA V2 - PINK",
-    "precio": 49.0,
-    "antes": 299.0,
-    "descuento": 0.836,
-    "url": "https://www.click.gt/products/juego-de-teclas-aura-v2-pink"
-  },
-  {
     "tienda": "Elektra GT",
     "nombre": "Teclado y Mouse Dell KM300C-LTN Alámbricos USB para Computadora Color Negro",
     "precio": 149.0,
@@ -129,14 +97,6 @@
   },
   {
     "tienda": "Elektra GT",
-    "nombre": "Audifonos Inalambricos Klip KWH010 BT con Sonido Estereo y Bateria 20 Horas Negro",
-    "precio": 149.0,
-    "antes": 695.0,
-    "descuento": 0.786,
-    "url": "https://www.elektra.com.gt/audifonos-klip-kwh010-bt-estereo-negro-30004213/p"
-  },
-  {
-    "tienda": "Elektra GT",
     "nombre": "Audifonos Inalambricos Klip Xtreme KNH-300BK Con Cancelacion De Ruido Negro",
     "precio": 199.0,
     "antes": 695.0,
@@ -144,12 +104,12 @@
     "url": "https://www.elektra.com.gt/audifonos-bt-klip-knh300bk-negro-30004203/p"
   },
   {
-    "tienda": "Office Depot",
-    "nombre": "Marcadores marca Artline con tinta de alta cobertura y colores vibrantes. Versatiles para escuela, oficina, arte y manualidades.",
-    "precio": 0.09,
-    "antes": 8.9,
-    "descuento": 0.99,
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Resaltador/Marcadores-marca-Artline-con-tinta-de-alta-cobertura-y-colores-vibrantes-Versatiles-para-escuela%2C-oficina%2C-arte-y-manualidades-/p/1214004485"
+    "tienda": "Elektra GT",
+    "nombre": "Audifonos Inalambricos Klip KWH010 BT con Sonido Estereo y Bateria 20 Horas Negro",
+    "precio": 149.0,
+    "antes": 695.0,
+    "descuento": 0.786,
+    "url": "https://www.elektra.com.gt/audifonos-klip-kwh010-bt-estereo-negro-30004213/p"
   },
   {
     "tienda": "Office Depot",
@@ -190,22 +150,6 @@
     "antes": 499.0,
     "descuento": 0.7,
     "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Paquetes-escolares-y-sets/Set-escolar-marca-Staedtler-con-%C3%BAtiles-complementarios-listos-para-usar-Ahorra-tiempo-y-dinero-con-productos-coordinados-para-escuela%2C-oficina-o-regalo-/p/1214003940"
-  },
-  {
-    "tienda": "Office Depot",
-    "nombre": "Goma liquida marca Elmer s de uso escolar y multiproposito. Pega papel, carton y foamy con secado transparente. Formula lavable, segura para ninos y de aplicacion controlada.",
-    "precio": 23.97,
-    "antes": 79.9,
-    "descuento": 0.7,
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Goma-Blanca/Goma-liquida-marca-Elmer-s-de-uso-escolar-y-multiproposito-Pega-papel%2C-carton-y-foamy-con-secado-transparente-Formula-lavable%2C-segura-para-ninos-y-de-aplicacion-controlada-/p/1213000260"
-  },
-  {
-    "tienda": "Office Depot",
-    "nombre": "Marcador permanente marca Office Depot de tinta resistente al agua y al desvanecimiento. Escribe sobre papel, carton, plastico, metal, vidrio y madera. Ideal para etiquetar y rotular.",
-    "precio": 4.62,
-    "antes": 15.4,
-    "descuento": 0.7,
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Marcadores-permanentes/Marcador-permanente-marca-Office-Depot-de-tinta-resistente-al-agua-y-al-desvanecimiento-Escribe-sobre-papel%2C-carton%2C-plastico%2C-metal%2C-vidrio-y-madera-Ideal-para-etiquetar-y-rotular-/p/1214000101"
   },
   {
     "tienda": "Office Depot",
@@ -273,14 +217,6 @@
   },
   {
     "tienda": "Cemaco",
-    "nombre": "Reflector Par38 Halógeno - Varias Capacidades",
-    "precio": 10.6,
-    "antes": 52.99,
-    "descuento": 0.8,
-    "url": "https://www.cemaco.com/reflector-par38-halogeno-volteck-varias-capacidades-790375/p"
-  },
-  {
-    "tienda": "Cemaco",
     "nombre": "Lámpara para Pared Spot 100W para Sobreponer 2 Luces",
     "precio": 71.99,
     "antes": 239.99,
@@ -342,6 +278,14 @@
     "antes": 1199.0,
     "descuento": 0.8,
     "url": "https://www.cemaco.com/ventilador-de-techo-con-luz-hunter-varios-tamanos-974886/p"
+  },
+  {
+    "tienda": "Cemaco",
+    "nombre": "Reflector Par38 Halógeno - Varias Capacidades",
+    "precio": 10.6,
+    "antes": 52.99,
+    "descuento": 0.8,
+    "url": "https://www.cemaco.com/reflector-par38-halogeno-volteck-varias-capacidades-790375/p"
   },
   {
     "tienda": "Cemaco",
@@ -1880,35 +1824,19 @@
     "url": "https://www.max.com.gt/caja-educativa-colores-estimulacion-temprana-encjae-fa7363e6"
   },
   {
-    "tienda": "Max",
-    "nombre": "Árbol de Navidad Artificial Pino Hamburgo 180 cm (5.9 pies) 444 Puntas",
-    "precio": 719.0,
-    "antes": 2599.0,
-    "descuento": 0.723,
-    "url": "https://www.max.com.gt/arbol-de-navidad-artificial-pino-hamburgo-180-cm-6-pies-444-puntas-e74949b3"
+    "tienda": "Novex",
+    "nombre": "Disco de corte concreto 7 x 1/8 x 7/8 pulgadas",
+    "precio": 2.59,
+    "antes": 11.0,
+    "descuento": 0.765,
+    "url": "https://www.novex.com.gt/producto/130585/Disco-de-corte-concreto-7-x-1|8-x-7|8-pulgadas.html"
   },
   {
-    "tienda": "Max",
-    "nombre": "Árbol de Navidad Artificial Pino Hamburgo 200 cm (6.5 pies) 520 Puntas",
-    "precio": 799.0,
-    "antes": 2799.0,
-    "descuento": 0.715,
-    "url": "https://www.max.com.gt/arbol-de-navidad-artificial-pino-hamburgo-200-cm-6-5-pies-520-puntas-5e9ad968"
-  },
-  {
-    "tienda": "Tecnofácil",
-    "nombre": "Mueble de cocina color blanco con lavatrastos gris",
-    "precio": 1199.0,
-    "antes": 4499.0,
-    "descuento": 0.733,
-    "url": "https://www.tecnofacil.com.gt/mueble-de-cocina-color-blanco-con-lavatrastos-gris-abcd9d02"
-  },
-  {
-    "tienda": "Tecnofácil",
-    "nombre": "Árbol de Navidad Artificial Pino Hamburgo 200 cm (6.5 pies) 520 Puntas",
-    "precio": 799.0,
-    "antes": 2799.0,
-    "descuento": 0.715,
-    "url": "https://www.tecnofacil.com.gt/arbol-de-navidad-artificial-pino-hamburgo-200-cm-6-5-pies-520-puntas-5e9ad968"
+    "tienda": "Novex",
+    "nombre": "Disco de corte concreto 7 x 1/8 x 7/8 pulgadas",
+    "precio": 3.89,
+    "antes": 13.0,
+    "descuento": 0.701,
+    "url": "https://www.novex.com.gt/producto/169062/Disco-de-corte-concreto-7-x-1|8-x-7|8-pulgadas.html"
   }
 ]

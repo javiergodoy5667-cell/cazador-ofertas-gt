@@ -1,37 +1,42 @@
 {
-  "ultima_corrida": "2026-12-20T18:20:29-06:00",
-  "duracion_seg": 430.6,
-  "productos_leidos": 45385,
-  "dias_historial": 55,
+  "ultima_corrida": "2026-12-21T01:01:55-06:00",
+  "duracion_seg": 457.6,
+  "productos_leidos": 40937,
+  "dias_historial": 56,
   "con_ean": {
     "Elektra GT": 682,
-    "La Torre": 5601,
     "Cemaco": 2680,
-    "Walmart GT": 5931,
-    "Simán": 2322,
-    "Max": 1011,
-    "Tecnofácil": 949
+    "La Torre": 5628,
+    "Walmart GT": 5930,
+    "Simán": 2321,
+    "Tecnofácil": 533,
+    "Max": 600
   },
   "reporte_tiendas": {
     "Click": {
-      "productos": 1437,
+      "productos": 241,
       "con_ean": 0,
       "dias_historial": 53
     },
     "Elektra GT": {
-      "productos": 958,
+      "productos": 957,
       "con_ean": 682,
-      "dias_historial": 55
-    },
-    "La Curacao": {
-      "productos": 188,
-      "con_ean": 0,
-      "dias_historial": 55
+      "dias_historial": 56
     },
     "Office Depot": {
-      "productos": 3568,
+      "productos": 3585,
       "con_ean": 0,
       "dias_historial": 54
+    },
+    "La Curacao": {
+      "productos": 201,
+      "con_ean": 0,
+      "dias_historial": 56
+    },
+    "Cemaco": {
+      "productos": 5880,
+      "con_ean": 2680,
+      "dias_historial": 56
     },
     "El Gallo más Gallo": {
       "productos": 56,
@@ -39,58 +44,53 @@
       "dias_historial": 52
     },
     "La Torre": {
-      "productos": 5999,
-      "con_ean": 5601,
-      "dias_historial": 55
-    },
-    "Cemaco": {
-      "productos": 5872,
-      "con_ean": 2680,
-      "dias_historial": 55
+      "productos": 6025,
+      "con_ean": 5628,
+      "dias_historial": 56
     },
     "Walmart GT": {
-      "productos": 5932,
-      "con_ean": 5931,
-      "dias_historial": 55
-    },
-    "Intelaf": {
-      "productos": 169,
-      "con_ean": 0,
-      "dias_historial": 54
+      "productos": 5931,
+      "con_ean": 5930,
+      "dias_historial": 56
     },
     "Simán": {
-      "productos": 5818,
-      "con_ean": 2322,
-      "dias_historial": 55
+      "productos": 5843,
+      "con_ean": 2321,
+      "dias_historial": 56
     },
     "EPA": {
       "productos": 9555,
       "con_ean": 0,
       "dias_historial": 53
     },
-    "PriceSmart": {
-      "productos": 930,
+    "Intelaf": {
+      "productos": 173,
       "con_ean": 0,
       "dias_historial": 54
     },
-    "Max": {
-      "productos": 2348,
-      "con_ean": 1011,
+    "PriceSmart": {
+      "productos": 796,
+      "con_ean": 0,
       "dias_historial": 54
     },
     "Tecnofácil": {
-      "productos": 2484,
-      "con_ean": 949,
-      "dias_historial": 54
+      "productos": 717,
+      "con_ean": 533,
+      "dias_historial": 55
+    },
+    "Max": {
+      "productos": 811,
+      "con_ean": 600,
+      "dias_historial": 55
     },
     "Novex": {
-      "productos": 71,
+      "productos": 166,
       "con_ean": 0,
-      "dias_historial": 54
+      "dias_historial": 55
     }
   },
-  "coincidencias": 3726,
-  "antes_inflado": 1146,
+  "coincidencias": 3073,
+  "antes_inflado": 733,
   "inflado_ejemplos": [
     {
       "nombre": "Ventilador de Pared Navia M018P",
@@ -117,43 +117,46 @@
       "url": "https://www.elektra.com.gt/minicomponente-vertical-lg-rnc9-5004423/p"
     },
     {
-      "nombre": "Frijoles Volteados Negros La Chula Doypack",
-      "tienda": "La Torre",
-      "antes": 10.9,
-      "precio": 10.9,
-      "max_otro": 8.9,
-      "url": "https://www.latorre.com.gt/frijoles-volteados-negros-la-chula-doypack-2047782/p"
+      "nombre": "Olla Arrocera Eléctrica de 3 Tazas Color Blanco",
+      "tienda": "Cemaco",
+      "antes": 199.99,
+      "precio": 199.99,
+      "max_otro": 146.0,
+      "url": "https://www.cemaco.com/olla-arrocera-3-tazas-black-decker-926473/p"
     },
     {
-      "nombre": "Aceite Vegetal Girasol Y Soya Ideal",
-      "tienda": "La Torre",
-      "antes": 14.6,
-      "precio": 14.6,
-      "max_otro": 12.4,
-      "url": "https://www.latorre.com.gt/aceite-vegetal-girasol-y-soya-ideal-19628/p"
+      "nombre": "Licuadora Fusion Blade con Jarra de Vidrio 650 W con 12 Velo",
+      "tienda": "Cemaco",
+      "antes": 499.99,
+      "precio": 399.99,
+      "max_otro": 396.0,
+      "url": "https://www.cemaco.com/licuadora-fusion-blade-12-velocidades-black-decker-1042227/p"
     }
   ],
   "ofertas_por_nivel": {
-    "muy_buena": 77,
-    "loca": 2,
-    "buena": 54,
-    "agotado": 7
+    "muy_buena": 36,
+    "buena": 3,
+    "agotado": 3
   },
   "fuentes": {
     "recolectores.click": {
-      "productos": 1607,
+      "productos": 250,
       "estado": "OK"
     },
     "recolectores.elektra": {
-      "productos": 1010,
-      "estado": "OK"
-    },
-    "recolectores.lacuracao": {
-      "productos": 189,
+      "productos": 1009,
       "estado": "OK"
     },
     "recolectores.officedepot": {
-      "productos": 3833,
+      "productos": 3852,
+      "estado": "OK"
+    },
+    "recolectores.lacuracao": {
+      "productos": 209,
+      "estado": "OK"
+    },
+    "recolectores.cemaco": {
+      "productos": 6031,
       "estado": "OK"
     },
     "recolectores.elgallo": {
@@ -161,43 +164,39 @@
       "estado": "OK"
     },
     "recolectores.la_torre": {
-      "productos": 6014,
-      "estado": "OK"
-    },
-    "recolectores.cemaco": {
-      "productos": 6020,
+      "productos": 6044,
       "estado": "OK"
     },
     "recolectores.walmart": {
-      "productos": 6019,
-      "estado": "OK"
-    },
-    "recolectores.intelaf": {
-      "productos": 229,
+      "productos": 6017,
       "estado": "OK"
     },
     "recolectores.siman": {
-      "productos": 6007,
+      "productos": 6032,
       "estado": "OK"
     },
     "recolectores.epa": {
       "productos": 9873,
       "estado": "OK"
     },
-    "recolectores.pricesmart": {
-      "productos": 953,
+    "recolectores.intelaf": {
+      "productos": 237,
       "estado": "OK"
     },
-    "recolectores.max_gt": {
-      "productos": 2494,
+    "recolectores.pricesmart": {
+      "productos": 814,
       "estado": "OK"
     },
     "recolectores.tecnofacil": {
-      "productos": 2648,
+      "productos": 785,
+      "estado": "OK"
+    },
+    "recolectores.max_gt": {
+      "productos": 886,
       "estado": "OK"
     },
     "recolectores.novex": {
-      "productos": 75,
+      "productos": 168,
       "estado": "OK"
     }
   },
