@@ -129,11 +129,11 @@
   },
   {
     "tienda": "Office Depot",
-    "nombre": "Set escolar marca Staedtler con útiles complementarios listos para usar. Ahorra tiempo y dinero con productos coordinados para escuela, oficina o regalo.",
-    "precio": 149.7,
-    "antes": 499.0,
+    "nombre": "Yeso marca Crayola para escultura, manualidades y proyectos artisticos. Mezcla y aplicacion sencillas para crear figuras, moldes y acabados decorativos.",
+    "precio": 5.97,
+    "antes": 19.9,
     "descuento": 0.7,
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Paquetes-escolares-y-sets/Set-escolar-marca-Staedtler-con-%C3%BAtiles-complementarios-listos-para-usar-Ahorra-tiempo-y-dinero-con-productos-coordinados-para-escuela%2C-oficina-o-regalo-/p/1214003940"
+    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Yeso/Yeso-marca-Crayola-para-escultura%2C-manualidades-y-proyectos-artisticos-Mezcla-y-aplicacion-sencillas-para-crear-figuras%2C-moldes-y-acabados-decorativos-/p/1214003759"
   },
   {
     "tienda": "Office Depot",
@@ -142,6 +142,22 @@
     "antes": 629.0,
     "descuento": 0.7,
     "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/L%C3%A1pices-de-colores/Lapices-de-colores-marca-Staedtler-con-mina-pigmentada-y-resistente-Trazos-suaves%2C-intensos-y-mezclables%2C-ideales-para-dibujo%2C-coloreado-y-proyectos-escolares-/p/1214003917"
+  },
+  {
+    "tienda": "Office Depot",
+    "nombre": "Set escolar marca Staedtler con útiles complementarios listos para usar. Ahorra tiempo y dinero con productos coordinados para escuela, oficina o regalo.",
+    "precio": 149.7,
+    "antes": 499.0,
+    "descuento": 0.7,
+    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Paquetes-escolares-y-sets/Set-escolar-marca-Staedtler-con-%C3%BAtiles-complementarios-listos-para-usar-Ahorra-tiempo-y-dinero-con-productos-coordinados-para-escuela%2C-oficina-o-regalo-/p/1214003940"
+  },
+  {
+    "tienda": "Office Depot",
+    "nombre": "SET CAVALIER ASTRONAUTA PARA",
+    "precio": 10.4,
+    "antes": 104.0,
+    "descuento": 0.9,
+    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Paquetes-escolares-y-sets/SET-CAVALIER-ASTRONAUTA-PARA/p/1218000439"
   },
   {
     "tienda": "Office Depot",
@@ -166,14 +182,6 @@
     "antes": 199.0,
     "descuento": 0.7,
     "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Masking-tape/Cinta-de-senalizacion-marca-tesa-de-alta-visibilidad-Demarca-areas%2C-pasillos-y-zonas-de-riesgo-en-piso%2C-paredes-o-equipos-Adhesion-fuerte-y-colores-brillantes-para-ambientes-industriales-y-comercial/p/1213000587"
-  },
-  {
-    "tienda": "Office Depot",
-    "nombre": "Grapas Eagle de uso pesado 23/24, caja con 1000 unidades. Capacidad para engrapar hasta 140 hojas. Fabricadas en alambre de acero reforzado. Compatibles con engrapadoras de uso pesado.",
-    "precio": 5.97,
-    "antes": 19.9,
-    "descuento": 0.7,
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Grapas/Grapas-Eagle-de-uso-pesado-23-24%2C-caja-con-1000-unidades-Capacidad-para-engrapar-hasta-140-hojas-Fabricadas-en-alambre-de-acero-reforzado-Compatibles-con-engrapadoras-de-uso-pesado-/p/1209000187"
   },
   {
     "tienda": "Cemaco",
@@ -249,19 +257,19 @@
   },
   {
     "tienda": "Cemaco",
-    "nombre": "Bombillo Empotrable Mr16 LED Gu5.3 Luz de Día",
-    "precio": 4.0,
-    "antes": 20.0,
-    "descuento": 0.8,
-    "url": "https://www.cemaco.com/bombillo-mr16-led-6500k-gu53-7w-dim-550-ace-1045474/p"
-  },
-  {
-    "tienda": "Cemaco",
     "nombre": "Lámpara de Emergencia Recargable LED de 1 W Color Blanca",
     "precio": 59.99,
     "antes": 299.99,
     "descuento": 0.8,
     "url": "https://www.cemaco.com/lampara-de-emergencia-recargable-tecnolite-1040784/p"
+  },
+  {
+    "tienda": "Cemaco",
+    "nombre": "Bombillo Empotrable Mr16 LED Gu5.3 Luz de Día",
+    "precio": 4.0,
+    "antes": 20.0,
+    "descuento": 0.8,
+    "url": "https://www.cemaco.com/bombillo-mr16-led-6500k-gu53-7w-dim-550-ace-1045474/p"
   },
   {
     "tienda": "Cemaco",
@@ -318,46 +326,6 @@
     "antes": 290.0,
     "descuento": 0.71,
     "url": "https://www.walmart.com.gt/foco-led-universal-para-faro-de-motocicleta-luz-blanca-brillant-122856/p"
-  },
-  {
-    "tienda": "Simán",
-    "nombre": "Smartwatch Honor Choice 42mm",
-    "precio": 149.0,
-    "antes": 699.0,
-    "descuento": 0.787,
-    "url": "https://gt.siman.com/reloj-choice-negro-104681636/p"
-  },
-  {
-    "tienda": "Simán",
-    "nombre": "Toallitas Desmaquillantes Con Aloe Vera Piel Sensible 20 Unidades",
-    "precio": 8.0,
-    "antes": 29.0,
-    "descuento": 0.724,
-    "url": "https://gt.siman.com/toallitas-aloe-vera-20u-102109323/p"
-  },
-  {
-    "tienda": "Simán",
-    "nombre": "Toallitas Desmaquillantes Con Agua De Hamamelis & Flor De Naranjo Piel Grasa 20 Unidades",
-    "precio": 8.0,
-    "antes": 29.0,
-    "descuento": 0.724,
-    "url": "https://gt.siman.com/toallitas-desmaquillantes-agua-de-hamamelis-y-flor-de-naranjo-102109324/p"
-  },
-  {
-    "tienda": "Simán",
-    "nombre": "Toallitas Desmaquillantes Con Proteínas De Leche Todo Tipo De Piel 20 Unidades",
-    "precio": 8.0,
-    "antes": 29.0,
-    "descuento": 0.724,
-    "url": "https://gt.siman.com/toallitas-proteinas-de-leche-20u-102109322/p"
-  },
-  {
-    "tienda": "Simán",
-    "nombre": "Vestido multicolor a rayas para niña",
-    "precio": 41.0,
-    "antes": 139.0,
-    "descuento": 0.705,
-    "url": "https://gt.siman.com/vestido-manga-corta-estampado-azul-navy-blazer-de-nia-104197329/p"
   },
   {
     "tienda": "EPA",
@@ -1816,6 +1784,54 @@
     "url": "https://gt.epaenlinea.com/juguete-para-masticadores-intensos-palo-de-goma-30-cm.html"
   },
   {
+    "tienda": "Simán",
+    "nombre": "Smartwatch Honor Choice 42mm",
+    "precio": 149.0,
+    "antes": 699.0,
+    "descuento": 0.787,
+    "url": "https://gt.siman.com/reloj-choice-negro-104681636/p"
+  },
+  {
+    "tienda": "Simán",
+    "nombre": "Toallitas Desmaquillantes Con Aloe Vera Piel Sensible 20 Unidades",
+    "precio": 8.0,
+    "antes": 29.0,
+    "descuento": 0.724,
+    "url": "https://gt.siman.com/toallitas-aloe-vera-20u-102109323/p"
+  },
+  {
+    "tienda": "Simán",
+    "nombre": "Toallitas Desmaquillantes Con Agua De Hamamelis & Flor De Naranjo Piel Grasa 20 Unidades",
+    "precio": 8.0,
+    "antes": 29.0,
+    "descuento": 0.724,
+    "url": "https://gt.siman.com/toallitas-desmaquillantes-agua-de-hamamelis-y-flor-de-naranjo-102109324/p"
+  },
+  {
+    "tienda": "Simán",
+    "nombre": "Toallitas Desmaquillantes Con Proteínas De Leche Todo Tipo De Piel 20 Unidades",
+    "precio": 8.0,
+    "antes": 29.0,
+    "descuento": 0.724,
+    "url": "https://gt.siman.com/toallitas-proteinas-de-leche-20u-102109322/p"
+  },
+  {
+    "tienda": "Simán",
+    "nombre": "Vestido multicolor a rayas para niña",
+    "precio": 41.0,
+    "antes": 139.0,
+    "descuento": 0.705,
+    "url": "https://gt.siman.com/vestido-manga-corta-estampado-azul-navy-blazer-de-nia-104197329/p"
+  },
+  {
+    "tienda": "Tecnofácil",
+    "nombre": "Mueble de cocina color blanco con lavatrastos gris",
+    "precio": 1199.0,
+    "antes": 4499.0,
+    "descuento": 0.733,
+    "url": "https://www.tecnofacil.com.gt/mueble-de-cocina-color-blanco-con-lavatrastos-gris-abcd9d02"
+  },
+  {
     "tienda": "Max",
     "nombre": "Mueble de cocina color blanco con lavatrastos gris",
     "precio": 1199.0,
@@ -1830,13 +1846,5 @@
     "antes": 335.0,
     "descuento": 0.704,
     "url": "https://www.max.com.gt/caja-educativa-colores-estimulacion-temprana-encjae-fa7363e6"
-  },
-  {
-    "tienda": "Tecnofácil",
-    "nombre": "Mueble de cocina color blanco con lavatrastos gris",
-    "precio": 1199.0,
-    "antes": 4499.0,
-    "descuento": 0.733,
-    "url": "https://www.tecnofacil.com.gt/mueble-de-cocina-color-blanco-con-lavatrastos-gris-abcd9d02"
   }
 ]
