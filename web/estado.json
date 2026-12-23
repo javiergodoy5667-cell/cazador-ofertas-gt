@@ -1,30 +1,30 @@
 {
-  "ultima_corrida": "2026-12-23T07:06:00-06:00",
-  "duracion_seg": 451.8,
-  "productos_leidos": 41566,
+  "ultima_corrida": "2026-12-23T13:03:44-06:00",
+  "duracion_seg": 453.0,
+  "productos_leidos": 41838,
   "dias_historial": 58,
   "con_ean": {
-    "Elektra GT": 666,
-    "Cemaco": 2678,
-    "La Torre": 5631,
-    "Walmart GT": 5928,
-    "Simán": 2326,
-    "Tecnofácil": 862,
-    "Max": 988
+    "Elektra GT": 698,
+    "La Torre": 5628,
+    "Walmart GT": 5929,
+    "Simán": 2353,
+    "Cemaco": 2677,
+    "Tecnofácil": 782,
+    "Max": 960
   },
   "reporte_tiendas": {
     "Elektra GT": {
-      "productos": 925,
-      "con_ean": 666,
+      "productos": 979,
+      "con_ean": 698,
       "dias_historial": 58
     },
     "Office Depot": {
-      "productos": 3436,
+      "productos": 3452,
       "con_ean": 0,
       "dias_historial": 57
     },
     "La Curacao": {
-      "productos": 272,
+      "productos": 273,
       "con_ean": 0,
       "dias_historial": 58
     },
@@ -33,66 +33,66 @@
       "con_ean": 0,
       "dias_historial": 52
     },
-    "Cemaco": {
-      "productos": 5874,
-      "con_ean": 2678,
-      "dias_historial": 58
-    },
     "La Torre": {
-      "productos": 6029,
-      "con_ean": 5631,
+      "productos": 6026,
+      "con_ean": 5628,
       "dias_historial": 58
-    },
-    "PriceSmart": {
-      "productos": 365,
-      "con_ean": 0,
-      "dias_historial": 57
     },
     "Walmart GT": {
-      "productos": 5929,
-      "con_ean": 5928,
+      "productos": 5930,
+      "con_ean": 5929,
       "dias_historial": 58
     },
     "EPA": {
-      "productos": 9553,
+      "productos": 9525,
+      "con_ean": 0,
+      "dias_historial": 57
+    },
+    "PriceSmart": {
+      "productos": 424,
       "con_ean": 0,
       "dias_historial": 57
     },
     "Simán": {
-      "productos": 5824,
-      "con_ean": 2326,
+      "productos": 5855,
+      "con_ean": 2353,
+      "dias_historial": 58
+    },
+    "Cemaco": {
+      "productos": 5870,
+      "con_ean": 2677,
       "dias_historial": 58
     },
     "Intelaf": {
-      "productos": 169,
+      "productos": 172,
       "con_ean": 0,
       "dias_historial": 57
     },
     "Tecnofácil": {
-      "productos": 1371,
-      "con_ean": 862,
+      "productos": 1295,
+      "con_ean": 782,
       "dias_historial": 57
     },
     "Max": {
-      "productos": 1729,
-      "con_ean": 988,
+      "productos": 1873,
+      "con_ean": 960,
       "dias_historial": 57
     },
     "Novex": {
-      "productos": 35,
+      "productos": 109,
       "con_ean": 0,
       "dias_historial": 57
     }
   },
-  "coincidencias": 3666,
-  "antes_inflado": 1103,
+  "coincidencias": 3575,
+  "antes_inflado": 1035,
   "inflado_ejemplos": [
     {
       "nombre": "Ventilador de Pared Navia M018P",
       "tienda": "Elektra GT",
       "antes": 599.0,
       "precio": 499.0,
-      "max_otro": 499.99,
+      "max_otro": 449.99,
       "url": "https://www.elektra.com.gt/ventilador-de-pared-navia-m018p-12003124/p"
     },
     {
@@ -104,6 +104,14 @@
       "url": "https://www.elektra.com.gt/juego-de-sarten-picca-de-3-piezas-pi003ssmu-c-10004534/p"
     },
     {
+      "nombre": "Bocina Portátitl JBL Flip 7 Negra",
+      "tienda": "Elektra GT",
+      "antes": 1499.0,
+      "precio": 945.0,
+      "max_otro": 996.0,
+      "url": "https://www.elektra.com.gt/bocina-jbl-flip-7-negra-5004951/p"
+    },
+    {
       "nombre": "Minicomponente Vertical LG, RNC9, Woofer Dual para Graves, S",
       "tienda": "Elektra GT",
       "antes": 4299.0,
@@ -112,27 +120,19 @@
       "url": "https://www.elektra.com.gt/minicomponente-vertical-lg-rnc9-5004423/p"
     },
     {
-      "nombre": "Procesador de Alimentos para 3 Tazas Color Negro",
-      "tienda": "Cemaco",
-      "antes": 229.99,
-      "precio": 229.99,
-      "max_otro": 199.0,
-      "url": "https://www.cemaco.com/procesador-de-3-tazas-negro-black-decker-1021884/p"
-    },
-    {
-      "nombre": "Cafetera Black + Decker 4 en 1 para 5 Tazas con Vaso Térmico",
-      "tienda": "Cemaco",
-      "antes": 329.95,
-      "precio": 329.95,
-      "max_otro": 279.0,
-      "url": "https://www.cemaco.com/cafetera-con-filtro-permanente-4-en-1-black-decker-1075175/p"
+      "nombre": "Frijoles Volteados Negros La Chula Doypack",
+      "tienda": "La Torre",
+      "antes": 10.9,
+      "precio": 10.9,
+      "max_otro": 8.9,
+      "url": "https://www.latorre.com.gt/frijoles-volteados-negros-la-chula-doypack-2047782/p"
     }
   ],
   "ofertas_por_nivel": {
-    "loca": 3,
-    "muy_buena": 36,
-    "buena": 5,
-    "agotado": 3
+    "loca": 5,
+    "muy_buena": 47,
+    "buena": 13,
+    "agotado": 6
   },
   "fuentes": {
     "recolectores.click": {
@@ -140,11 +140,11 @@
       "estado": "ROTA"
     },
     "recolectores.elektra": {
-      "productos": 977,
+      "productos": 1038,
       "estado": "OK"
     },
     "recolectores.officedepot": {
-      "productos": 3668,
+      "productos": 3693,
       "estado": "OK"
     },
     "recolectores.lacuracao": {
@@ -155,44 +155,44 @@
       "productos": 60,
       "estado": "OK"
     },
-    "recolectores.cemaco": {
-      "productos": 6024,
-      "estado": "OK"
-    },
     "recolectores.la_torre": {
-      "productos": 6046,
-      "estado": "OK"
-    },
-    "recolectores.pricesmart": {
-      "productos": 379,
+      "productos": 6044,
       "estado": "OK"
     },
     "recolectores.walmart": {
-      "productos": 6015,
+      "productos": 6016,
       "estado": "OK"
     },
     "recolectores.epa": {
-      "productos": 9871,
+      "productos": 9843,
+      "estado": "OK"
+    },
+    "recolectores.pricesmart": {
+      "productos": 441,
       "estado": "OK"
     },
     "recolectores.siman": {
-      "productos": 6008,
+      "productos": 6046,
+      "estado": "OK"
+    },
+    "recolectores.cemaco": {
+      "productos": 6020,
       "estado": "OK"
     },
     "recolectores.intelaf": {
-      "productos": 231,
+      "productos": 234,
       "estado": "OK"
     },
     "recolectores.tecnofacil": {
-      "productos": 1467,
+      "productos": 1389,
       "estado": "OK"
     },
     "recolectores.max_gt": {
-      "productos": 1834,
+      "productos": 1981,
       "estado": "OK"
     },
     "recolectores.novex": {
-      "productos": 36,
+      "productos": 109,
       "estado": "OK"
     }
   },
