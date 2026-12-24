@@ -1,32 +1,32 @@
 {
-  "ultima_corrida": "2026-12-23T23:05:01-06:00",
-  "duracion_seg": 461.0,
-  "productos_leidos": 42368,
-  "dias_historial": 58,
+  "ultima_corrida": "2026-12-24T06:20:12-06:00",
+  "duracion_seg": 450.6,
+  "productos_leidos": 42790,
+  "dias_historial": 59,
   "con_ean": {
-    "Elektra GT": 661,
-    "Cemaco": 2689,
-    "La Torre": 5631,
-    "Walmart GT": 5913,
+    "Elektra GT": 660,
+    "Cemaco": 2691,
+    "La Torre": 5599,
+    "Walmart GT": 5944,
     "Simán": 2326,
-    "Tecnofácil": 937,
-    "Max": 956
+    "Tecnofácil": 877,
+    "Max": 995
   },
   "reporte_tiendas": {
     "Elektra GT": {
-      "productos": 926,
-      "con_ean": 661,
+      "productos": 925,
+      "con_ean": 660,
+      "dias_historial": 58
+    },
+    "Office Depot": {
+      "productos": 3555,
+      "con_ean": 0,
       "dias_historial": 58
     },
     "La Curacao": {
       "productos": 271,
       "con_ean": 0,
-      "dias_historial": 58
-    },
-    "Office Depot": {
-      "productos": 3369,
-      "con_ean": 0,
-      "dias_historial": 57
+      "dias_historial": 59
     },
     "El Gallo más Gallo": {
       "productos": 55,
@@ -34,34 +34,34 @@
       "dias_historial": 52
     },
     "Cemaco": {
-      "productos": 5893,
-      "con_ean": 2689,
-      "dias_historial": 58
+      "productos": 5895,
+      "con_ean": 2691,
+      "dias_historial": 59
     },
     "La Torre": {
-      "productos": 6028,
-      "con_ean": 5631,
+      "productos": 5997,
+      "con_ean": 5599,
+      "dias_historial": 59
+    },
+    "PriceSmart": {
+      "productos": 365,
+      "con_ean": 0,
       "dias_historial": 58
     },
     "Walmart GT": {
-      "productos": 5914,
-      "con_ean": 5913,
-      "dias_historial": 58
-    },
-    "PriceSmart": {
-      "productos": 591,
-      "con_ean": 0,
-      "dias_historial": 57
+      "productos": 5945,
+      "con_ean": 5944,
+      "dias_historial": 59
     },
     "EPA": {
       "productos": 9525,
       "con_ean": 0,
-      "dias_historial": 57
+      "dias_historial": 58
     },
     "Simán": {
-      "productos": 5846,
+      "productos": 5844,
       "con_ean": 2326,
-      "dias_historial": 58
+      "dias_historial": 59
     },
     "Intelaf": {
       "productos": 173,
@@ -69,23 +69,23 @@
       "dias_historial": 57
     },
     "Tecnofácil": {
-      "productos": 2067,
-      "con_ean": 937,
-      "dias_historial": 57
+      "productos": 1837,
+      "con_ean": 877,
+      "dias_historial": 58
     },
     "Max": {
-      "productos": 1617,
-      "con_ean": 956,
-      "dias_historial": 57
+      "productos": 2368,
+      "con_ean": 995,
+      "dias_historial": 58
     },
     "Novex": {
-      "productos": 93,
+      "productos": 35,
       "con_ean": 0,
       "dias_historial": 57
     }
   },
-  "coincidencias": 3725,
-  "antes_inflado": 1156,
+  "coincidencias": 3682,
+  "antes_inflado": 1078,
   "inflado_ejemplos": [
     {
       "nombre": "Ventilador de Pared Navia M018P",
@@ -96,20 +96,20 @@
       "url": "https://www.elektra.com.gt/ventilador-de-pared-navia-m018p-12003124/p"
     },
     {
-      "nombre": "Cáfetera Black&Decker de 12 Tazas CM0916B",
-      "tienda": "Elektra GT",
-      "antes": 399.0,
-      "precio": 269.0,
-      "max_otro": 289.0,
-      "url": "https://www.elektra.com.gt/cafetera-black-and-decker-de-12-tazas-cm0916b-10005782/p"
-    },
-    {
       "nombre": "Set de 3 Sartenes Picca Gravina con Recubrimiento de Mármol ",
       "tienda": "Elektra GT",
       "antes": 499.0,
       "precio": 339.0,
       "max_otro": 249.99,
       "url": "https://www.elektra.com.gt/juego-de-sarten-picca-de-3-piezas-pi003ssmu-c-10004534/p"
+    },
+    {
+      "nombre": "Bocina Portátitl JBL Flip 7 Negra",
+      "tienda": "Elektra GT",
+      "antes": 1499.0,
+      "precio": 999.0,
+      "max_otro": 996.0,
+      "url": "https://www.elektra.com.gt/bocina-jbl-flip-7-negra-5004951/p"
     },
     {
       "nombre": "Minicomponente Vertical LG, RNC9, Woofer Dual para Graves, S",
@@ -120,19 +120,19 @@
       "url": "https://www.elektra.com.gt/minicomponente-vertical-lg-rnc9-5004423/p"
     },
     {
-      "nombre": "Olla Arrocera Eléctrica de 3 Tazas Color Blanco",
+      "nombre": "Procesador de Alimentos para 3 Tazas Color Negro",
       "tienda": "Cemaco",
-      "antes": 199.99,
-      "precio": 199.99,
-      "max_otro": 146.0,
-      "url": "https://www.cemaco.com/olla-arrocera-3-tazas-black-decker-926473/p"
+      "antes": 229.99,
+      "precio": 229.99,
+      "max_otro": 199.0,
+      "url": "https://www.cemaco.com/procesador-de-3-tazas-negro-black-decker-1021884/p"
     }
   ],
   "ofertas_por_nivel": {
     "loca": 2,
-    "muy_buena": 65,
-    "buena": 13,
-    "agotado": 5
+    "muy_buena": 85,
+    "buena": 17,
+    "agotado": 23
   },
   "fuentes": {
     "recolectores.click": {
@@ -143,12 +143,12 @@
       "productos": 981,
       "estado": "OK"
     },
-    "recolectores.lacuracao": {
-      "productos": 286,
+    "recolectores.officedepot": {
+      "productos": 3809,
       "estado": "OK"
     },
-    "recolectores.officedepot": {
-      "productos": 3618,
+    "recolectores.lacuracao": {
+      "productos": 286,
       "estado": "OK"
     },
     "recolectores.elgallo": {
@@ -160,15 +160,15 @@
       "estado": "OK"
     },
     "recolectores.la_torre": {
-      "productos": 6046,
-      "estado": "OK"
-    },
-    "recolectores.walmart": {
-      "productos": 6001,
+      "productos": 6010,
       "estado": "OK"
     },
     "recolectores.pricesmart": {
-      "productos": 617,
+      "productos": 380,
+      "estado": "OK"
+    },
+    "recolectores.walmart": {
+      "productos": 6031,
       "estado": "OK"
     },
     "recolectores.epa": {
@@ -176,7 +176,7 @@
       "estado": "OK"
     },
     "recolectores.siman": {
-      "productos": 6035,
+      "productos": 6032,
       "estado": "OK"
     },
     "recolectores.intelaf": {
@@ -184,15 +184,15 @@
       "estado": "OK"
     },
     "recolectores.tecnofacil": {
-      "productos": 2188,
+      "productos": 1959,
       "estado": "OK"
     },
     "recolectores.max_gt": {
-      "productos": 1722,
+      "productos": 2500,
       "estado": "OK"
     },
     "recolectores.novex": {
-      "productos": 93,
+      "productos": 36,
       "estado": "OK"
     }
   },
