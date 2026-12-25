@@ -1,55 +1,55 @@
 {
-  "ultima_corrida": "2026-12-25T07:03:55-06:00",
-  "duracion_seg": 450.2,
-  "productos_leidos": 45476,
+  "ultima_corrida": "2026-12-25T12:35:22-06:00",
+  "duracion_seg": 457.9,
+  "productos_leidos": 42769,
   "dias_historial": 60,
   "con_ean": {
-    "Elektra GT": 659,
-    "La Torre": 5598,
+    "Elektra GT": 660,
     "Cemaco": 2682,
-    "Walmart GT": 5933,
-    "Simán": 2332,
-    "Tecnofácil": 937,
-    "Max": 1056
+    "La Torre": 5597,
+    "Walmart GT": 5938,
+    "Simán": 2331,
+    "Tecnofácil": 895,
+    "Max": 963
   },
   "reporte_tiendas": {
-    "Click": {
-      "productos": 1414,
-      "con_ean": 0,
-      "dias_historial": 59
-    },
     "Elektra GT": {
-      "productos": 922,
-      "con_ean": 659,
+      "productos": 923,
+      "con_ean": 660,
       "dias_historial": 60
     },
     "Office Depot": {
-      "productos": 3277,
+      "productos": 3370,
       "con_ean": 0,
       "dias_historial": 59
+    },
+    "La Curacao": {
+      "productos": 271,
+      "con_ean": 0,
+      "dias_historial": 60
     },
     "El Gallo más Gallo": {
       "productos": 55,
       "con_ean": 0,
       "dias_historial": 59
     },
-    "La Torre": {
-      "productos": 5996,
-      "con_ean": 5598,
-      "dias_historial": 60
-    },
     "Cemaco": {
-      "productos": 5898,
+      "productos": 5897,
       "con_ean": 2682,
       "dias_historial": 60
     },
+    "La Torre": {
+      "productos": 5995,
+      "con_ean": 5597,
+      "dias_historial": 60
+    },
     "Walmart GT": {
-      "productos": 5934,
-      "con_ean": 5933,
+      "productos": 5939,
+      "con_ean": 5938,
       "dias_historial": 60
     },
     "PriceSmart": {
-      "productos": 362,
+      "productos": 422,
       "con_ean": 0,
       "dias_historial": 59
     },
@@ -59,33 +59,33 @@
       "dias_historial": 58
     },
     "Simán": {
-      "productos": 5841,
-      "con_ean": 2332,
+      "productos": 5840,
+      "con_ean": 2331,
       "dias_historial": 60
     },
     "Intelaf": {
-      "productos": 171,
+      "productos": 172,
       "con_ean": 0,
       "dias_historial": 60
     },
     "Tecnofácil": {
-      "productos": 3015,
-      "con_ean": 937,
+      "productos": 2013,
+      "con_ean": 895,
       "dias_historial": 59
     },
     "Max": {
-      "productos": 3023,
-      "con_ean": 1056,
+      "productos": 2230,
+      "con_ean": 963,
       "dias_historial": 59
     },
     "Novex": {
-      "productos": 35,
+      "productos": 109,
       "con_ean": 0,
-      "dias_historial": 58
+      "dias_historial": 59
     }
   },
-  "coincidencias": 3741,
-  "antes_inflado": 790,
+  "coincidencias": 3644,
+  "antes_inflado": 759,
   "inflado_ejemplos": [
     {
       "nombre": "Ventilador de Pared Navia M018P",
@@ -104,67 +104,72 @@
       "url": "https://www.elektra.com.gt/juego-de-sarten-picca-de-3-piezas-pi003ssmu-c-10004534/p"
     },
     {
-      "nombre": "Sopa Instantánea Carne Han Ran Bolsa",
-      "tienda": "La Torre",
-      "antes": 3.7,
-      "precio": 3.7,
-      "max_otro": 2.55,
-      "url": "https://www.latorre.com.gt/sopa-instantanea-carne-han-ran-bolsa-108206/p"
+      "nombre": "Bocina Portátitl JBL Flip 7 Negra",
+      "tienda": "Elektra GT",
+      "antes": 1499.0,
+      "precio": 999.0,
+      "max_otro": 996.0,
+      "url": "https://www.elektra.com.gt/bocina-jbl-flip-7-negra-5004951/p"
     },
     {
-      "nombre": "Aceite Vegetal Maíz Y Soya Ideal",
-      "tienda": "La Torre",
-      "antes": 41.5,
-      "precio": 41.5,
-      "max_otro": 32.5,
-      "url": "https://www.latorre.com.gt/aceite-vegetal-maiz-y-soya-ideal-2067180/p"
+      "nombre": "Estufa de Piso a Gas 30 plg 6 Hornillas con Encendido Eléctr",
+      "tienda": "Cemaco",
+      "antes": 4059.0,
+      "precio": 4059.0,
+      "max_otro": 3299.0,
+      "url": "https://www.cemaco.com/estufa-a-gas-de-6-hornillas-con-encendido-electrico-30-plg-whirlpool-1028074/p"
     },
     {
-      "nombre": "Maíz Dulce Grano Lata Herdez",
-      "tienda": "La Torre",
-      "antes": 8.4,
-      "precio": 8.4,
-      "max_otro": 6.7,
-      "url": "https://www.latorre.com.gt/maiz-dulce-grano-lata-herdez-26110/p"
+      "nombre": "Molino para Café de 12 Tazas Color Rojo",
+      "tienda": "Cemaco",
+      "antes": 639.99,
+      "precio": 639.99,
+      "max_otro": 549.0,
+      "url": "https://www.cemaco.com/molinillo-de-cafe-12-tazas-rojo-kitchenaid-1012942/p"
     }
   ],
   "ofertas_por_nivel": {
-    "muy_buena": 116,
-    "loca": 5,
-    "buena": 25,
+    "error": 1,
+    "loca": 6,
+    "muy_buena": 114,
+    "buena": 22,
     "agotado": 25
   },
   "fuentes": {
     "recolectores.click": {
-      "productos": 1579,
-      "estado": "OK"
+      "productos": 0,
+      "estado": "ROTA"
     },
     "recolectores.elektra": {
-      "productos": 978,
+      "productos": 979,
       "estado": "OK"
     },
     "recolectores.officedepot": {
-      "productos": 3519,
+      "productos": 3597,
+      "estado": "OK"
+    },
+    "recolectores.lacuracao": {
+      "productos": 287,
       "estado": "OK"
     },
     "recolectores.elgallo": {
       "productos": 60,
       "estado": "OK"
     },
-    "recolectores.la_torre": {
-      "productos": 6010,
+    "recolectores.cemaco": {
+      "productos": 6042,
       "estado": "OK"
     },
-    "recolectores.cemaco": {
-      "productos": 6043,
+    "recolectores.la_torre": {
+      "productos": 6009,
       "estado": "OK"
     },
     "recolectores.walmart": {
-      "productos": 6019,
+      "productos": 6024,
       "estado": "OK"
     },
     "recolectores.pricesmart": {
-      "productos": 377,
+      "productos": 440,
       "estado": "OK"
     },
     "recolectores.epa": {
@@ -172,27 +177,23 @@
       "estado": "OK"
     },
     "recolectores.siman": {
-      "productos": 6029,
+      "productos": 6028,
       "estado": "OK"
     },
     "recolectores.intelaf": {
-      "productos": 233,
+      "productos": 235,
       "estado": "OK"
     },
-    "recolectores.lacuracao": {
-      "productos": 0,
-      "estado": "ROTA"
-    },
     "recolectores.tecnofacil": {
-      "productos": 3168,
+      "productos": 2167,
       "estado": "OK"
     },
     "recolectores.max_gt": {
-      "productos": 3192,
+      "productos": 2349,
       "estado": "OK"
     },
     "recolectores.novex": {
-      "productos": 36,
+      "productos": 109,
       "estado": "OK"
     }
   },
