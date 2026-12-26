@@ -1,25 +1,25 @@
 {
-  "ultima_corrida": "2026-12-26T05:34:34-06:00",
-  "duracion_seg": 461.2,
-  "productos_leidos": 43853,
+  "ultima_corrida": "2026-12-26T06:23:34-06:00",
+  "duracion_seg": 450.3,
+  "productos_leidos": 43495,
   "dias_historial": 61,
   "con_ean": {
     "Elektra GT": 661,
-    "La Torre": 5600,
-    "Walmart GT": 5917,
     "Cemaco": 2673,
+    "La Torre": 5599,
+    "Walmart GT": 5921,
     "Simán": 2332,
-    "Tecnofácil": 885,
-    "Max": 965
+    "Tecnofácil": 934,
+    "Max": 991
   },
   "reporte_tiendas": {
     "Elektra GT": {
       "productos": 924,
       "con_ean": 661,
-      "dias_historial": 60
+      "dias_historial": 61
     },
     "Office Depot": {
-      "productos": 3435,
+      "productos": 3336,
       "con_ean": 0,
       "dias_historial": 59
     },
@@ -33,59 +33,59 @@
       "con_ean": 0,
       "dias_historial": 60
     },
-    "La Torre": {
-      "productos": 5997,
-      "con_ean": 5600,
-      "dias_historial": 61
-    },
-    "Walmart GT": {
-      "productos": 5918,
-      "con_ean": 5917,
-      "dias_historial": 61
-    },
     "Cemaco": {
-      "productos": 5897,
+      "productos": 5894,
       "con_ean": 2673,
       "dias_historial": 61
     },
+    "La Torre": {
+      "productos": 5996,
+      "con_ean": 5599,
+      "dias_historial": 61
+    },
+    "PriceSmart": {
+      "productos": 363,
+      "con_ean": 0,
+      "dias_historial": 60
+    },
+    "Walmart GT": {
+      "productos": 5922,
+      "con_ean": 5921,
+      "dias_historial": 61
+    },
     "EPA": {
-      "productos": 9530,
+      "productos": 9533,
       "con_ean": 0,
       "dias_historial": 58
     },
     "Simán": {
-      "productos": 5839,
+      "productos": 5840,
       "con_ean": 2332,
       "dias_historial": 61
     },
     "Intelaf": {
-      "productos": 174,
-      "con_ean": 0,
-      "dias_historial": 60
-    },
-    "PriceSmart": {
-      "productos": 924,
+      "productos": 149,
       "con_ean": 0,
       "dias_historial": 60
     },
     "Tecnofácil": {
-      "productos": 2333,
-      "con_ean": 885,
+      "productos": 2695,
+      "con_ean": 934,
       "dias_historial": 60
     },
     "Max": {
-      "productos": 2464,
-      "con_ean": 965,
+      "productos": 2482,
+      "con_ean": 991,
       "dias_historial": 60
     },
     "Novex": {
-      "productos": 92,
+      "productos": 35,
       "con_ean": 0,
       "dias_historial": 59
     }
   },
-  "coincidencias": 3605,
-  "antes_inflado": 783,
+  "coincidencias": 3734,
+  "antes_inflado": 838,
   "inflado_ejemplos": [
     {
       "nombre": "Ventilador de Pared Navia M018P",
@@ -104,35 +104,35 @@
       "url": "https://www.elektra.com.gt/juego-de-sarten-picca-de-3-piezas-pi003ssmu-c-10004534/p"
     },
     {
-      "nombre": "Bocina Portátitl JBL Flip 7 Negra",
-      "tienda": "Elektra GT",
+      "nombre": "Estufa de Piso a Gas 30 plg 6 Hornillas con Encendido Eléctr",
+      "tienda": "Cemaco",
+      "antes": 4059.0,
+      "precio": 4059.0,
+      "max_otro": 3299.0,
+      "url": "https://www.cemaco.com/estufa-a-gas-de-6-hornillas-con-encendido-electrico-30-plg-whirlpool-1028074/p"
+    },
+    {
+      "nombre": "Molino para Café de 12 Tazas Color Rojo",
+      "tienda": "Cemaco",
+      "antes": 639.99,
+      "precio": 639.99,
+      "max_otro": 549.0,
+      "url": "https://www.cemaco.com/molinillo-de-cafe-12-tazas-rojo-kitchenaid-1012942/p"
+    },
+    {
+      "nombre": "Cafetera de Goteo KitchenAid para 12 Tazas 1100 W Color Gris",
+      "tienda": "Cemaco",
       "antes": 1499.0,
-      "precio": 999.0,
-      "max_otro": 996.0,
-      "url": "https://www.elektra.com.gt/bocina-jbl-flip-7-negra-5004951/p"
-    },
-    {
-      "nombre": "Sopa Instantánea Carne Han Ran Bolsa",
-      "tienda": "La Torre",
-      "antes": 3.7,
-      "precio": 3.7,
-      "max_otro": 2.55,
-      "url": "https://www.latorre.com.gt/sopa-instantanea-carne-han-ran-bolsa-108206/p"
-    },
-    {
-      "nombre": "Aceite Vegetal Maíz Y Soya Ideal",
-      "tienda": "La Torre",
-      "antes": 41.5,
-      "precio": 41.5,
-      "max_otro": 32.5,
-      "url": "https://www.latorre.com.gt/aceite-vegetal-maiz-y-soya-ideal-2067180/p"
+      "precio": 1499.0,
+      "max_otro": 1199.0,
+      "url": "https://www.cemaco.com/cafetera-electrica-12-tazas-gris-kitchenaid-1024338/p"
     }
   ],
   "ofertas_por_nivel": {
     "error": 1,
     "loca": 5,
-    "muy_buena": 189,
-    "buena": 391,
+    "muy_buena": 198,
+    "buena": 401,
     "agotado": 29
   },
   "fuentes": {
@@ -145,7 +145,7 @@
       "estado": "OK"
     },
     "recolectores.officedepot": {
-      "productos": 3686,
+      "productos": 3586,
       "estado": "OK"
     },
     "recolectores.lacuracao": {
@@ -156,44 +156,44 @@
       "productos": 60,
       "estado": "OK"
     },
-    "recolectores.la_torre": {
-      "productos": 6011,
-      "estado": "OK"
-    },
-    "recolectores.walmart": {
-      "productos": 6003,
-      "estado": "OK"
-    },
     "recolectores.cemaco": {
-      "productos": 6042,
+      "productos": 6039,
       "estado": "OK"
     },
-    "recolectores.epa": {
-      "productos": 9849,
-      "estado": "OK"
-    },
-    "recolectores.siman": {
-      "productos": 6024,
-      "estado": "OK"
-    },
-    "recolectores.intelaf": {
-      "productos": 238,
+    "recolectores.la_torre": {
+      "productos": 6010,
       "estado": "OK"
     },
     "recolectores.pricesmart": {
-      "productos": 947,
+      "productos": 378,
+      "estado": "OK"
+    },
+    "recolectores.walmart": {
+      "productos": 6007,
+      "estado": "OK"
+    },
+    "recolectores.epa": {
+      "productos": 9852,
+      "estado": "OK"
+    },
+    "recolectores.siman": {
+      "productos": 6025,
+      "estado": "OK"
+    },
+    "recolectores.intelaf": {
+      "productos": 204,
       "estado": "OK"
     },
     "recolectores.tecnofacil": {
-      "productos": 2477,
+      "productos": 2840,
       "estado": "OK"
     },
     "recolectores.max_gt": {
-      "productos": 2612,
+      "productos": 2624,
       "estado": "OK"
     },
     "recolectores.novex": {
-      "productos": 93,
+      "productos": 36,
       "estado": "OK"
     }
   },
