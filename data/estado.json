@@ -1,91 +1,91 @@
 {
-  "ultima_corrida": "2026-12-25T22:48:14-06:00",
-  "duracion_seg": 431.7,
-  "productos_leidos": 42509,
-  "dias_historial": 60,
+  "ultima_corrida": "2026-12-26T05:34:34-06:00",
+  "duracion_seg": 461.2,
+  "productos_leidos": 43853,
+  "dias_historial": 61,
   "con_ean": {
-    "Elektra GT": 660,
-    "La Torre": 5637,
+    "Elektra GT": 661,
+    "La Torre": 5600,
+    "Walmart GT": 5917,
     "Cemaco": 2673,
-    "Walmart GT": 5920,
     "Simán": 2332,
-    "Tecnofácil": 942,
-    "Max": 958
+    "Tecnofácil": 885,
+    "Max": 965
   },
   "reporte_tiendas": {
     "Elektra GT": {
-      "productos": 923,
-      "con_ean": 660,
+      "productos": 924,
+      "con_ean": 661,
       "dias_historial": 60
     },
     "Office Depot": {
-      "productos": 3180,
+      "productos": 3435,
       "con_ean": 0,
       "dias_historial": 59
     },
     "La Curacao": {
       "productos": 271,
       "con_ean": 0,
-      "dias_historial": 60
+      "dias_historial": 61
     },
     "El Gallo más Gallo": {
       "productos": 55,
       "con_ean": 0,
-      "dias_historial": 59
+      "dias_historial": 60
     },
     "La Torre": {
-      "productos": 6035,
-      "con_ean": 5637,
-      "dias_historial": 60
+      "productos": 5997,
+      "con_ean": 5600,
+      "dias_historial": 61
+    },
+    "Walmart GT": {
+      "productos": 5918,
+      "con_ean": 5917,
+      "dias_historial": 61
     },
     "Cemaco": {
       "productos": 5897,
       "con_ean": 2673,
-      "dias_historial": 60
-    },
-    "Walmart GT": {
-      "productos": 5921,
-      "con_ean": 5920,
-      "dias_historial": 60
+      "dias_historial": 61
     },
     "EPA": {
-      "productos": 9533,
+      "productos": 9530,
       "con_ean": 0,
       "dias_historial": 58
     },
-    "PriceSmart": {
-      "productos": 587,
-      "con_ean": 0,
-      "dias_historial": 59
-    },
     "Simán": {
-      "productos": 5840,
+      "productos": 5839,
       "con_ean": 2332,
-      "dias_historial": 60
+      "dias_historial": 61
     },
     "Intelaf": {
-      "productos": 172,
+      "productos": 174,
+      "con_ean": 0,
+      "dias_historial": 60
+    },
+    "PriceSmart": {
+      "productos": 924,
       "con_ean": 0,
       "dias_historial": 60
     },
     "Tecnofácil": {
-      "productos": 2386,
-      "con_ean": 942,
-      "dias_historial": 59
+      "productos": 2333,
+      "con_ean": 885,
+      "dias_historial": 60
     },
     "Max": {
-      "productos": 1631,
-      "con_ean": 958,
-      "dias_historial": 59
+      "productos": 2464,
+      "con_ean": 965,
+      "dias_historial": 60
     },
     "Novex": {
-      "productos": 78,
+      "productos": 92,
       "con_ean": 0,
       "dias_historial": 59
     }
   },
-  "coincidencias": 3734,
-  "antes_inflado": 789,
+  "coincidencias": 3605,
+  "antes_inflado": 783,
   "inflado_ejemplos": [
     {
       "nombre": "Ventilador de Pared Navia M018P",
@@ -104,6 +104,14 @@
       "url": "https://www.elektra.com.gt/juego-de-sarten-picca-de-3-piezas-pi003ssmu-c-10004534/p"
     },
     {
+      "nombre": "Bocina Portátitl JBL Flip 7 Negra",
+      "tienda": "Elektra GT",
+      "antes": 1499.0,
+      "precio": 999.0,
+      "max_otro": 996.0,
+      "url": "https://www.elektra.com.gt/bocina-jbl-flip-7-negra-5004951/p"
+    },
+    {
       "nombre": "Sopa Instantánea Carne Han Ran Bolsa",
       "tienda": "La Torre",
       "antes": 3.7,
@@ -118,22 +126,14 @@
       "precio": 41.5,
       "max_otro": 32.5,
       "url": "https://www.latorre.com.gt/aceite-vegetal-maiz-y-soya-ideal-2067180/p"
-    },
-    {
-      "nombre": "Mostaza Dijon Don Lázaro Frasco",
-      "tienda": "La Torre",
-      "antes": 34.8,
-      "precio": 34.8,
-      "max_otro": 29.5,
-      "url": "https://www.latorre.com.gt/mostaza-dijon-don-lazaro-frasco-113833/p"
     }
   ],
   "ofertas_por_nivel": {
     "error": 1,
-    "loca": 6,
-    "muy_buena": 122,
-    "buena": 24,
-    "agotado": 24
+    "loca": 5,
+    "muy_buena": 189,
+    "buena": 391,
+    "agotado": 29
   },
   "fuentes": {
     "recolectores.click": {
@@ -141,11 +141,11 @@
       "estado": "ROTA"
     },
     "recolectores.elektra": {
-      "productos": 979,
+      "productos": 980,
       "estado": "OK"
     },
     "recolectores.officedepot": {
-      "productos": 3405,
+      "productos": 3686,
       "estado": "OK"
     },
     "recolectores.lacuracao": {
@@ -157,43 +157,43 @@
       "estado": "OK"
     },
     "recolectores.la_torre": {
-      "productos": 6049,
+      "productos": 6011,
+      "estado": "OK"
+    },
+    "recolectores.walmart": {
+      "productos": 6003,
       "estado": "OK"
     },
     "recolectores.cemaco": {
       "productos": 6042,
       "estado": "OK"
     },
-    "recolectores.walmart": {
-      "productos": 6006,
-      "estado": "OK"
-    },
     "recolectores.epa": {
-      "productos": 9852,
-      "estado": "OK"
-    },
-    "recolectores.pricesmart": {
-      "productos": 614,
+      "productos": 9849,
       "estado": "OK"
     },
     "recolectores.siman": {
-      "productos": 6027,
+      "productos": 6024,
       "estado": "OK"
     },
     "recolectores.intelaf": {
-      "productos": 236,
+      "productos": 238,
+      "estado": "OK"
+    },
+    "recolectores.pricesmart": {
+      "productos": 947,
       "estado": "OK"
     },
     "recolectores.tecnofacil": {
-      "productos": 2523,
+      "productos": 2477,
       "estado": "OK"
     },
     "recolectores.max_gt": {
-      "productos": 1737,
+      "productos": 2612,
       "estado": "OK"
     },
     "recolectores.novex": {
-      "productos": 78,
+      "productos": 93,
       "estado": "OK"
     }
   },
