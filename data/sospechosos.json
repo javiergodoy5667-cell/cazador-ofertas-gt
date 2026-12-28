@@ -113,6 +113,14 @@
   },
   {
     "tienda": "Office Depot",
+    "nombre": "Boligrafo marca Office Depot de tinta fluida y trazo uniforme. Escritura comoda y duradera para uso diario en escuela y oficina.",
+    "precio": 2.49,
+    "antes": 24.9,
+    "descuento": 0.9,
+    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Bol%C3%ADgrafos-de-gel/Boligrafo-marca-Office-Depot-de-tinta-fluida-y-trazo-uniforme-Escritura-comoda-y-duradera-para-uso-diario-en-escuela-y-oficina-/p/1214000083"
+  },
+  {
+    "tienda": "Office Depot",
     "nombre": "Borrador marca iStudy de goma suave que elimina trazos de lápiz sin maltratar el papel. Ideal para escuela, oficina y dibujo.",
     "precio": 5.97,
     "antes": 19.9,
@@ -121,27 +129,27 @@
   },
   {
     "tienda": "Office Depot",
-    "nombre": "Yeso marca Crayola para escultura, manualidades y proyectos artisticos. Mezcla y aplicacion sencillas para crear figuras, moldes y acabados decorativos.",
-    "precio": 5.97,
-    "antes": 19.9,
-    "descuento": 0.7,
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Yeso/Yeso-marca-Crayola-para-escultura%2C-manualidades-y-proyectos-artisticos-Mezcla-y-aplicacion-sencillas-para-crear-figuras%2C-moldes-y-acabados-decorativos-/p/1214003759"
-  },
-  {
-    "tienda": "Office Depot",
-    "nombre": "Lapices de colores marca Staedtler con mina pigmentada y resistente. Trazos suaves, intensos y mezclables, ideales para dibujo, coloreado y proyectos escolares.",
-    "precio": 188.7,
-    "antes": 629.0,
-    "descuento": 0.7,
-    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/L%C3%A1pices-de-colores/Lapices-de-colores-marca-Staedtler-con-mina-pigmentada-y-resistente-Trazos-suaves%2C-intensos-y-mezclables%2C-ideales-para-dibujo%2C-coloreado-y-proyectos-escolares-/p/1214003917"
-  },
-  {
-    "tienda": "Office Depot",
     "nombre": "Set escolar marca Staedtler con útiles complementarios listos para usar. Ahorra tiempo y dinero con productos coordinados para escuela, oficina o regalo.",
     "precio": 149.7,
     "antes": 499.0,
     "descuento": 0.7,
     "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Paquetes-escolares-y-sets/Set-escolar-marca-Staedtler-con-%C3%BAtiles-complementarios-listos-para-usar-Ahorra-tiempo-y-dinero-con-productos-coordinados-para-escuela%2C-oficina-o-regalo-/p/1214003940"
+  },
+  {
+    "tienda": "Office Depot",
+    "nombre": "SET CAVALIER ASTRONAUTA PARA",
+    "precio": 10.4,
+    "antes": 104.0,
+    "descuento": 0.9,
+    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Paquetes-escolares-y-sets/SET-CAVALIER-ASTRONAUTA-PARA/p/1218000439"
+  },
+  {
+    "tienda": "Office Depot",
+    "nombre": "Marcador permanente marca Office Depot de tinta resistente al agua y al desvanecimiento. Escribe sobre papel, carton, plastico, metal, vidrio y madera. Ideal para etiquetar y rotular.",
+    "precio": 4.62,
+    "antes": 15.4,
+    "descuento": 0.7,
+    "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Marcadores-permanentes/Marcador-permanente-marca-Office-Depot-de-tinta-resistente-al-agua-y-al-desvanecimiento-Escribe-sobre-papel%2C-carton%2C-plastico%2C-metal%2C-vidrio-y-madera-Ideal-para-etiquetar-y-rotular-/p/1214000101"
   },
   {
     "tienda": "Office Depot",
@@ -174,22 +182,6 @@
     "antes": 25.65,
     "descuento": 0.823,
     "url": "https://www.latorre.com.gt/papaya-tainung-jakovi-peso-maximo-4lb--66647/p"
-  },
-  {
-    "tienda": "Walmart GT",
-    "nombre": "Espejo de vanidad LED para visera de coche espejo de maquillaje portátil con pantalla táctil luz ajustable de 3 Modos  Recargable por USB",
-    "precio": 90.0,
-    "antes": 350.0,
-    "descuento": 0.743,
-    "url": "https://www.walmart.com.gt/espejo-de-vanidad-led-para-visera-de-coche-espejo-de-maquillaje-116061/p"
-  },
-  {
-    "tienda": "Walmart GT",
-    "nombre": "Foco LED universal para faro de motocicleta, luz blanca brillante (alta y baja), con disipador de calor y driver estabilizador",
-    "precio": 84.0,
-    "antes": 290.0,
-    "descuento": 0.71,
-    "url": "https://www.walmart.com.gt/foco-led-universal-para-faro-de-motocicleta-luz-blanca-brillant-122856/p"
   },
   {
     "tienda": "Cemaco",
@@ -312,12 +304,36 @@
     "url": "https://www.cemaco.com/tubo-halogeno-de-118-mm-y-500-w-westinghouse-134102/p"
   },
   {
+    "tienda": "Walmart GT",
+    "nombre": "Espejo de vanidad LED para visera de coche espejo de maquillaje portátil con pantalla táctil luz ajustable de 3 Modos  Recargable por USB",
+    "precio": 90.0,
+    "antes": 350.0,
+    "descuento": 0.743,
+    "url": "https://www.walmart.com.gt/espejo-de-vanidad-led-para-visera-de-coche-espejo-de-maquillaje-116061/p"
+  },
+  {
+    "tienda": "Walmart GT",
+    "nombre": "Foco LED universal para faro de motocicleta, luz blanca brillante (alta y baja), con disipador de calor y driver estabilizador",
+    "precio": 84.0,
+    "antes": 290.0,
+    "descuento": 0.71,
+    "url": "https://www.walmart.com.gt/foco-led-universal-para-faro-de-motocicleta-luz-blanca-brillant-122856/p"
+  },
+  {
     "tienda": "EPA",
     "nombre": "Puerta entamborada hdf brasilia, natural, alto 207cm, ancho varias medidas",
     "precio": 225.0,
     "antes": 759.0,
     "descuento": 0.704,
     "url": "https://gt.epaenlinea.com/puerta-entamborada-hdf-brasilia-natural-varias-medidas.html"
+  },
+  {
+    "tienda": "EPA",
+    "nombre": "Conector perno partido 250 mcm al #4 - 250 mcm",
+    "precio": 39.95,
+    "antes": 135.0,
+    "descuento": 0.704,
+    "url": "https://gt.epaenlinea.com/conector-perno-partido-250-mcm-al-4-250-mcm.html"
   },
   {
     "tienda": "EPA",
@@ -393,19 +409,19 @@
   },
   {
     "tienda": "EPA",
+    "nombre": "Número residencial plano 1, de 10.16cm",
+    "precio": 19.95,
+    "antes": 69.5,
+    "descuento": 0.713,
+    "url": "https://gt.epaenlinea.com/numero-residencial-plano-1-de-10-16cm.html"
+  },
+  {
+    "tienda": "EPA",
     "nombre": "Número residencial plano 9, de 10.16cm",
     "precio": 19.95,
     "antes": 69.5,
     "descuento": 0.713,
     "url": "https://gt.epaenlinea.com/numero-residencial-plano-9-de-10-16cm.html"
-  },
-  {
-    "tienda": "EPA",
-    "nombre": "Número residencial 6, latón sólido, acabado bronce del viejo mundo",
-    "precio": 19.95,
-    "antes": 69.5,
-    "descuento": 0.713,
-    "url": "https://gt.epaenlinea.com/numero-residencial-6-laton-solido-acabado-bronce-del-viejo-mundo.html"
   },
   {
     "tienda": "EPA",
@@ -438,6 +454,22 @@
     "antes": 125.0,
     "descuento": 0.724,
     "url": "https://gt.epaenlinea.com/organizador-de-tocador-clarity-plastico-transparente.html"
+  },
+  {
+    "tienda": "EPA",
+    "nombre": "Espejo rectangular 120 x 30cm (únicamente para retiro en tienda)",
+    "precio": 19.95,
+    "antes": 69.5,
+    "descuento": 0.713,
+    "url": "https://gt.epaenlinea.com/espejo-rectangular-120-x-30cm.html"
+  },
+  {
+    "tienda": "EPA",
+    "nombre": "Zócalo 1579, 2600 x 18 x 58mm. resistente al agua",
+    "precio": 29.95,
+    "antes": 99.95,
+    "descuento": 0.7,
+    "url": "https://gt.epaenlinea.com/rodapie-para-piso-1579-2600-x-18-x-58mm-resistente-al-agua.html"
   },
   {
     "tienda": "EPA",
@@ -569,11 +601,67 @@
   },
   {
     "tienda": "EPA",
-    "nombre": "Lámpara escritorio negro mate 33679-2",
-    "precio": 45.52,
-    "antes": 299.0,
-    "descuento": 0.848,
-    "url": "https://gt.epaenlinea.com/lampara-escritorio-negro-mate-33679-2.html"
+    "nombre": "Hub connect plástico yale",
+    "precio": 199.0,
+    "antes": 669.0,
+    "descuento": 0.703,
+    "url": "https://gt.epaenlinea.com/hub-connect-plastico-yale.html"
+  },
+  {
+    "tienda": "EPA",
+    "nombre": "Placa interruptor doble 3v roble negro, línea modular tyj",
+    "precio": 29.95,
+    "antes": 105.0,
+    "descuento": 0.715,
+    "url": "https://gt.epaenlinea.com/placa-interruptor-doble-3v-roble-negro-linea-modular-tyj.html"
+  },
+  {
+    "tienda": "EPA",
+    "nombre": "Placa t y j, modulos interruptor doble, 3v, negra plata, línea popular",
+    "precio": 19.95,
+    "antes": 69.5,
+    "descuento": 0.713,
+    "url": "https://gt.epaenlinea.com/placa-t-y-j-modulos-interruptor-doble-3v-negra-plata-linea-popular.html"
+  },
+  {
+    "tienda": "EPA",
+    "nombre": "Lámpara de pared solar moderna negro led 23800-2",
+    "precio": 59.52,
+    "antes": 199.0,
+    "descuento": 0.701,
+    "url": "https://gt.epaenlinea.com/lampara-de-pared-solar-moderna-negro-led-23800-2.html"
+  },
+  {
+    "tienda": "EPA",
+    "nombre": "Lámpara led exterior, pared, negro, 1 luz, 4w 100-240v, 3000k",
+    "precio": 59.52,
+    "antes": 199.0,
+    "descuento": 0.701,
+    "url": "https://gt.epaenlinea.com/lampara-led-exterior-pared-negro-1-luz-4w-100-240v-3000k.html"
+  },
+  {
+    "tienda": "EPA",
+    "nombre": "Bombillo led a60 e27 amarillo 120v e27 40mil h",
+    "precio": 9.95,
+    "antes": 34.5,
+    "descuento": 0.712,
+    "url": "https://gt.epaenlinea.com/bombillo-led-a60-e27-amarillo-120v-e27-40mil-h.html"
+  },
+  {
+    "tienda": "EPA",
+    "nombre": "Lámpara escritorio LED 5 W blanco 3000 K 33683-1",
+    "precio": 74.5,
+    "antes": 249.0,
+    "descuento": 0.701,
+    "url": "https://gt.epaenlinea.com/lampara-escritorio-led-5-w-blanco-3000-k-33683-1.html"
+  },
+  {
+    "tienda": "EPA",
+    "nombre": "Lámpara escritorio LED 2 W negro 4000 K 33682-2",
+    "precio": 74.5,
+    "antes": 249.0,
+    "descuento": 0.701,
+    "url": "https://gt.epaenlinea.com/lampara-escritorio-led-2-w-negro-4000-k-33682-2.html"
   },
   {
     "tienda": "EPA",
@@ -582,6 +670,38 @@
     "antes": 199.0,
     "descuento": 0.701,
     "url": "https://gt.epaenlinea.com/lampara-mesa-led-5-w-luz-disco-bluetooth-bocina-control-remoto-33684-2.html"
+  },
+  {
+    "tienda": "EPA",
+    "nombre": "Lámpara led escritorio blanco 1l 3w 5v 5000k",
+    "precio": 46.5,
+    "antes": 189.0,
+    "descuento": 0.754,
+    "url": "https://gt.epaenlinea.com/lampara-led-escritorio-blanco-1l-3w-5v-5000k.html"
+  },
+  {
+    "tienda": "EPA",
+    "nombre": "Lámpara mesa negro y dorado 33647-2",
+    "precio": 89.25,
+    "antes": 299.0,
+    "descuento": 0.702,
+    "url": "https://gt.epaenlinea.com/lampara-mesa-negro-y-dorado-33647-2.html"
+  },
+  {
+    "tienda": "EPA",
+    "nombre": "Lámpara De Mesa 1 Luz E27 Cilíndrica Tela Beige",
+    "precio": 74.5,
+    "antes": 249.0,
+    "descuento": 0.701,
+    "url": "https://gt.epaenlinea.com/lampara-de-mesa-1-luz-e27-cilindrica-tela-beige.html"
+  },
+  {
+    "tienda": "EPA",
+    "nombre": "Ventilador techo 52\" 3 aspas 1 luz níquel satinado designers lighting",
+    "precio": 419.0,
+    "antes": 1399.0,
+    "descuento": 0.701,
+    "url": "https://gt.epaenlinea.com/ventilador-techo-52-3-aspas-1-luz-niquel-satinado-designers-lighting.html"
   },
   {
     "tienda": "EPA",
@@ -638,6 +758,30 @@
     "antes": 219.0,
     "descuento": 0.728,
     "url": "https://gt.epaenlinea.com/lampara-arquitectonica-moderna-1-luz-e14-22657.html"
+  },
+  {
+    "tienda": "EPA",
+    "nombre": "Lámpara arquitectónica moderna 3 luces e14 22672",
+    "precio": 149.0,
+    "antes": 499.0,
+    "descuento": 0.701,
+    "url": "https://gt.epaenlinea.com/lampara-arquitectonica-moderna-3-luces-e14-22672.html"
+  },
+  {
+    "tienda": "EPA",
+    "nombre": "Lámpara arquitectónica moderna 1 luz e14 22670",
+    "precio": 59.52,
+    "antes": 199.0,
+    "descuento": 0.701,
+    "url": "https://gt.epaenlinea.com/lampara-arquitectonica-moderna-1-luz-e14-22670.html"
+  },
+  {
+    "tienda": "EPA",
+    "nombre": "Lámpara arquitectónica moderna 3 luces e27 32715",
+    "precio": 179.0,
+    "antes": 599.0,
+    "descuento": 0.701,
+    "url": "https://gt.epaenlinea.com/lampara-arquitectonica-moderna-3-luces-e27-32715.html"
   },
   {
     "tienda": "EPA",
@@ -774,6 +918,14 @@
     "antes": 249.0,
     "descuento": 0.701,
     "url": "https://gt.epaenlinea.com/luces-navidenas-led-copos-200-leds-12-6-m-luz-calida.html"
+  },
+  {
+    "tienda": "EPA",
+    "nombre": "Luces navideñas led copos 200 leds 12,6 m luz blanca",
+    "precio": 74.5,
+    "antes": 249.0,
+    "descuento": 0.701,
+    "url": "https://gt.epaenlinea.com/luces-navidenas-led-copos-200-leds-12-6-m-luz-blanca.html"
   },
   {
     "tienda": "EPA",
@@ -961,6 +1113,14 @@
   },
   {
     "tienda": "EPA",
+    "nombre": "Resistencia para ducha nd/optima electronica y optima musical",
+    "precio": 19.95,
+    "antes": 69.5,
+    "descuento": 0.713,
+    "url": "https://gt.epaenlinea.com/rresistencia-nd-optima-electronica-y-optima-music.html"
+  },
+  {
+    "tienda": "EPA",
     "nombre": "Hoja u caladora 2-3/4\" 14tpi",
     "precio": 4.26,
     "antes": 14.95,
@@ -1049,6 +1209,14 @@
   },
   {
     "tienda": "EPA",
+    "nombre": "Tornillo hexagonal 3 8x3 4\" inox 2 unidades",
+    "precio": 4.95,
+    "antes": 16.5,
+    "descuento": 0.7,
+    "url": "https://gt.epaenlinea.com/tornillo-hexagonal-3-8x3-4-inox-2u.html"
+  },
+  {
+    "tienda": "EPA",
     "nombre": "Tornillo hexagonal 1 4x1 2\" inox 5 unidades",
     "precio": 5.85,
     "antes": 19.5,
@@ -1105,14 +1273,6 @@
   },
   {
     "tienda": "EPA",
-    "nombre": "Taco 1-1/4'' negro de plastico para patas 4 piezas",
-    "precio": 4.5,
-    "antes": 15.5,
-    "descuento": 0.71,
-    "url": "https://gt.epaenlinea.com/taco-1-1-4-negro-de-plastico-para-patas-4-piezas.html"
-  },
-  {
-    "tienda": "EPA",
     "nombre": "Empotrable yeso led 1.7w 3.0k100v 265v 60hz blanco mate",
     "precio": 29.95,
     "antes": 199.0,
@@ -1121,11 +1281,27 @@
   },
   {
     "tienda": "EPA",
+    "nombre": "Ventilador de techo 54'' grand cayman onyx",
+    "precio": 749.0,
+    "antes": 2499.0,
+    "descuento": 0.7,
+    "url": "https://gt.epaenlinea.com/ventialdor-de-techo-54-grand-cayman-onyx.html"
+  },
+  {
+    "tienda": "EPA",
     "nombre": "Disco ceramica diamant continuo multipro 7'' 180x22x7mm",
     "precio": 27.5,
     "antes": 92.5,
     "descuento": 0.703,
     "url": "https://gt.epaenlinea.com/disco-ceramica-diamant-continuo-multipro-7-180x22x7mm.html"
+  },
+  {
+    "tienda": "EPA",
+    "nombre": "Disco concreto diamant segment multipro 7'' 180x2.2x10x35mm",
+    "precio": 29.95,
+    "antes": 99.95,
+    "descuento": 0.7,
+    "url": "https://gt.epaenlinea.com/disco-concreto-diamant-segment-multipro-7-180x2-2x10x35mm.html"
   },
   {
     "tienda": "EPA",
@@ -1201,6 +1377,22 @@
   },
   {
     "tienda": "EPA",
+    "nombre": "Soldador Inverter 130 A 120 V",
+    "precio": 299.0,
+    "antes": 999.0,
+    "descuento": 0.701,
+    "url": "https://gt.epaenlinea.com/soldador-inverter-130-a-120-v.html"
+  },
+  {
+    "tienda": "EPA",
+    "nombre": "Humydry, recambio premium, antihumedad neutro, 1kg",
+    "precio": 29.95,
+    "antes": 99.95,
+    "descuento": 0.7,
+    "url": "https://gt.epaenlinea.com/recarga-para-deshumedesedor-1000-gramos-sin-fragancia-neutro.html"
+  },
+  {
+    "tienda": "EPA",
     "nombre": "Sticker abedules",
     "precio": 99.95,
     "antes": 355.0,
@@ -1233,14 +1425,6 @@
   },
   {
     "tienda": "EPA",
-    "nombre": "Caja rect 12\" negra",
-    "precio": 119.0,
-    "antes": 399.0,
-    "descuento": 0.702,
-    "url": "https://gt.epaenlinea.com/caja-rect-12-negra.html"
-  },
-  {
-    "tienda": "EPA",
     "nombre": "Union conduflex 25 mm-1'' az /clip",
     "precio": 5.25,
     "antes": 17.95,
@@ -1257,11 +1441,11 @@
   },
   {
     "tienda": "EPA",
-    "nombre": "Reduccion h 1/2x1/4",
-    "precio": 9.95,
-    "antes": 42.5,
-    "descuento": 0.766,
-    "url": "https://gt.epaenlinea.com/reduccion-h-1-2x1-4.html"
+    "nombre": "Niple reduccion 3/8x1/4",
+    "precio": 5.5,
+    "antes": 19.95,
+    "descuento": 0.724,
+    "url": "https://gt.epaenlinea.com/niple-reduccion-3-8x1-4.html"
   },
   {
     "tienda": "EPA",
@@ -1393,19 +1577,19 @@
   },
   {
     "tienda": "EPA",
+    "nombre": "Brazo Blanco",
+    "precio": 19.95,
+    "antes": 69.5,
+    "descuento": 0.713,
+    "url": "https://gt.epaenlinea.com/brazo-blanco.html"
+  },
+  {
+    "tienda": "EPA",
     "nombre": "Pieza azulejo numero 9 azul 07x18",
     "precio": 7.65,
     "antes": 25.5,
     "descuento": 0.7,
     "url": "https://gt.epaenlinea.com/pieza-azulejo-numero-9-azul-07x18.html"
-  },
-  {
-    "tienda": "EPA",
-    "nombre": "Pieza azulejo numero 8 azul 07x18",
-    "precio": 7.65,
-    "antes": 25.5,
-    "descuento": 0.7,
-    "url": "https://gt.epaenlinea.com/pieza-azulejo-numero-8-azul-07x18.html"
   },
   {
     "tienda": "EPA",
@@ -1465,6 +1649,22 @@
   },
   {
     "tienda": "EPA",
+    "nombre": "Placa 3 módulos tipo cristal naranja Eagle Línea T&J",
+    "precio": 10.95,
+    "antes": 36.5,
+    "descuento": 0.7,
+    "url": "https://gt.epaenlinea.com/placa-tyj-naranja-3-modulos.html"
+  },
+  {
+    "tienda": "EPA",
+    "nombre": "Toma RJ45 Cat 5e negro Eagle Línea T&J modular",
+    "precio": 19.95,
+    "antes": 66.95,
+    "descuento": 0.702,
+    "url": "https://gt.epaenlinea.com/tjy-accesorio-toma-rj45-cat5-c.html"
+  },
+  {
+    "tienda": "EPA",
     "nombre": "Accesorio tyj boton pulsador t blanco",
     "precio": 6.85,
     "antes": 22.95,
@@ -1505,19 +1705,19 @@
   },
   {
     "tienda": "EPA",
+    "nombre": "tapon ciego black alpha",
+    "precio": 0.9,
+    "antes": 3.0,
+    "descuento": 0.7,
+    "url": "https://gt.epaenlinea.com/tapon-ciego-black-alpha.html"
+  },
+  {
+    "tienda": "EPA",
     "nombre": "INTERRUPTOR SENCILLO 16A",
     "precio": 4.26,
     "antes": 14.5,
     "descuento": 0.706,
     "url": "https://gt.epaenlinea.com/interruptor-sencillo-16a.html"
-  },
-  {
-    "tienda": "EPA",
-    "nombre": "PLACA 3 VENTANAS ROJO",
-    "precio": 4.5,
-    "antes": 18.95,
-    "descuento": 0.763,
-    "url": "https://gt.epaenlinea.com/placa-3-ventanas-rojo.html"
   },
   {
     "tienda": "EPA",
@@ -1609,22 +1809,6 @@
   },
   {
     "tienda": "EPA",
-    "nombre": "dimmer rotativo blanco",
-    "precio": 55.5,
-    "antes": 189.0,
-    "descuento": 0.706,
-    "url": "https://gt.epaenlinea.com/dimmer-rotativo-blanco.html"
-  },
-  {
-    "tienda": "EPA",
-    "nombre": "tapa ciega blanco",
-    "precio": 0.95,
-    "antes": 3.25,
-    "descuento": 0.708,
-    "url": "https://gt.epaenlinea.com/tapa-ciega-blanco.html"
-  },
-  {
-    "tienda": "EPA",
     "nombre": "interruptor sencillo visor bicolor",
     "precio": 11.5,
     "antes": 39.95,
@@ -1654,22 +1838,6 @@
     "antes": 129.0,
     "descuento": 0.733,
     "url": "https://gt.epaenlinea.com/panel-de-extension-para-puerta-plegable-6mm-wengue-vitral.html"
-  },
-  {
-    "tienda": "EPA",
-    "nombre": "Panel de extensión, 6mm, nogal",
-    "precio": 22.5,
-    "antes": 77.5,
-    "descuento": 0.71,
-    "url": "https://gt.epaenlinea.com/panel-de-extension-para-puerta-plegable-6mm-nogal.html"
-  },
-  {
-    "tienda": "EPA",
-    "nombre": "Tinte en polvo base aceite verde mate 1 oz",
-    "precio": 3.55,
-    "antes": 11.95,
-    "descuento": 0.703,
-    "url": "https://gt.epaenlinea.com/tinte-en-polvo-base-aceite-verde-mate-1-oz.html"
   },
   {
     "tienda": "EPA",
@@ -1758,6 +1926,14 @@
     "antes": 139.0,
     "descuento": 0.705,
     "url": "https://gt.siman.com/vestido-manga-corta-estampado-azul-navy-blazer-de-nia-104197329/p"
+  },
+  {
+    "tienda": "Tecnofácil",
+    "nombre": "Mueble de cocina color blanco con lavatrastos gris",
+    "precio": 1199.0,
+    "antes": 4499.0,
+    "descuento": 0.733,
+    "url": "https://www.tecnofacil.com.gt/mueble-de-cocina-color-blanco-con-lavatrastos-gris-abcd9d02"
   },
   {
     "tienda": "Max",
