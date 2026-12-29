@@ -487,7 +487,7 @@
 {"id": "elektra-gt-5004762", "fecha": "2026-10-27", "precio": 2299.0, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:46:58-06:00", "visto_hasta": "2026-12-28"}
 {"id": "elektra-gt-5004627", "fecha": "2026-10-27", "precio": 4999.0, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:46:58-06:00", "visto_hasta": "2026-11-02"}
 {"id": "elektra-gt-4003583", "fecha": "2026-10-27", "precio": 99.0, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:46:58-06:00", "visto_hasta": "2026-12-28"}
-{"id": "elektra-gt-4002541", "fecha": "2026-10-27", "precio": 749.0, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:46:58-06:00", "visto_hasta": "2026-12-23"}
+{"id": "elektra-gt-4002541", "fecha": "2026-10-27", "precio": 749.0, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:46:58-06:00", "visto_hasta": "2026-12-28"}
 {"id": "elektra-gt-4002531", "fecha": "2026-10-27", "precio": 59.0, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:46:58-06:00", "visto_hasta": "2026-12-28"}
 {"id": "elektra-gt-4001911", "fecha": "2026-10-27", "precio": 69.0, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:46:58-06:00", "visto_hasta": "2026-12-28"}
 {"id": "elektra-gt-4001541", "fecha": "2026-10-27", "precio": 89.0, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:46:58-06:00", "visto_hasta": "2026-12-28"}
@@ -1715,7 +1715,7 @@
 {"id": "elektra-gt-34007498", "fecha_inicio": "2026-11-10", "precio": 14999.0, "visto_hasta": "2026-11-27", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-34007495", "fecha_inicio": "2026-11-10", "precio": 8999.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-34007455", "fecha_inicio": "2026-11-10", "precio": 9999.0, "visto_hasta": "2026-11-16", "precio_unidad": null, "unidad": null}
-{"id": "elektra-gt-34007452", "fecha_inicio": "2026-11-10", "precio": 9999.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
+{"id": "elektra-gt-34007452", "fecha_inicio": "2026-11-10", "precio": 9999.0, "visto_hasta": "2026-12-27", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-34007444", "fecha_inicio": "2026-11-10", "precio": 11999.0, "visto_hasta": "2026-11-27", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-34005703", "fecha_inicio": "2026-11-10", "precio": 8999.0, "visto_hasta": "2026-11-25", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-14003542", "fecha_inicio": "2026-11-10", "precio": 2699.0, "visto_hasta": "2026-11-23", "precio_unidad": null, "unidad": null}
@@ -3542,7 +3542,7 @@
 {"id": "elektra-gt-20003562", "fecha_inicio": "2026-11-23", "precio": 5999.0, "visto_hasta": "2026-11-30", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-20003561", "fecha_inicio": "2026-11-23", "precio": 5299.0, "visto_hasta": "2026-11-23", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-20003552", "fecha_inicio": "2026-11-23", "precio": 5499.0, "visto_hasta": "2026-12-01", "precio_unidad": null, "unidad": null}
-{"id": "elektra-gt-20003551", "fecha_inicio": "2026-11-23", "precio": 3999.0, "visto_hasta": "2026-12-11", "precio_unidad": null, "unidad": null}
+{"id": "elektra-gt-20003551", "fecha_inicio": "2026-11-23", "precio": 3999.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-19002101", "fecha_inicio": "2026-11-23", "precio": 9299.0, "visto_hasta": "2026-11-30", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-19002091", "fecha_inicio": "2026-11-23", "precio": 7999.0, "visto_hasta": "2026-11-25", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-19002031", "fecha_inicio": "2026-11-23", "precio": 7399.0, "visto_hasta": "2026-11-25", "precio_unidad": null, "unidad": null}
@@ -4086,7 +4086,7 @@
 {"id": "elektra-gt-99002447", "fecha_inicio": "2026-12-01", "precio": 5799.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-99001832", "fecha_inicio": "2026-12-01", "precio": 9499.0, "visto_hasta": "2026-12-01", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-12003641", "fecha_inicio": "2026-12-01", "precio": 3599.0, "visto_hasta": "2026-12-23", "precio_unidad": null, "unidad": null}
-{"id": "elektra-gt-8004225", "fecha_inicio": "2026-12-01", "precio": 3599.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
+{"id": "elektra-gt-8004225", "fecha_inicio": "2026-12-01", "precio": 3599.0, "visto_hasta": "2026-12-27", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-8004199", "fecha_inicio": "2026-12-01", "precio": 4299.0, "visto_hasta": "2026-12-01", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-7005151", "fecha_inicio": "2026-12-01", "precio": 3999.0, "visto_hasta": "2026-12-03", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-7005059", "fecha_inicio": "2026-12-01", "precio": 1499.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
@@ -4366,7 +4366,7 @@
 {"id": "elektra-gt-32011760", "fecha_inicio": "2026-12-04", "precio": 149.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-32011746", "fecha_inicio": "2026-12-04", "precio": 289.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-31064380", "fecha_inicio": "2026-12-04", "precio": 1099.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
-{"id": "elektra-gt-34007684", "fecha_inicio": "2026-12-04", "precio": 12999.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
+{"id": "elektra-gt-34007684", "fecha_inicio": "2026-12-04", "precio": 12999.0, "visto_hasta": "2026-12-27", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-34007603", "fecha_inicio": "2026-12-04", "precio": 9999.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-1012003", "fecha_inicio": "2026-12-04", "precio": 1395.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-1012895", "fecha_inicio": "2026-12-04", "precio": 1995.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
@@ -4400,7 +4400,7 @@
 {"id": "elektra-gt-31063714", "fecha_inicio": "2026-12-04", "precio": 3599.0, "visto_hasta": "2026-12-07", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-31064405", "fecha_inicio": "2026-12-04", "precio": 13999.0, "visto_hasta": "2026-12-07", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-31063696", "fecha_inicio": "2026-12-04", "precio": 3599.0, "visto_hasta": "2026-12-07", "precio_unidad": null, "unidad": null}
-{"id": "elektra-gt-31064280", "fecha_inicio": "2026-12-04", "precio": 13699.0, "visto_hasta": "2026-12-18", "precio_unidad": null, "unidad": null}
+{"id": "elektra-gt-31064280", "fecha_inicio": "2026-12-04", "precio": 13699.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-31064279", "fecha_inicio": "2026-12-04", "precio": 12999.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-31064271", "fecha_inicio": "2026-12-04", "precio": 13699.0, "visto_hasta": "2026-12-08", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-11001701", "fecha_inicio": "2026-12-04", "precio": 899.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
@@ -4493,7 +4493,7 @@
 {"id": "elektra-gt-31062678", "fecha_inicio": "2026-12-07", "precio": 2399.0, "visto_hasta": "2026-12-14", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-10006687", "fecha_inicio": "2026-12-07", "precio": 129.0, "visto_hasta": "2026-12-14", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-99002334", "fecha_inicio": "2026-12-07", "precio": 1999.0, "visto_hasta": "2026-12-14", "precio_unidad": null, "unidad": null}
-{"id": "elektra-gt-5005172", "fecha_inicio": "2026-12-07", "precio": 4999.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
+{"id": "elektra-gt-5005172", "fecha_inicio": "2026-12-07", "precio": 4999.0, "visto_hasta": "2026-12-27", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-38002422", "fecha_inicio": "2026-12-07", "precio": 150.0, "visto_hasta": "2026-12-20", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-28011582", "fecha_inicio": "2026-12-08", "precio": 3099.0, "visto_hasta": "2026-12-20", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-31063503", "fecha_inicio": "2026-12-08", "precio": 1727.0, "visto_hasta": "2026-12-07", "precio_unidad": null, "unidad": null}
@@ -4735,14 +4735,14 @@
 {"id": "elektra-gt-31063503", "fecha_inicio": "2026-12-11", "precio": 1599.0, "visto_hasta": "2026-12-13", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-99002904", "fecha_inicio": "2026-12-12", "precio": 2895.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-6003685", "fecha_inicio": "2026-12-12", "precio": 2465.0, "visto_hasta": "2026-12-14", "precio_unidad": null, "unidad": null}
-{"id": "elektra-gt-99002593", "fecha_inicio": "2026-12-12", "precio": 3995.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
+{"id": "elektra-gt-99002593", "fecha_inicio": "2026-12-12", "precio": 3995.0, "visto_hasta": "2026-12-27", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-7004745", "fecha_inicio": "2026-12-12", "precio": 3795.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-7004677", "fecha_inicio": "2026-12-12", "precio": 3795.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-6003934", "fecha_inicio": "2026-12-12", "precio": 3295.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-6002582", "fecha_inicio": "2026-12-12", "precio": 2795.0, "visto_hasta": "2026-12-13", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-30004241", "fecha_inicio": "2026-12-14", "precio": 299.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-7005083", "fecha_inicio": "2026-12-14", "precio": 3299.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
-{"id": "elektra-gt-99002101", "fecha_inicio": "2026-12-14", "precio": 2299.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
+{"id": "elektra-gt-99002101", "fecha_inicio": "2026-12-14", "precio": 2299.0, "visto_hasta": "2026-12-27", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-99003098", "fecha_inicio": "2026-12-14", "precio": 2899.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-99003097", "fecha_inicio": "2026-12-14", "precio": 4299.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-99002881", "fecha_inicio": "2026-12-14", "precio": 1499.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
@@ -4975,7 +4975,7 @@
 {"id": "elektra-gt-23003471", "fecha_inicio": "2026-12-21", "precio": 2999.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-23003464", "fecha_inicio": "2026-12-21", "precio": 2799.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-851468", "fecha_inicio": "2026-12-21", "precio": 5999.0, "visto_hasta": "2026-12-23", "precio_unidad": null, "unidad": null}
-{"id": "elektra-gt-38002410", "fecha_inicio": "2026-12-21", "precio": 50.0, "visto_hasta": "2026-12-27", "precio_unidad": null, "unidad": null}
+{"id": "elektra-gt-38002410", "fecha_inicio": "2026-12-21", "precio": 50.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-38002392", "fecha_inicio": "2026-12-21", "precio": 2655.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-38002451", "fecha_inicio": "2026-12-21", "precio": 249.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-38002444", "fecha_inicio": "2026-12-21", "precio": 249.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
@@ -5083,15 +5083,15 @@
 {"id": "elektra-gt-99003272", "fecha_inicio": "2026-12-24", "precio": 2549.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-31063913", "fecha_inicio": "2026-12-24", "precio": 7999.0, "visto_hasta": "2026-12-24", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-31063913", "fecha_inicio": "2026-12-25", "precio": 9999.0, "visto_hasta": "2026-12-25", "precio_unidad": null, "unidad": null}
-{"id": "elektra-gt-14004642", "fecha_inicio": "2026-12-25", "precio": 5299.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
+{"id": "elektra-gt-14004642", "fecha_inicio": "2026-12-25", "precio": 5299.0, "visto_hasta": "2026-12-27", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-14003552", "fecha_inicio": "2026-12-25", "precio": 3799.0, "visto_hasta": "2026-12-27", "precio_unidad": null, "unidad": null}
-{"id": "elektra-gt-14003542", "fecha_inicio": "2026-12-25", "precio": 2899.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
-{"id": "elektra-gt-14004651", "fecha_inicio": "2026-12-25", "precio": 4499.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
-{"id": "elektra-gt-14004572", "fecha_inicio": "2026-12-25", "precio": 5299.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
-{"id": "elektra-gt-14004562", "fecha_inicio": "2026-12-25", "precio": 4599.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
-{"id": "elektra-gt-20001912", "fecha_inicio": "2026-12-25", "precio": 4899.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
+{"id": "elektra-gt-14003542", "fecha_inicio": "2026-12-25", "precio": 2899.0, "visto_hasta": "2026-12-27", "precio_unidad": null, "unidad": null}
+{"id": "elektra-gt-14004651", "fecha_inicio": "2026-12-25", "precio": 4499.0, "visto_hasta": "2026-12-27", "precio_unidad": null, "unidad": null}
+{"id": "elektra-gt-14004572", "fecha_inicio": "2026-12-25", "precio": 5299.0, "visto_hasta": "2026-12-27", "precio_unidad": null, "unidad": null}
+{"id": "elektra-gt-14004562", "fecha_inicio": "2026-12-25", "precio": 4599.0, "visto_hasta": "2026-12-27", "precio_unidad": null, "unidad": null}
+{"id": "elektra-gt-20001912", "fecha_inicio": "2026-12-25", "precio": 4899.0, "visto_hasta": "2026-12-27", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-31063913", "fecha_inicio": "2026-12-26", "precio": 7999.0, "visto_hasta": "2026-12-25", "precio_unidad": null, "unidad": null}
-{"id": "elektra-gt-31063913", "fecha_inicio": "2026-12-26", "precio": 9999.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
+{"id": "elektra-gt-31063913", "fecha_inicio": "2026-12-26", "precio": 9999.0, "visto_hasta": "2026-12-27", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-12003807", "fecha_inicio": "2026-12-28", "precio": 399.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-10006784", "fecha_inicio": "2026-12-28", "precio": 209.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-10006783", "fecha_inicio": "2026-12-28", "precio": 189.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
@@ -5105,3 +5105,18 @@
 {"id": "elektra-gt-10006688", "fecha_inicio": "2026-12-28", "precio": 899.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-10006678", "fecha_inicio": "2026-12-28", "precio": 1599.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
 {"id": "elektra-gt-14003552", "fecha_inicio": "2026-12-28", "precio": 2999.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
+{"id": "elektra-gt-99002101", "fecha_inicio": "2026-12-28", "precio": 1999.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
+{"id": "elektra-gt-99002593", "fecha_inicio": "2026-12-28", "precio": 4395.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
+{"id": "elektra-gt-8004225", "fecha_inicio": "2026-12-28", "precio": 3295.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
+{"id": "elektra-gt-8003721", "fecha_inicio": "2026-12-28", "precio": 3349.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
+{"id": "elektra-gt-31063838", "fecha_inicio": "2026-12-28", "precio": 9994.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
+{"id": "elektra-gt-31063913", "fecha_inicio": "2026-12-28", "precio": 7999.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
+{"id": "elektra-gt-34007684", "fecha_inicio": "2026-12-28", "precio": 10999.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
+{"id": "elektra-gt-34007452", "fecha_inicio": "2026-12-28", "precio": 8499.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
+{"id": "elektra-gt-14004642", "fecha_inicio": "2026-12-28", "precio": 4599.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
+{"id": "elektra-gt-14003542", "fecha_inicio": "2026-12-28", "precio": 2599.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
+{"id": "elektra-gt-14004651", "fecha_inicio": "2026-12-28", "precio": 3599.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
+{"id": "elektra-gt-14004572", "fecha_inicio": "2026-12-28", "precio": 4599.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
+{"id": "elektra-gt-14004562", "fecha_inicio": "2026-12-28", "precio": 3599.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
+{"id": "elektra-gt-5005172", "fecha_inicio": "2026-12-28", "precio": 4895.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
+{"id": "elektra-gt-20001912", "fecha_inicio": "2026-12-28", "precio": 3499.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
