@@ -4313,7 +4313,7 @@
 {"id": "walmart-gt-40500", "fecha": "2026-10-27", "precio": 126.0, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:48:19-06:00", "visto_hasta": "2026-11-15"}
 {"id": "walmart-gt-40499", "fecha": "2026-10-27", "precio": 38.5, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:48:19-06:00", "visto_hasta": "2026-12-28"}
 {"id": "walmart-gt-40496", "fecha": "2026-10-27", "precio": 53.25, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:48:19-06:00", "visto_hasta": "2026-12-29"}
-{"id": "walmart-gt-40493", "fecha": "2026-10-27", "precio": 35.5, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:48:19-06:00", "visto_hasta": "2026-12-29"}
+{"id": "walmart-gt-40493", "fecha": "2026-10-27", "precio": 35.5, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:48:19-06:00", "visto_hasta": "2026-12-28"}
 {"id": "walmart-gt-40491", "fecha": "2026-10-27", "precio": 35.5, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:48:19-06:00", "visto_hasta": "2026-12-28"}
 {"id": "walmart-gt-40489", "fecha": "2026-10-27", "precio": 126.0, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:48:19-06:00", "visto_hasta": "2026-11-15"}
 {"id": "walmart-gt-40488", "fecha": "2026-10-27", "precio": 36.2, "precio_unidad": null, "unidad": null, "visto_en": "2026-10-27T15:48:19-06:00", "visto_hasta": "2026-11-09"}
@@ -8882,7 +8882,7 @@
 {"id": "walmart-gt-67347", "fecha_inicio": "2026-11-07", "precio": 24.9, "visto_hasta": "2026-12-02", "precio_unidad": null, "unidad": null}
 {"id": "walmart-gt-59998", "fecha_inicio": "2026-11-07", "precio": 19.75, "visto_hasta": "2026-12-04", "precio_unidad": null, "unidad": null}
 {"id": "walmart-gt-44498", "fecha_inicio": "2026-11-07", "precio": 33.0, "visto_hasta": "2026-12-29", "precio_unidad": null, "unidad": null}
-{"id": "walmart-gt-26960", "fecha_inicio": "2026-11-07", "precio": 125.0, "visto_hasta": "2026-12-28", "precio_unidad": null, "unidad": null}
+{"id": "walmart-gt-26960", "fecha_inicio": "2026-11-07", "precio": 125.0, "visto_hasta": "2026-12-29", "precio_unidad": null, "unidad": null}
 {"id": "walmart-gt-58044", "fecha_inicio": "2026-11-07", "precio": 13.73, "visto_hasta": "2026-11-07", "precio_unidad": null, "unidad": null}
 {"id": "walmart-gt-7933", "fecha_inicio": "2026-11-07", "precio": 155.0, "visto_hasta": "2026-11-15", "precio_unidad": null, "unidad": null}
 {"id": "walmart-gt-83412", "fecha_inicio": "2026-11-07", "precio": 20.0, "visto_hasta": "2026-11-22", "precio_unidad": null, "unidad": null}
@@ -19079,3 +19079,4 @@
 {"id": "walmart-gt-46851", "fecha_inicio": "2026-12-29", "precio": 41.5, "visto_hasta": "2026-12-29", "precio_unidad": null, "unidad": null}
 {"id": "walmart-gt-40499", "fecha_inicio": "2026-12-29", "precio": 41.5, "visto_hasta": "2026-12-29", "precio_unidad": null, "unidad": null}
 {"id": "walmart-gt-33596", "fecha_inicio": "2026-12-29", "precio": 166.25, "visto_hasta": "2026-12-29", "precio_unidad": null, "unidad": null}
+{"id": "walmart-gt-40493", "fecha_inicio": "2026-12-29", "precio": 41.5, "visto_hasta": "2026-12-29", "precio_unidad": null, "unidad": null}
