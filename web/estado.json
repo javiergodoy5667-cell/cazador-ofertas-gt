@@ -1,25 +1,25 @@
 {
-  "ultima_corrida": "2026-12-30T07:38:14-06:00",
-  "duracion_seg": 432.9,
-  "productos_leidos": 44080,
+  "ultima_corrida": "2026-12-30T13:11:13-06:00",
+  "duracion_seg": 459.2,
+  "productos_leidos": 44329,
   "dias_historial": 65,
   "con_ean": {
-    "Elektra GT": 607,
-    "Cemaco": 2647,
-    "La Torre": 5596,
-    "Walmart GT": 5917,
-    "Simán": 2327,
-    "Tecnofácil": 927,
-    "Max": 1042
+    "Elektra GT": 606,
+    "La Torre": 5731,
+    "Walmart GT": 5924,
+    "Cemaco": 2760,
+    "Simán": 2290,
+    "Max": 1045,
+    "Tecnofácil": 929
   },
   "reporte_tiendas": {
     "Elektra GT": {
-      "productos": 864,
-      "con_ean": 607,
-      "dias_historial": 64
+      "productos": 862,
+      "con_ean": 606,
+      "dias_historial": 65
     },
     "Office Depot": {
-      "productos": 3415,
+      "productos": 3396,
       "con_ean": 0,
       "dias_historial": 64
     },
@@ -33,59 +33,59 @@
       "con_ean": 0,
       "dias_historial": 60
     },
-    "Cemaco": {
-      "productos": 5861,
-      "con_ean": 2647,
-      "dias_historial": 65
-    },
-    "La Torre": {
-      "productos": 5993,
-      "con_ean": 5596,
-      "dias_historial": 65
-    },
-    "Walmart GT": {
-      "productos": 5918,
-      "con_ean": 5917,
-      "dias_historial": 65
+    "PriceSmart": {
+      "productos": 464,
+      "con_ean": 0,
+      "dias_historial": 64
     },
     "EPA": {
       "productos": 9575,
       "con_ean": 0,
       "dias_historial": 64
     },
-    "PriceSmart": {
-      "productos": 541,
-      "con_ean": 0,
-      "dias_historial": 64
+    "La Torre": {
+      "productos": 5981,
+      "con_ean": 5731,
+      "dias_historial": 65
     },
-    "Simán": {
-      "productos": 5817,
-      "con_ean": 2327,
+    "Walmart GT": {
+      "productos": 5925,
+      "con_ean": 5924,
+      "dias_historial": 65
+    },
+    "Cemaco": {
+      "productos": 5862,
+      "con_ean": 2760,
       "dias_historial": 65
     },
     "Intelaf": {
-      "productos": 172,
+      "productos": 165,
       "con_ean": 0,
-      "dias_historial": 63
+      "dias_historial": 65
     },
-    "Tecnofácil": {
-      "productos": 2618,
-      "con_ean": 927,
-      "dias_historial": 64
+    "Simán": {
+      "productos": 5876,
+      "con_ean": 2290,
+      "dias_historial": 65
     },
     "Max": {
-      "productos": 2934,
-      "con_ean": 1042,
+      "productos": 2982,
+      "con_ean": 1045,
+      "dias_historial": 64
+    },
+    "Tecnofácil": {
+      "productos": 2762,
+      "con_ean": 929,
       "dias_historial": 64
     },
     "Novex": {
-      "productos": 44,
+      "productos": 151,
       "con_ean": 0,
       "dias_historial": 64
     }
   },
-  "coincidencias": 3817,
-  "antes_inflado": 1138,
+  "coincidencias": 3974,
+  "antes_inflado": 1124,
   "inflado_ejemplos": [
     {
       "nombre": "Ventilador de Pared Navia M018P",
@@ -120,20 +120,20 @@
       "url": "https://www.elektra.com.gt/minicomponente-vertical-lg-rnc9-5004423/p"
     },
     {
-      "nombre": "Procesador de Alimentos para 3 Tazas Color Negro",
-      "tienda": "Cemaco",
-      "antes": 229.99,
-      "precio": 229.99,
-      "max_otro": 196.0,
-      "url": "https://www.cemaco.com/procesador-de-3-tazas-negro-black-decker-1021884/p"
+      "nombre": "Aceite Vegetal Maíz Y Soya Ideal",
+      "tienda": "La Torre",
+      "antes": 41.5,
+      "precio": 41.5,
+      "max_otro": 32.5,
+      "url": "https://www.latorre.com.gt/aceite-vegetal-maiz-y-soya-ideal-2067180/p"
     }
   ],
   "ofertas_por_nivel": {
     "error": 2,
-    "muy_buena": 199,
+    "muy_buena": 223,
     "loca": 27,
-    "buena": 24,
-    "agotado": 229
+    "buena": 29,
+    "agotado": 232
   },
   "fuentes": {
     "recolectores.click": {
@@ -141,11 +141,11 @@
       "estado": "ROTA"
     },
     "recolectores.elektra": {
-      "productos": 915,
+      "productos": 912,
       "estado": "OK"
     },
     "recolectores.officedepot": {
-      "productos": 3668,
+      "productos": 3651,
       "estado": "OK"
     },
     "recolectores.lacuracao": {
@@ -156,44 +156,44 @@
       "productos": 60,
       "estado": "OK"
     },
-    "recolectores.cemaco": {
-      "productos": 6004,
-      "estado": "OK"
-    },
-    "recolectores.la_torre": {
-      "productos": 6007,
-      "estado": "OK"
-    },
-    "recolectores.walmart": {
-      "productos": 6002,
+    "recolectores.pricesmart": {
+      "productos": 487,
       "estado": "OK"
     },
     "recolectores.epa": {
       "productos": 9894,
       "estado": "OK"
     },
-    "recolectores.pricesmart": {
-      "productos": 567,
+    "recolectores.la_torre": {
+      "productos": 6049,
       "estado": "OK"
     },
-    "recolectores.siman": {
-      "productos": 6002,
+    "recolectores.walmart": {
+      "productos": 6008,
+      "estado": "OK"
+    },
+    "recolectores.cemaco": {
+      "productos": 6003,
       "estado": "OK"
     },
     "recolectores.intelaf": {
-      "productos": 235,
+      "productos": 225,
       "estado": "OK"
     },
-    "recolectores.tecnofacil": {
-      "productos": 2791,
+    "recolectores.siman": {
+      "productos": 6014,
       "estado": "OK"
     },
     "recolectores.max_gt": {
-      "productos": 3082,
+      "productos": 3152,
+      "estado": "OK"
+    },
+    "recolectores.tecnofacil": {
+      "productos": 2901,
       "estado": "OK"
     },
     "recolectores.novex": {
-      "productos": 48,
+      "productos": 151,
       "estado": "OK"
     }
   },
