@@ -27,39 +27,8 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:30-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "max-gt-90NR0JF7M00X20",
-    "tienda": "Max",
-    "nombre": "LAPTOP ASUS TUF A15 15.6\" FHD, AMD RYZEN 7-170, 16GB RAM, 512GB SSD, RTX 3050 (6GB) W11",
-    "categoria": "💻 Computación y videojuegos",
-    "url": "https://www.max.com.gt/laptop-asus-tuf-a15-15-6-fhd-amd-ryzen-7-170-16gb-ram-512gb-ssd-rtx-3050-6gb-w11-asus-90nr0jf7m00x20",
-    "imagen": "https://backoffice.max.com.gt/media/catalog/product/f/a/fa506ncg-hn184w_01.jpg",
-    "moneda": "GTQ",
-    "precio_actual": 11796.0,
-    "precio_referencia": 18995.0,
-    "precio_antes_tienda": 18995.0,
-    "descuento_real": 0.379,
-    "ahorro_q": 7199.0,
-    "minimo_historico": true,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "muy_buena",
-    "nivel_emoji": "⚡",
-    "nivel_label": "MUY BUENA",
-    "puntaje": 77.9,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:06-06:00",
-    "alerta_nueva": true
+    "visto_en": "2026-12-31T07:48:27-06:00",
+    "alerta_nueva": false
   },
   {
     "id": "siman-8470802",
@@ -88,8 +57,8 @@
     "puntaje": 75.9,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:37:46Z",
-    "visto_en": "2026-12-31T01:42:40-06:00",
+    "fin_oferta": "2027-12-31T13:41:17Z",
+    "visto_en": "2026-12-31T07:46:23-06:00",
     "alerta_nueva": true
   },
   {
@@ -120,7 +89,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:06-06:00",
+    "visto_en": "2026-12-31T07:48:54-06:00",
     "alerta_nueva": true
   },
   {
@@ -151,7 +120,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:06-06:00",
+    "visto_en": "2026-12-31T07:48:54-06:00",
     "alerta_nueva": true
   },
   {
@@ -182,7 +151,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:42:48-06:00",
+    "visto_en": "2026-12-31T07:46:38-06:00",
     "alerta_nueva": false
   },
   {
@@ -213,7 +182,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-01-04T06:00:00Z",
-    "visto_en": "2026-12-31T01:44:16-06:00",
+    "visto_en": "2026-12-31T07:47:48-06:00",
     "alerta_nueva": true
   },
   {
@@ -244,7 +213,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2029-01-02T00:00:00Z",
-    "visto_en": "2026-12-31T01:43:56-06:00",
+    "visto_en": "2026-12-31T07:47:29-06:00",
     "alerta_nueva": false
   },
   {
@@ -275,7 +244,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-31T00:00:00Z",
-    "visto_en": "2026-12-31T01:43:02-06:00",
+    "visto_en": "2026-12-31T07:46:51-06:00",
     "alerta_nueva": true
   },
   {
@@ -306,16 +275,47 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-31T00:00:00Z",
-    "visto_en": "2026-12-31T01:43:25-06:00",
+    "visto_en": "2026-12-31T07:47:19-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "walmart-gt-98992",
+    "tienda": "Walmart GT",
+    "nombre": "Sidra Wells manzana verde - 750 ml",
+    "categoria": "🍷 Licores",
+    "url": "https://www.walmart.com.gt/wells-sidra-manz-v-750-ml-6/p",
+    "imagen": "https://walmartgt.vteximg.com.br/arquivos/ids/852025/99236_01.jpg?v=638887104499000000",
+    "moneda": "GTQ",
+    "precio_actual": 15.0,
+    "precio_referencia": 30.0,
+    "precio_antes_tienda": 31.75,
+    "descuento_real": 0.5,
+    "ahorro_q": 15.0,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "loca",
+    "nivel_emoji": "🔥",
+    "nivel_label": "LOCA",
+    "puntaje": 60.3,
+    "disponible": true,
+    "modo_compra": "en_linea",
+    "fin_oferta": "2027-12-31T00:00:00Z",
+    "visto_en": "2026-12-31T07:47:54-06:00",
     "alerta_nueva": true
   },
   {
     "id": "tecnofacil-IR3001",
     "tienda": "Tecnofácil",
-    "nombre": "Black+Decker IR3001, Plancha IMPACT™ , Ceramic Glide™",
+    "nombre": "Black+Decker IR3001, Plancha IMPACT™, Ceramic Glide™",
     "categoria": "🍳 Electrodomésticos de cocina",
     "url": "https://www.tecnofacil.com.gt/black-decker-ir3001-plancha-impact-ceramic-glide-black-decker-ir3001",
-    "imagen": "https://backoffice.max.com.gt/media/catalog/product/i/r/ir3001_1.png?optimize=high&fit=bounds&height=&width=&format=jpeg",
+    "imagen": "https://backoffice.max.com.gt/media/catalog/product/i/r/ir3001_1.png",
     "moneda": "GTQ",
     "precio_actual": 299.0,
     "precio_referencia": 545.0,
@@ -346,7 +346,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:42:59-06:00",
+    "visto_en": "2026-12-31T07:46:43-06:00",
     "alerta_nueva": true
   },
   {
@@ -377,7 +377,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-29T00:00:00Z",
-    "visto_en": "2026-12-31T01:42:24-06:00",
+    "visto_en": "2026-12-31T07:46:10-06:00",
     "alerta_nueva": true
   },
   {
@@ -408,7 +408,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:30-06:00",
+    "visto_en": "2026-12-31T07:49:28-06:00",
     "alerta_nueva": false
   },
   {
@@ -439,7 +439,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:59-06:00",
+    "visto_en": "2026-12-31T07:48:35-06:00",
     "alerta_nueva": true
   },
   {
@@ -470,7 +470,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:36-06:00",
+    "visto_en": "2026-12-31T07:47:28-06:00",
     "alerta_nueva": true
   },
   {
@@ -501,7 +501,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:42:48-06:00",
+    "visto_en": "2026-12-31T07:46:38-06:00",
     "alerta_nueva": true
   },
   {
@@ -531,101 +531,8 @@
     "puntaje": 52.0,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-30T00:00:00Z",
-    "visto_en": "2026-12-31T01:42:32-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8990880",
-    "tienda": "Simán",
-    "nombre": "Camiseta gris para niño",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/camiseta-gris-para-nino-105265195/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8786225/105265310-IA.jpg?v=639305459897970000",
-    "moneda": "GTQ",
-    "precio_actual": 95.0,
-    "precio_referencia": 159.0,
-    "precio_antes_tienda": 159.0,
-    "descuento_real": 0.4025,
-    "ahorro_q": 64.0,
-    "minimo_historico": true,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "muy_buena",
-    "nivel_emoji": "⚡",
-    "nivel_label": "MUY BUENA",
-    "puntaje": 51.5,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:35:47Z",
-    "visto_en": "2026-12-31T01:45:38-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8990879",
-    "tienda": "Simán",
-    "nombre": "Camiseta azul para niño",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/camiseta-azul-para-nino-105265194/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8786200/105265305-IA.jpg?v=639305459881570000",
-    "moneda": "GTQ",
-    "precio_actual": 95.0,
-    "precio_referencia": 159.0,
-    "precio_antes_tienda": 159.0,
-    "descuento_real": 0.4025,
-    "ahorro_q": 64.0,
-    "minimo_historico": true,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "muy_buena",
-    "nivel_emoji": "⚡",
-    "nivel_label": "MUY BUENA",
-    "puntaje": 51.5,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:35:47Z",
-    "visto_en": "2026-12-31T01:45:38-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8990878",
-    "tienda": "Simán",
-    "nombre": "Camiseta azul para niño",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/camiseta-azul-para-nino-105265193/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8786175/105265299-IA.jpg?v=639305459866030000",
-    "moneda": "GTQ",
-    "precio_actual": 95.0,
-    "precio_referencia": 159.0,
-    "precio_antes_tienda": 159.0,
-    "descuento_real": 0.4025,
-    "ahorro_q": 64.0,
-    "minimo_historico": true,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "muy_buena",
-    "nivel_emoji": "⚡",
-    "nivel_label": "MUY BUENA",
-    "puntaje": 51.5,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:37:01Z",
-    "visto_en": "2026-12-31T01:45:38-06:00",
+    "fin_oferta": "2027-12-31T13:42:55Z",
+    "visto_en": "2026-12-31T07:46:18-06:00",
     "alerta_nueva": true
   },
   {
@@ -656,7 +563,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:28-06:00",
+    "visto_en": "2026-12-31T07:47:19-06:00",
     "alerta_nueva": false
   },
   {
@@ -687,7 +594,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:32-06:00",
+    "visto_en": "2026-12-31T07:47:24-06:00",
     "alerta_nueva": false
   },
   {
@@ -718,7 +625,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:19-06:00",
+    "visto_en": "2026-12-31T07:47:11-06:00",
     "alerta_nueva": false
   },
   {
@@ -749,7 +656,38 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:38-06:00",
+    "visto_en": "2026-12-31T07:49:36-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "tecnofacil-AS6077110F",
+    "tienda": "Tecnofácil",
+    "nombre": "Cepillo secador digital 4 en 1, Remington ONE",
+    "categoria": "🛒 Supermercado",
+    "url": "https://www.tecnofacil.com.gt/cepillo-secador-digital-4-en-1-remington-one-remington-as6077110f",
+    "imagen": "https://backoffice.max.com.gt/media/catalog/product/A/S/AS6077110F_1_1.jpg",
+    "moneda": "GTQ",
+    "precio_actual": 1196.0,
+    "precio_referencia": 1695.0,
+    "precio_antes_tienda": 1695.0,
+    "descuento_real": 0.2944,
+    "ahorro_q": 499.0,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "muy_buena",
+    "nivel_emoji": "⚡",
+    "nivel_label": "MUY BUENA",
+    "puntaje": 49.4,
+    "disponible": true,
+    "modo_compra": "en_linea",
+    "fin_oferta": null,
+    "visto_en": "2026-12-31T07:51:43-06:00",
     "alerta_nueva": true
   },
   {
@@ -780,7 +718,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:42:35-06:00",
+    "visto_en": "2026-12-31T07:46:23-06:00",
     "alerta_nueva": true
   },
   {
@@ -811,7 +749,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-01-04T06:00:00Z",
-    "visto_en": "2026-12-31T01:44:04-06:00",
+    "visto_en": "2026-12-31T07:47:37-06:00",
     "alerta_nueva": true
   },
   {
@@ -842,8 +780,39 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:34-06:00",
+    "visto_en": "2026-12-31T07:48:32-06:00",
     "alerta_nueva": false
+  },
+  {
+    "id": "tecnofacil-AS9350110F",
+    "tienda": "Tecnofácil",
+    "nombre": "Estilizador de aire Remington Gloss",
+    "categoria": "🛒 Supermercado",
+    "url": "https://www.tecnofacil.com.gt/estilizador-de-aire-remington-gloss-remington-as9350110f",
+    "imagen": "https://backoffice.max.com.gt/media/catalog/product/A/S/AS9350110F_1_1.jpg",
+    "moneda": "GTQ",
+    "precio_actual": 396.0,
+    "precio_referencia": 599.0,
+    "precio_antes_tienda": 695.0,
+    "descuento_real": 0.3389,
+    "ahorro_q": 203.0,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "muy_buena",
+    "nivel_emoji": "⚡",
+    "nivel_label": "MUY BUENA",
+    "puntaje": 47.9,
+    "disponible": true,
+    "modo_compra": "en_linea",
+    "fin_oferta": null,
+    "visto_en": "2026-12-31T07:51:43-06:00",
+    "alerta_nueva": true
   },
   {
     "id": "epa-GT-1666165",
@@ -873,7 +842,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:19-06:00",
+    "visto_en": "2026-12-31T07:47:11-06:00",
     "alerta_nueva": false
   },
   {
@@ -904,7 +873,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:32-06:00",
+    "visto_en": "2026-12-31T07:49:30-06:00",
     "alerta_nueva": true
   },
   {
@@ -935,7 +904,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:42-06:00",
+    "visto_en": "2026-12-31T07:48:40-06:00",
     "alerta_nueva": true
   },
   {
@@ -966,7 +935,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:19-06:00",
+    "visto_en": "2026-12-31T07:47:11-06:00",
     "alerta_nueva": false
   },
   {
@@ -997,7 +966,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:34-06:00",
+    "visto_en": "2026-12-31T07:47:26-06:00",
     "alerta_nueva": true
   },
   {
@@ -1028,7 +997,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:07-06:00",
+    "visto_en": "2026-12-31T07:46:55-06:00",
     "alerta_nueva": true
   },
   {
@@ -1059,38 +1028,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:07-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "epa-GT-1439047",
-    "tienda": "EPA",
-    "nombre": "Lijadora orbital aleatoria 5\" 330w craftsman",
-    "categoria": "🔧 Ferretería y herramientas",
-    "url": "https://gt.epaenlinea.com/lijadora-orbital-aleatoria-5-330w-craftsman.html",
-    "imagen": "https://gt.epaenlinea.com/media/catalog/product/cache/200d1c1e4e9e1e0b76530de77567e779/8/2/82076f24-74e0-4131-afd0-7569aaf4583f.jpg",
-    "moneda": "GTQ",
-    "precio_actual": 325.0,
-    "precio_referencia": 487.0,
-    "precio_antes_tienda": 649.0,
-    "descuento_real": 0.3326,
-    "ahorro_q": 162.0,
-    "minimo_historico": true,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "muy_buena",
-    "nivel_emoji": "⚡",
-    "nivel_label": "MUY BUENA",
-    "puntaje": 46.5,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:38-06:00",
+    "visto_en": "2026-12-31T07:46:55-06:00",
     "alerta_nueva": true
   },
   {
@@ -1121,7 +1059,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:40-06:00",
+    "visto_en": "2026-12-31T07:48:38-06:00",
     "alerta_nueva": true
   },
   {
@@ -1152,7 +1090,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:58-06:00",
+    "visto_en": "2026-12-31T07:47:51-06:00",
     "alerta_nueva": true
   },
   {
@@ -1183,7 +1121,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:34-06:00",
+    "visto_en": "2026-12-31T07:47:26-06:00",
     "alerta_nueva": true
   },
   {
@@ -1214,8 +1152,39 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:38-06:00",
+    "visto_en": "2026-12-31T07:48:36-06:00",
     "alerta_nueva": false
+  },
+  {
+    "id": "tecnofacil-EC8930",
+    "tienda": "Tecnofácil",
+    "nombre": "Secadora para Cabello con Tecnología de Aire Iónico",
+    "categoria": "🧊 Línea blanca",
+    "url": "https://www.tecnofacil.com.gt/secadora-para-cabello-con-tecnologia-de-aire-ionico-remington-ec8930",
+    "imagen": "https://backoffice.max.com.gt/media/catalog/product/E/C/EC8930_1_1072025163215.jpg",
+    "moneda": "GTQ",
+    "precio_actual": 896.0,
+    "precio_referencia": 1249.0,
+    "precio_antes_tienda": 1395.0,
+    "descuento_real": 0.2826,
+    "ahorro_q": 353.0,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "muy_buena",
+    "nivel_emoji": "⚡",
+    "nivel_label": "MUY BUENA",
+    "puntaje": 45.3,
+    "disponible": true,
+    "modo_compra": "en_linea",
+    "fin_oferta": null,
+    "visto_en": "2026-12-31T07:51:41-06:00",
+    "alerta_nueva": true
   },
   {
     "id": "cemaco-103546560",
@@ -1245,7 +1214,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-01-26T06:00:00Z",
-    "visto_en": "2026-12-31T01:43:53-06:00",
+    "visto_en": "2026-12-31T07:47:26-06:00",
     "alerta_nueva": false
   },
   {
@@ -1276,7 +1245,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:12-06:00",
+    "visto_en": "2026-12-31T07:48:08-06:00",
     "alerta_nueva": true
   },
   {
@@ -1307,7 +1276,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-01-04T06:00:00Z",
-    "visto_en": "2026-12-31T01:44:10-06:00",
+    "visto_en": "2026-12-31T07:47:43-06:00",
     "alerta_nueva": true
   },
   {
@@ -1338,7 +1307,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:52-06:00",
+    "visto_en": "2026-12-31T07:47:44-06:00",
     "alerta_nueva": true
   },
   {
@@ -1369,7 +1338,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:40-06:00",
+    "visto_en": "2026-12-31T07:48:38-06:00",
     "alerta_nueva": true
   },
   {
@@ -1400,7 +1369,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:40-06:00",
+    "visto_en": "2026-12-31T07:48:38-06:00",
     "alerta_nueva": true
   },
   {
@@ -1431,7 +1400,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:12-06:00",
+    "visto_en": "2026-12-31T07:48:08-06:00",
     "alerta_nueva": true
   },
   {
@@ -1462,7 +1431,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:38-06:00",
+    "visto_en": "2026-12-31T07:49:36-06:00",
     "alerta_nueva": true
   },
   {
@@ -1493,7 +1462,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:42:35-06:00",
+    "visto_en": "2026-12-31T07:46:22-06:00",
     "alerta_nueva": true
   },
   {
@@ -1524,7 +1493,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:42:58-06:00",
+    "visto_en": "2026-12-31T07:46:47-06:00",
     "alerta_nueva": false
   },
   {
@@ -1555,7 +1524,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:32-06:00",
+    "visto_en": "2026-12-31T07:49:30-06:00",
     "alerta_nueva": true
   },
   {
@@ -1586,7 +1555,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:09-06:00",
+    "visto_en": "2026-12-31T07:46:57-06:00",
     "alerta_nueva": false
   },
   {
@@ -1617,7 +1586,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:50-06:00",
+    "visto_en": "2026-12-31T07:47:42-06:00",
     "alerta_nueva": true
   },
   {
@@ -1648,7 +1617,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:32-06:00",
+    "visto_en": "2026-12-31T07:49:30-06:00",
     "alerta_nueva": true
   },
   {
@@ -1679,7 +1648,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:32-06:00",
+    "visto_en": "2026-12-31T07:49:30-06:00",
     "alerta_nueva": true
   },
   {
@@ -1710,7 +1679,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:48-06:00",
+    "visto_en": "2026-12-31T07:47:40-06:00",
     "alerta_nueva": true
   },
   {
@@ -1741,7 +1710,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:32-06:00",
+    "visto_en": "2026-12-31T07:49:30-06:00",
     "alerta_nueva": true
   },
   {
@@ -1772,7 +1741,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:26-06:00",
+    "visto_en": "2026-12-31T07:48:23-06:00",
     "alerta_nueva": false
   },
   {
@@ -1803,7 +1772,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:40-06:00",
+    "visto_en": "2026-12-31T07:48:38-06:00",
     "alerta_nueva": false
   },
   {
@@ -1834,22 +1803,22 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:32-06:00",
+    "visto_en": "2026-12-31T07:49:30-06:00",
     "alerta_nueva": true
   },
   {
-    "id": "epa-GT-0818042",
-    "tienda": "EPA",
-    "nombre": "Maceta Viena 16 Terracota",
-    "categoria": "🛒 Supermercado",
-    "url": "https://gt.epaenlinea.com/maceta-viena-16-terracota.html",
-    "imagen": "https://gt.epaenlinea.com/media/catalog/product/cache/200d1c1e4e9e1e0b76530de77567e779/a/5/a55e262d-0a7d-4323-bf38-fe157581edce.jpg",
+    "id": "max-gt-5b8b7157",
+    "tienda": "Max",
+    "nombre": "Acrilico - Organizador de Papeles Transparente Pequeño",
+    "categoria": "🛏️ Hogar y muebles",
+    "url": "https://www.max.com.gt/acrilico-organizador-de-papeles-transparente-pequeno-5b8b7157",
+    "imagen": "https://backoffice.max.com.gt/media/catalog/product/0/7/079b07f18b1aae81.png",
     "moneda": "GTQ",
-    "precio_actual": 29.5,
-    "precio_referencia": 44.23,
-    "precio_antes_tienda": 58.95,
-    "descuento_real": 0.333,
-    "ahorro_q": 14.73,
+    "precio_actual": 45.0,
+    "precio_referencia": 67.31,
+    "precio_antes_tienda": 67.31,
+    "descuento_real": 0.3315,
+    "ahorro_q": 22.31,
     "minimo_historico": true,
     "sin_historial": false,
     "fuente_referencia": "historial",
@@ -1865,7 +1834,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:32-06:00",
+    "visto_en": "2026-12-31T07:52:15-06:00",
     "alerta_nueva": true
   },
   {
@@ -1895,8 +1864,8 @@
     "puntaje": 43.5,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:43:30Z",
-    "visto_en": "2026-12-31T01:43:31-06:00",
+    "fin_oferta": "2027-12-28T00:00:00Z",
+    "visto_en": "2026-12-31T07:47:24-06:00",
     "alerta_nueva": true
   },
   {
@@ -1927,7 +1896,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:10-06:00",
+    "visto_en": "2026-12-31T07:48:06-06:00",
     "alerta_nueva": true
   },
   {
@@ -1958,7 +1927,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:44-06:00",
+    "visto_en": "2026-12-31T07:47:36-06:00",
     "alerta_nueva": true
   },
   {
@@ -1989,7 +1958,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:13-06:00",
+    "visto_en": "2026-12-31T07:49:10-06:00",
     "alerta_nueva": true
   },
   {
@@ -2020,7 +1989,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:13-06:00",
+    "visto_en": "2026-12-31T07:49:10-06:00",
     "alerta_nueva": true
   },
   {
@@ -2051,38 +2020,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:40-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "epa-GT-1032016",
-    "tienda": "EPA",
-    "nombre": "Cajuela para motocicleta 30 lts maxforza",
-    "categoria": "⚽ Deportes, bicis y motos",
-    "url": "https://gt.epaenlinea.com/cajuela-para-motocicleta-30-lts-maxforza.html",
-    "imagen": "https://gt.epaenlinea.com/media/catalog/product/cache/200d1c1e4e9e1e0b76530de77567e779/4/2/427aedd8-c47c-4b6f-9af8-730a840823ca.jpg",
-    "moneda": "GTQ",
-    "precio_actual": 155.0,
-    "precio_referencia": 227.0,
-    "precio_antes_tienda": 299.0,
-    "descuento_real": 0.3172,
-    "ahorro_q": 72.0,
-    "minimo_historico": true,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "muy_buena",
-    "nivel_emoji": "⚡",
-    "nivel_label": "MUY BUENA",
-    "puntaje": 43.2,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:50-06:00",
+    "visto_en": "2026-12-31T07:47:32-06:00",
     "alerta_nueva": true
   },
   {
@@ -2113,7 +2051,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:38-06:00",
+    "visto_en": "2026-12-31T07:48:36-06:00",
     "alerta_nueva": true
   },
   {
@@ -2143,8 +2081,39 @@
     "puntaje": 43.1,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:44:01Z",
-    "visto_en": "2026-12-31T01:44:03-06:00",
+    "fin_oferta": "2027-12-31T00:00:00Z",
+    "visto_en": "2026-12-31T07:48:00-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "tecnofacil-S31A",
+    "tienda": "Tecnofácil",
+    "nombre": "Plancha de Cabello Remington con Extracto de Colageno y Biotina",
+    "categoria": "📦 Otros",
+    "url": "https://www.tecnofacil.com.gt/plancha-de-cabello-remington-con-extracto-de-colageno-y-biotina-remington-s31a",
+    "imagen": "https://backoffice.max.com.gt/media/catalog/product/h/e/hero-1_-plancha-alisadora-biotina.jpg",
+    "moneda": "GTQ",
+    "precio_actual": 496.0,
+    "precio_referencia": 699.0,
+    "precio_antes_tienda": 825.0,
+    "descuento_real": 0.2904,
+    "ahorro_q": 203.0,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "muy_buena",
+    "nivel_emoji": "⚡",
+    "nivel_label": "MUY BUENA",
+    "puntaje": 43.1,
+    "disponible": true,
+    "modo_compra": "en_linea",
+    "fin_oferta": null,
+    "visto_en": "2026-12-31T07:51:42-06:00",
     "alerta_nueva": true
   },
   {
@@ -2175,7 +2144,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:56-06:00",
+    "visto_en": "2026-12-31T07:47:49-06:00",
     "alerta_nueva": true
   },
   {
@@ -2206,7 +2175,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:54-06:00",
+    "visto_en": "2026-12-31T07:47:46-06:00",
     "alerta_nueva": true
   },
   {
@@ -2237,7 +2206,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:54-06:00",
+    "visto_en": "2026-12-31T07:47:46-06:00",
     "alerta_nueva": true
   },
   {
@@ -2268,7 +2237,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:40-06:00",
+    "visto_en": "2026-12-31T07:48:38-06:00",
     "alerta_nueva": true
   },
   {
@@ -2277,7 +2246,7 @@
     "nombre": "Extractor de Jugos Black+Decker JMBD3181, Separador para pulpa de capacidad extra grande",
     "categoria": "🍳 Electrodomésticos de cocina",
     "url": "https://www.tecnofacil.com.gt/extractor-de-jugos-black-decker-jmbd3181-separador-para-pulpa-de-capacidad-extra-grande",
-    "imagen": "https://backoffice.max.com.gt/media/catalog/product/j/m/jmbd3181_1.png?optimize=high&fit=bounds&height=&width=&format=jpeg",
+    "imagen": "https://backoffice.max.com.gt/media/catalog/product/j/m/jmbd3181_1.png",
     "moneda": "GTQ",
     "precio_actual": 749.0,
     "precio_referencia": 1145.0,
@@ -2288,6 +2257,11 @@
     "sin_historial": false,
     "fuente_referencia": "historial",
     "mercado": [
+      {
+        "tienda": "Cemaco",
+        "precio": 899.99,
+        "url": "https://www.cemaco.com/extractor-de-jugos-500-watts-black-decker-972612/p"
+      },
       {
         "tienda": "Max",
         "precio": 899.0,
@@ -2308,7 +2282,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:42:57-06:00",
+    "visto_en": "2026-12-31T07:46:41-06:00",
     "alerta_nueva": true
   },
   {
@@ -2339,7 +2313,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:00-06:00",
+    "visto_en": "2026-12-31T07:48:58-06:00",
     "alerta_nueva": true
   },
   {
@@ -2370,7 +2344,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:13-06:00",
+    "visto_en": "2026-12-31T07:49:10-06:00",
     "alerta_nueva": true
   },
   {
@@ -2401,7 +2375,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:13-06:00",
+    "visto_en": "2026-12-31T07:49:10-06:00",
     "alerta_nueva": true
   },
   {
@@ -2432,286 +2406,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:40-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8990797",
-    "tienda": "Simán",
-    "nombre": "Camisa blanca para niño",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/camisa-blanca-para-nino-105265089/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8858795/105265118-IA.jpg?v=639320022595400000",
-    "moneda": "GTQ",
-    "precio_actual": 146.3,
-    "precio_referencia": 209.0,
-    "precio_antes_tienda": 209.0,
-    "descuento_real": 0.3,
-    "ahorro_q": 62.7,
-    "minimo_historico": true,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "muy_buena",
-    "nivel_emoji": "⚡",
-    "nivel_label": "MUY BUENA",
-    "puntaje": 41.3,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:45:36Z",
-    "visto_en": "2026-12-31T01:45:38-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8990773",
-    "tienda": "Simán",
-    "nombre": "Camisa celeste rayada para niño",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/camisa-celeste-rayada-para-nino-105265091/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8858815/105265122-IA.jpg?v=639320022607970000",
-    "moneda": "GTQ",
-    "precio_actual": 146.3,
-    "precio_referencia": 209.0,
-    "precio_antes_tienda": 209.0,
-    "descuento_real": 0.3,
-    "ahorro_q": 62.7,
-    "minimo_historico": true,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "muy_buena",
-    "nivel_emoji": "⚡",
-    "nivel_label": "MUY BUENA",
-    "puntaje": 41.3,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:45:38Z",
-    "visto_en": "2026-12-31T01:45:40-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8990772",
-    "tienda": "Simán",
-    "nombre": "Camisa verde rayada para niño",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/camisa-verde-rayada-para-nino-105265090/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8858805/105265120-IA.jpg?v=639320022601270000",
-    "moneda": "GTQ",
-    "precio_actual": 146.3,
-    "precio_referencia": 209.0,
-    "precio_antes_tienda": 209.0,
-    "descuento_real": 0.3,
-    "ahorro_q": 62.7,
-    "minimo_historico": true,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "muy_buena",
-    "nivel_emoji": "⚡",
-    "nivel_label": "MUY BUENA",
-    "puntaje": 41.3,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:45:38Z",
-    "visto_en": "2026-12-31T01:45:40-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8990770",
-    "tienda": "Simán",
-    "nombre": "Camisa celeste para niño",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/camisa-celeste-para-nino-105265088/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8858785/105265116-IA.jpg?v=639320022588930000",
-    "moneda": "GTQ",
-    "precio_actual": 146.3,
-    "precio_referencia": 209.0,
-    "precio_antes_tienda": 209.0,
-    "descuento_real": 0.3,
-    "ahorro_q": 62.7,
-    "minimo_historico": true,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "muy_buena",
-    "nivel_emoji": "⚡",
-    "nivel_label": "MUY BUENA",
-    "puntaje": 41.3,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:45:38Z",
-    "visto_en": "2026-12-31T01:45:40-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8990776",
-    "tienda": "Simán",
-    "nombre": "Camisa azul para niño",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/camisa-azul-para-nino-105265094/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8858845/105265129-IA.jpg?v=639320022628400000",
-    "moneda": "GTQ",
-    "precio_actual": 111.3,
-    "precio_referencia": 159.0,
-    "precio_antes_tienda": 159.0,
-    "descuento_real": 0.3,
-    "ahorro_q": 47.7,
-    "minimo_historico": true,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "muy_buena",
-    "nivel_emoji": "⚡",
-    "nivel_label": "MUY BUENA",
-    "puntaje": 41.0,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:45:38Z",
-    "visto_en": "2026-12-31T01:45:40-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8990775",
-    "tienda": "Simán",
-    "nombre": "Camisa celeste para niño",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/camisa-celeste-para-nino-105265093/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8858835/105265126-IA.jpg?v=639320022621900000",
-    "moneda": "GTQ",
-    "precio_actual": 111.3,
-    "precio_referencia": 159.0,
-    "precio_antes_tienda": 159.0,
-    "descuento_real": 0.3,
-    "ahorro_q": 47.7,
-    "minimo_historico": true,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "muy_buena",
-    "nivel_emoji": "⚡",
-    "nivel_label": "MUY BUENA",
-    "puntaje": 41.0,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:45:38Z",
-    "visto_en": "2026-12-31T01:45:40-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8990792",
-    "tienda": "Simán",
-    "nombre": "Set de tirantes y corbatín azul para niño",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/set-de-tirantes-y-corbatin-azul-para-nino-105265110/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8814661/105265158--1-.jpg?v=639311552382870000",
-    "moneda": "GTQ",
-    "precio_actual": 90.3,
-    "precio_referencia": 129.0,
-    "precio_antes_tienda": 129.0,
-    "descuento_real": 0.3,
-    "ahorro_q": 38.7,
-    "minimo_historico": true,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "muy_buena",
-    "nivel_emoji": "⚡",
-    "nivel_label": "MUY BUENA",
-    "puntaje": 40.8,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:44:11Z",
-    "visto_en": "2026-12-31T01:45:38-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8990791",
-    "tienda": "Simán",
-    "nombre": "Set de tirantes y corbatín negro para niño",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/set-de-tirantes-y-corbatin-negro-para-nino-105265109/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8814656/105265157--1-.jpg?v=639311552378500000",
-    "moneda": "GTQ",
-    "precio_actual": 90.3,
-    "precio_referencia": 129.0,
-    "precio_antes_tienda": 129.0,
-    "descuento_real": 0.3,
-    "ahorro_q": 38.7,
-    "minimo_historico": true,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "muy_buena",
-    "nivel_emoji": "⚡",
-    "nivel_label": "MUY BUENA",
-    "puntaje": 40.8,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:44:11Z",
-    "visto_en": "2026-12-31T01:45:38-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8990781",
-    "tienda": "Simán",
-    "nombre": "Camiseta blanca tipo polo para niño",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/camiseta-blanca-tipo-polo-para-nino-105265099/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8858855/105265139-IA.jpg?v=639320022634870000",
-    "moneda": "GTQ",
-    "precio_actual": 90.3,
-    "precio_referencia": 129.0,
-    "precio_antes_tienda": 129.0,
-    "descuento_real": 0.3,
-    "ahorro_q": 38.7,
-    "minimo_historico": true,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "muy_buena",
-    "nivel_emoji": "⚡",
-    "nivel_label": "MUY BUENA",
-    "puntaje": 40.8,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:45:36Z",
-    "visto_en": "2026-12-31T01:45:38-06:00",
+    "visto_en": "2026-12-31T07:48:38-06:00",
     "alerta_nueva": true
   },
   {
@@ -2742,7 +2437,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:30-06:00",
+    "visto_en": "2026-12-31T07:49:28-06:00",
     "alerta_nueva": true
   },
   {
@@ -2773,7 +2468,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:54-06:00",
+    "visto_en": "2026-12-31T07:47:46-06:00",
     "alerta_nueva": true
   },
   {
@@ -2804,7 +2499,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:07-06:00",
+    "visto_en": "2026-12-31T07:46:55-06:00",
     "alerta_nueva": true
   },
   {
@@ -2835,7 +2530,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-01-04T06:00:00Z",
-    "visto_en": "2026-12-31T01:43:53-06:00",
+    "visto_en": "2026-12-31T07:47:26-06:00",
     "alerta_nueva": true
   },
   {
@@ -2866,7 +2561,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:07-06:00",
+    "visto_en": "2026-12-31T07:46:55-06:00",
     "alerta_nueva": true
   },
   {
@@ -2896,8 +2591,8 @@
     "puntaje": 36.8,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:43:37Z",
-    "visto_en": "2026-12-31T01:43:38-06:00",
+    "fin_oferta": "2027-12-31T13:47:38Z",
+    "visto_en": "2026-12-31T07:47:39-06:00",
     "alerta_nueva": true
   },
   {
@@ -2928,7 +2623,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-30T00:00:00Z",
-    "visto_en": "2026-12-31T01:43:27-06:00",
+    "visto_en": "2026-12-31T07:47:21-06:00",
     "alerta_nueva": true
   },
   {
@@ -2959,7 +2654,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-30T00:00:00Z",
-    "visto_en": "2026-12-31T01:43:37-06:00",
+    "visto_en": "2026-12-31T07:47:37-06:00",
     "alerta_nueva": true
   },
   {
@@ -2990,7 +2685,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:56-06:00",
+    "visto_en": "2026-12-31T07:47:49-06:00",
     "alerta_nueva": true
   },
   {
@@ -3021,7 +2716,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-30T00:00:00Z",
-    "visto_en": "2026-12-31T01:43:27-06:00",
+    "visto_en": "2026-12-31T07:47:21-06:00",
     "alerta_nueva": true
   },
   {
@@ -3052,7 +2747,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-30T00:00:00Z",
-    "visto_en": "2026-12-31T01:43:28-06:00",
+    "visto_en": "2026-12-31T07:47:22-06:00",
     "alerta_nueva": true
   },
   {
@@ -3082,8 +2777,8 @@
     "puntaje": 35.7,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:40:23Z",
-    "visto_en": "2026-12-31T01:43:38-06:00",
+    "fin_oferta": "2027-12-31T13:47:38Z",
+    "visto_en": "2026-12-31T07:47:39-06:00",
     "alerta_nueva": true
   },
   {
@@ -3113,8 +2808,8 @@
     "puntaje": 35.7,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:40:24Z",
-    "visto_en": "2026-12-31T01:43:38-06:00",
+    "fin_oferta": "2027-12-31T13:47:38Z",
+    "visto_en": "2026-12-31T07:47:39-06:00",
     "alerta_nueva": true
   },
   {
@@ -3145,7 +2840,69 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:03-06:00",
+    "visto_en": "2026-12-31T07:47:58-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "tecnofacil-S8930",
+    "tienda": "Tecnofácil",
+    "nombre": "Plancha de Cabello Remington con aire ionizado AIRvive 1\"",
+    "categoria": "📦 Otros",
+    "url": "https://www.tecnofacil.com.gt/plancha-de-cabello-remington-con-aire-ionizado-airvive-1-remington-s8930",
+    "imagen": "https://backoffice.max.com.gt/media/catalog/product/S/8/S8930_1.jpg",
+    "moneda": "GTQ",
+    "precio_actual": 996.0,
+    "precio_referencia": 1249.0,
+    "precio_antes_tienda": 1395.0,
+    "descuento_real": 0.2026,
+    "ahorro_q": 253.0,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "muy_buena",
+    "nivel_emoji": "⚡",
+    "nivel_label": "MUY BUENA",
+    "puntaje": 35.3,
+    "disponible": true,
+    "modo_compra": "en_linea",
+    "fin_oferta": null,
+    "visto_en": "2026-12-31T07:51:42-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "tecnofacil-AS8930",
+    "tienda": "Tecnofácil",
+    "nombre": "Plancha y Secadora de Aire Remington 2 en 1 con Recubrimiento Cerámico AIRvive",
+    "categoria": "🧊 Línea blanca",
+    "url": "https://www.tecnofacil.com.gt/plancha-y-secadora-de-aire-remington-2-en-1-con-recubrimiento-ceramico-airvive-remington-as8930",
+    "imagen": "https://backoffice.max.com.gt/media/catalog/product/A/S/AS8930_1_1072025164810.jpg",
+    "moneda": "GTQ",
+    "precio_actual": 996.0,
+    "precio_referencia": 1249.0,
+    "precio_antes_tienda": 1395.0,
+    "descuento_real": 0.2026,
+    "ahorro_q": 253.0,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "muy_buena",
+    "nivel_emoji": "⚡",
+    "nivel_label": "MUY BUENA",
+    "puntaje": 35.3,
+    "disponible": true,
+    "modo_compra": "en_linea",
+    "fin_oferta": null,
+    "visto_en": "2026-12-31T07:51:42-06:00",
     "alerta_nueva": true
   },
   {
@@ -3176,7 +2933,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:42:56-06:00",
+    "visto_en": "2026-12-31T07:46:46-06:00",
     "alerta_nueva": true
   },
   {
@@ -3207,7 +2964,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:30-06:00",
+    "visto_en": "2026-12-31T07:48:27-06:00",
     "alerta_nueva": true
   },
   {
@@ -3238,7 +2995,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-30T00:00:00Z",
-    "visto_en": "2026-12-31T01:43:13-06:00",
+    "visto_en": "2026-12-31T07:47:03-06:00",
     "alerta_nueva": true
   },
   {
@@ -3269,7 +3026,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-30T00:00:00Z",
-    "visto_en": "2026-12-31T01:43:13-06:00",
+    "visto_en": "2026-12-31T07:47:03-06:00",
     "alerta_nueva": true
   },
   {
@@ -3300,7 +3057,38 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-30T00:00:00Z",
-    "visto_en": "2026-12-31T01:43:25-06:00",
+    "visto_en": "2026-12-31T07:47:19-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "walmart-gt-46576",
+    "tienda": "Walmart GT",
+    "nombre": "Rompope Dos Pinos Con Alcohol - 1000 ml",
+    "categoria": "🍷 Licores",
+    "url": "https://www.walmart.com.gt/rompope-dos-pinos-con-alcohol-1000ml/p",
+    "imagen": "https://walmartgt.vteximg.com.br/arquivos/ids/730631/46575_01.jpg?v=638718934673530000",
+    "moneda": "GTQ",
+    "precio_actual": 18.0,
+    "precio_referencia": 24.0,
+    "precio_antes_tienda": 24.0,
+    "descuento_real": 0.25,
+    "ahorro_q": 6.0,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "muy_buena",
+    "nivel_emoji": "⚡",
+    "nivel_label": "MUY BUENA",
+    "puntaje": 35.1,
+    "disponible": true,
+    "modo_compra": "en_linea",
+    "fin_oferta": "2027-12-31T00:00:00Z",
+    "visto_en": "2026-12-31T07:47:47-06:00",
     "alerta_nueva": true
   },
   {
@@ -3331,7 +3119,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:36-06:00",
+    "visto_en": "2026-12-31T07:49:34-06:00",
     "alerta_nueva": true
   },
   {
@@ -3361,8 +3149,39 @@
     "puntaje": 34.7,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:43:25Z",
-    "visto_en": "2026-12-31T01:43:25-06:00",
+    "fin_oferta": "2027-12-30T00:00:00Z",
+    "visto_en": "2026-12-31T07:47:19-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "max-gt-b09dfed2",
+    "tienda": "Max",
+    "nombre": "Planificador perpetuo stitch con calendario mensual primavera",
+    "categoria": "🛒 Supermercado",
+    "url": "https://www.max.com.gt/planificador-perpetuo-stitch-con-calendario-mensual-primavera-b09dfed2",
+    "imagen": "https://backoffice.max.com.gt/media/catalog/product/5/0/504c8df3ebe8320e.jpg",
+    "moneda": "GTQ",
+    "precio_actual": 75.0,
+    "precio_referencia": 99.0,
+    "precio_antes_tienda": null,
+    "descuento_real": 0.2424,
+    "ahorro_q": 24.0,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "muy_buena",
+    "nivel_emoji": "⚡",
+    "nivel_label": "MUY BUENA",
+    "puntaje": 34.7,
+    "disponible": true,
+    "modo_compra": "en_linea",
+    "fin_oferta": null,
+    "visto_en": "2026-12-31T07:52:12-06:00",
     "alerta_nueva": true
   },
   {
@@ -3393,7 +3212,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-01-04T06:00:00Z",
-    "visto_en": "2026-12-31T01:44:20-06:00",
+    "visto_en": "2026-12-31T07:47:53-06:00",
     "alerta_nueva": true
   },
   {
@@ -3424,7 +3243,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:28-06:00",
+    "visto_en": "2026-12-31T07:48:25-06:00",
     "alerta_nueva": true
   },
   {
@@ -3455,7 +3274,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:09-06:00",
+    "visto_en": "2026-12-31T07:46:57-06:00",
     "alerta_nueva": true
   },
   {
@@ -3486,7 +3305,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:52-06:00",
+    "visto_en": "2026-12-31T07:47:44-06:00",
     "alerta_nueva": true
   },
   {
@@ -3517,7 +3336,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:13-06:00",
+    "visto_en": "2026-12-31T07:49:10-06:00",
     "alerta_nueva": true
   },
   {
@@ -3548,7 +3367,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:58-06:00",
+    "visto_en": "2026-12-31T07:47:51-06:00",
     "alerta_nueva": true
   },
   {
@@ -3579,7 +3398,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-30T00:00:00Z",
-    "visto_en": "2026-12-31T01:42:49-06:00",
+    "visto_en": "2026-12-31T07:46:31-06:00",
     "alerta_nueva": true
   },
   {
@@ -3610,7 +3429,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-30T00:00:00Z",
-    "visto_en": "2026-12-31T01:42:53-06:00",
+    "visto_en": "2026-12-31T07:46:37-06:00",
     "alerta_nueva": true
   },
   {
@@ -3641,7 +3460,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-30T00:00:00Z",
-    "visto_en": "2026-12-31T01:43:06-06:00",
+    "visto_en": "2026-12-31T07:46:56-06:00",
     "alerta_nueva": true
   },
   {
@@ -3672,7 +3491,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:26-06:00",
+    "visto_en": "2026-12-31T07:47:17-06:00",
     "alerta_nueva": true
   },
   {
@@ -3703,7 +3522,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:24-06:00",
+    "visto_en": "2026-12-31T07:48:21-06:00",
     "alerta_nueva": true
   },
   {
@@ -3734,7 +3553,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:09-06:00",
+    "visto_en": "2026-12-31T07:46:57-06:00",
     "alerta_nueva": true
   },
   {
@@ -3765,7 +3584,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:42:31-06:00",
+    "visto_en": "2026-12-31T07:46:18-06:00",
     "alerta_nueva": true
   },
   {
@@ -3796,7 +3615,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:00-06:00",
+    "visto_en": "2026-12-31T07:46:50-06:00",
     "alerta_nueva": true
   },
   {
@@ -3827,7 +3646,38 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:28-06:00",
+    "visto_en": "2026-12-31T07:48:25-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "tecnofacil-D5805110F",
+    "tienda": "Tecnofácil",
+    "nombre": "Secadora de Cabello Remington con Terapia de Zafiro",
+    "categoria": "🧊 Línea blanca",
+    "url": "https://www.tecnofacil.com.gt/secadora-de-cabello-remington-con-terapia-de-zafiro-remington-d5805110f",
+    "imagen": "https://backoffice.max.com.gt/media/catalog/product/D/5/D5805110F_1.jpg",
+    "moneda": "GTQ",
+    "precio_actual": 396.0,
+    "precio_referencia": 499.0,
+    "precio_antes_tienda": 595.0,
+    "descuento_real": 0.2064,
+    "ahorro_q": 103.0,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "muy_buena",
+    "nivel_emoji": "⚡",
+    "nivel_label": "MUY BUENA",
+    "puntaje": 32.7,
+    "disponible": true,
+    "modo_compra": "en_linea",
+    "fin_oferta": null,
+    "visto_en": "2026-12-31T07:51:41-06:00",
     "alerta_nueva": true
   },
   {
@@ -3858,7 +3708,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:19-06:00",
+    "visto_en": "2026-12-31T07:47:11-06:00",
     "alerta_nueva": true
   },
   {
@@ -3889,7 +3739,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:06-06:00",
+    "visto_en": "2026-12-31T07:48:00-06:00",
     "alerta_nueva": true
   },
   {
@@ -3920,7 +3770,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:06-06:00",
+    "visto_en": "2026-12-31T07:48:00-06:00",
     "alerta_nueva": true
   },
   {
@@ -3951,7 +3801,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-01-04T06:00:00Z",
-    "visto_en": "2026-12-31T01:43:50-06:00",
+    "visto_en": "2026-12-31T07:47:24-06:00",
     "alerta_nueva": true
   },
   {
@@ -3982,7 +3832,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-01-26T06:00:00Z",
-    "visto_en": "2026-12-31T01:44:01-06:00",
+    "visto_en": "2026-12-31T07:47:35-06:00",
     "alerta_nueva": true
   },
   {
@@ -4012,8 +3862,8 @@
     "puntaje": 31.9,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:43:27Z",
-    "visto_en": "2026-12-31T01:43:28-06:00",
+    "fin_oferta": "2027-12-31T13:47:24Z",
+    "visto_en": "2026-12-31T07:47:25-06:00",
     "alerta_nueva": true
   },
   {
@@ -4044,7 +3894,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:42:31-06:00",
+    "visto_en": "2026-12-31T07:46:18-06:00",
     "alerta_nueva": true
   },
   {
@@ -4075,7 +3925,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:42:48-06:00",
+    "visto_en": "2026-12-31T07:46:38-06:00",
     "alerta_nueva": true
   },
   {
@@ -4105,132 +3955,8 @@
     "puntaje": 31.3,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:44:24Z",
-    "visto_en": "2026-12-31T01:44:25-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8996891",
-    "tienda": "Simán",
-    "nombre": "Suéter beige rayado con bordado de corazón para niña",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/sueter-beige-rayado-con-bordado-de-corazon-para-nina-105270457/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8483844/105270535-1.jpg?v=639246688841600000",
-    "moneda": "GTQ",
-    "precio_actual": 153.3,
-    "precio_referencia": 219.0,
-    "precio_antes_tienda": 219.0,
-    "descuento_real": 0.3,
-    "ahorro_q": 65.7,
-    "minimo_historico": false,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "buena",
-    "nivel_emoji": "✅",
-    "nivel_label": "BUENA",
-    "puntaje": 31.3,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:45:36Z",
-    "visto_en": "2026-12-31T01:45:38-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8990861",
-    "tienda": "Simán",
-    "nombre": "Camisa celeste rayada Oxford para niño",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/camisa-celeste-rayada-oxford-para-nino-105265176/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8786000/105265214-IA.jpg?v=639305459750300000",
-    "moneda": "GTQ",
-    "precio_actual": 146.3,
-    "precio_referencia": 209.0,
-    "precio_antes_tienda": 209.0,
-    "descuento_real": 0.3,
-    "ahorro_q": 62.7,
-    "minimo_historico": false,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "buena",
-    "nivel_emoji": "✅",
-    "nivel_label": "BUENA",
-    "puntaje": 31.3,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:45:36Z",
-    "visto_en": "2026-12-31T01:45:38-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8988108",
-    "tienda": "Simán",
-    "nombre": "Conjunto de 2 piezas multicolor con estampado floral para niña",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/conjunto-de-2-piezas-multicolor-con-estampado-floral-para-nina-105262367/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8666843/105262379-IA--2-.jpg?v=639286334193030000",
-    "moneda": "GTQ",
-    "precio_actual": 153.3,
-    "precio_referencia": 219.0,
-    "precio_antes_tienda": 219.0,
-    "descuento_real": 0.3,
-    "ahorro_q": 65.7,
-    "minimo_historico": false,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "buena",
-    "nivel_emoji": "✅",
-    "nivel_label": "BUENA",
-    "puntaje": 31.3,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:35:46Z",
-    "visto_en": "2026-12-31T01:45:40-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8985299",
-    "tienda": "Simán",
-    "nombre": "Jeans azul cargo para niño",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/jeans-azul-cargo-para-nino-105259244/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8785855/105259270-IA.jpg?v=639305459650970000",
-    "moneda": "GTQ",
-    "precio_actual": 146.3,
-    "precio_referencia": 209.0,
-    "precio_antes_tienda": 209.0,
-    "descuento_real": 0.3,
-    "ahorro_q": 62.7,
-    "minimo_historico": false,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "buena",
-    "nivel_emoji": "✅",
-    "nivel_label": "BUENA",
-    "puntaje": 31.3,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:45:38Z",
-    "visto_en": "2026-12-31T01:45:40-06:00",
+    "fin_oferta": "2027-12-31T13:48:29Z",
+    "visto_en": "2026-12-31T07:48:31-06:00",
     "alerta_nueva": true
   },
   {
@@ -4261,7 +3987,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:42:46-06:00",
+    "visto_en": "2026-12-31T07:46:35-06:00",
     "alerta_nueva": true
   },
   {
@@ -4292,7 +4018,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:42:46-06:00",
+    "visto_en": "2026-12-31T07:46:35-06:00",
     "alerta_nueva": true
   },
   {
@@ -4323,7 +4049,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:04-06:00",
+    "visto_en": "2026-12-31T07:49:02-06:00",
     "alerta_nueva": true
   },
   {
@@ -4354,224 +4080,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:42:50-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8990796",
-    "tienda": "Simán",
-    "nombre": "Cincho reversible negro y beige para niño",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/cincho-reversible-negro-y-beige-para-nino-105265114/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8786600/105265170--1-.jpg?v=639305460259900000",
-    "moneda": "GTQ",
-    "precio_actual": 90.3,
-    "precio_referencia": 129.0,
-    "precio_antes_tienda": 129.0,
-    "descuento_real": 0.3,
-    "ahorro_q": 38.7,
-    "minimo_historico": false,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "buena",
-    "nivel_emoji": "✅",
-    "nivel_label": "BUENA",
-    "puntaje": 30.8,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:44:11Z",
-    "visto_en": "2026-12-31T01:45:38-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8990782",
-    "tienda": "Simán",
-    "nombre": "Camiseta roja rayada para niño",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/camiseta-roja-rayada-para-nino-105265100/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8785915/105265140-IA.jpg?v=639305459692770000",
-    "moneda": "GTQ",
-    "precio_actual": 90.3,
-    "precio_referencia": 129.0,
-    "precio_antes_tienda": 129.0,
-    "descuento_real": 0.3,
-    "ahorro_q": 38.7,
-    "minimo_historico": false,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "buena",
-    "nivel_emoji": "✅",
-    "nivel_label": "BUENA",
-    "puntaje": 30.8,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:45:36Z",
-    "visto_en": "2026-12-31T01:45:38-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8990779",
-    "tienda": "Simán",
-    "nombre": "Camiseta verde rayada para niño",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/camiseta-verde-rayada-para-nino-105265097/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8785905/105265135-IA.jpg?v=639305459686100000",
-    "moneda": "GTQ",
-    "precio_actual": 90.3,
-    "precio_referencia": 129.0,
-    "precio_antes_tienda": 129.0,
-    "descuento_real": 0.3,
-    "ahorro_q": 38.7,
-    "minimo_historico": false,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "buena",
-    "nivel_emoji": "✅",
-    "nivel_label": "BUENA",
-    "puntaje": 30.8,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:45:36Z",
-    "visto_en": "2026-12-31T01:45:38-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-9001427",
-    "tienda": "Simán",
-    "nombre": "Camiseta ivory con estampado de arándanos para niña",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/camiseta-ivory-con-estampado-de-arandanos-para-nia-105273911/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8319771/105273919-IA.jpg?v=639203321904900000",
-    "moneda": "GTQ",
-    "precio_actual": 83.3,
-    "precio_referencia": 119.0,
-    "precio_antes_tienda": 119.0,
-    "descuento_real": 0.3,
-    "ahorro_q": 35.7,
-    "minimo_historico": false,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "buena",
-    "nivel_emoji": "✅",
-    "nivel_label": "BUENA",
-    "puntaje": 30.7,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:45:34Z",
-    "visto_en": "2026-12-31T01:45:36-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-9001426",
-    "tienda": "Simán",
-    "nombre": "Camiseta rosada con estampado de fresas para niña",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/camiseta-rosada-con-estampado-de-fresas-para-nia-105273912/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8319796/105273924-IA.jpg?v=639203321922270000",
-    "moneda": "GTQ",
-    "precio_actual": 83.3,
-    "precio_referencia": 119.0,
-    "precio_antes_tienda": 119.0,
-    "descuento_real": 0.3,
-    "ahorro_q": 35.7,
-    "minimo_historico": false,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "buena",
-    "nivel_emoji": "✅",
-    "nivel_label": "BUENA",
-    "puntaje": 30.7,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:45:34Z",
-    "visto_en": "2026-12-31T01:45:36-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8988113",
-    "tienda": "Simán",
-    "nombre": "Vestido rosado de corte evasé para niña",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/vestido-rosado-de-corte-evase-para-nina-105262370/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8666849/105262386-IA.jpg?v=639286334199770000",
-    "moneda": "GTQ",
-    "precio_actual": 69.3,
-    "precio_referencia": 99.0,
-    "precio_antes_tienda": 99.0,
-    "descuento_real": 0.3,
-    "ahorro_q": 29.7,
-    "minimo_historico": false,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "buena",
-    "nivel_emoji": "✅",
-    "nivel_label": "BUENA",
-    "puntaje": 30.6,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:36:22Z",
-    "visto_en": "2026-12-31T01:45:40-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8988110",
-    "tienda": "Simán",
-    "nombre": "Vestido amarillo de corte evasé para niña",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/vestido-amarillo-de-corte-evase-para-nina-105262365/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8666822/105262374-IA.jpg?v=639286334168800000",
-    "moneda": "GTQ",
-    "precio_actual": 69.3,
-    "precio_referencia": 99.0,
-    "precio_antes_tienda": 99.0,
-    "descuento_real": 0.3,
-    "ahorro_q": 29.7,
-    "minimo_historico": false,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "buena",
-    "nivel_emoji": "✅",
-    "nivel_label": "BUENA",
-    "puntaje": 30.6,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:36:22Z",
-    "visto_en": "2026-12-31T01:45:40-06:00",
+    "visto_en": "2026-12-31T07:46:39-06:00",
     "alerta_nueva": true
   },
   {
@@ -4602,286 +4111,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-02-03T00:00:00Z",
-    "visto_en": "2026-12-31T01:44:25-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8990778",
-    "tienda": "Simán",
-    "nombre": "Camiseta roja rayada para niño",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/camiseta-roja-rayada-para-nino-105265096/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8785895/105265132-IA.jpg?v=639305459679330000",
-    "moneda": "GTQ",
-    "precio_actual": 55.3,
-    "precio_referencia": 79.0,
-    "precio_antes_tienda": 79.0,
-    "descuento_real": 0.3,
-    "ahorro_q": 23.7,
-    "minimo_historico": false,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "buena",
-    "nivel_emoji": "✅",
-    "nivel_label": "BUENA",
-    "puntaje": 30.5,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:45:38Z",
-    "visto_en": "2026-12-31T01:45:40-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8990777",
-    "tienda": "Simán",
-    "nombre": "Camiseta verde rayada para niño",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/camiseta-verde-rayada-para-nino-105265095/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8785885/105265130-IA.jpg?v=639305459672470000",
-    "moneda": "GTQ",
-    "precio_actual": 55.3,
-    "precio_referencia": 79.0,
-    "precio_antes_tienda": 79.0,
-    "descuento_real": 0.3,
-    "ahorro_q": 23.7,
-    "minimo_historico": false,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "buena",
-    "nivel_emoji": "✅",
-    "nivel_label": "BUENA",
-    "puntaje": 30.5,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:45:38Z",
-    "visto_en": "2026-12-31T01:45:40-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8980970",
-    "tienda": "Simán",
-    "nombre": "Camiseta gris con estampado de vehículo para niño",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/camiseta-gris-con-estampado-de-vehiculo-para-nio-105255654/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8284090/105255676--1-.jpg?v=639186108077570000",
-    "moneda": "GTQ",
-    "precio_actual": 55.3,
-    "precio_referencia": 79.0,
-    "precio_antes_tienda": 79.0,
-    "descuento_real": 0.3,
-    "ahorro_q": 23.7,
-    "minimo_historico": false,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "buena",
-    "nivel_emoji": "✅",
-    "nivel_label": "BUENA",
-    "puntaje": 30.5,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:45:38Z",
-    "visto_en": "2026-12-31T01:45:40-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8980968",
-    "tienda": "Simán",
-    "nombre": "Camiseta gris con estampado de paisaje para niño",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/camiseta-gris-con-estampado-de-paisaje-para-nio-105255656/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8284140/105255686--1-.jpg?v=639186108144900000",
-    "moneda": "GTQ",
-    "precio_actual": 55.3,
-    "precio_referencia": 79.0,
-    "precio_antes_tienda": 79.0,
-    "descuento_real": 0.3,
-    "ahorro_q": 23.7,
-    "minimo_historico": false,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "buena",
-    "nivel_emoji": "✅",
-    "nivel_label": "BUENA",
-    "puntaje": 30.5,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:45:38Z",
-    "visto_en": "2026-12-31T01:45:40-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8980966",
-    "tienda": "Simán",
-    "nombre": "Camiseta verde con estampado de árbol para niño",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/camiseta-verde-con-estampado-de-arbol-para-nio-105255658/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8284190/105255696--1-.jpg?v=639186108210400000",
-    "moneda": "GTQ",
-    "precio_actual": 55.3,
-    "precio_referencia": 79.0,
-    "precio_antes_tienda": 79.0,
-    "descuento_real": 0.3,
-    "ahorro_q": 23.7,
-    "minimo_historico": false,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "buena",
-    "nivel_emoji": "✅",
-    "nivel_label": "BUENA",
-    "puntaje": 30.5,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:45:38Z",
-    "visto_en": "2026-12-31T01:45:40-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8980965",
-    "tienda": "Simán",
-    "nombre": "Camiseta turquesa con estampado de paisaje para niño",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/camiseta-turquesa-con-estampado-de-paisaje-para-nio-105255659/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8284215/105255701--1-.jpg?v=639186108239770000",
-    "moneda": "GTQ",
-    "precio_actual": 55.3,
-    "precio_referencia": 79.0,
-    "precio_antes_tienda": 79.0,
-    "descuento_real": 0.3,
-    "ahorro_q": 23.7,
-    "minimo_historico": false,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "buena",
-    "nivel_emoji": "✅",
-    "nivel_label": "BUENA",
-    "puntaje": 30.5,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:45:38Z",
-    "visto_en": "2026-12-31T01:45:40-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8980923",
-    "tienda": "Simán",
-    "nombre": "Camiseta verde con estampado de mapa de montaña para niño",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/camiseta-verde-con-estampado-de-mapa-de-montana-para-nio-105255614/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8283915/105255631--1-.jpg?v=639186107827100000",
-    "moneda": "GTQ",
-    "precio_actual": 55.3,
-    "precio_referencia": 79.0,
-    "precio_antes_tienda": 79.0,
-    "descuento_real": 0.3,
-    "ahorro_q": 23.7,
-    "minimo_historico": false,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "buena",
-    "nivel_emoji": "✅",
-    "nivel_label": "BUENA",
-    "puntaje": 30.5,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:45:38Z",
-    "visto_en": "2026-12-31T01:45:40-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8980921",
-    "tienda": "Simán",
-    "nombre": "Camiseta celeste con estampado aventurero para niño",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/camiseta-celeste-con-estampado-aventurero-para-nio-105255616/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8283955/105255639--1-.jpg?v=639186107884600000",
-    "moneda": "GTQ",
-    "precio_actual": 55.3,
-    "precio_referencia": 79.0,
-    "precio_antes_tienda": 79.0,
-    "descuento_real": 0.3,
-    "ahorro_q": 23.7,
-    "minimo_historico": false,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "buena",
-    "nivel_emoji": "✅",
-    "nivel_label": "BUENA",
-    "puntaje": 30.5,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:45:38Z",
-    "visto_en": "2026-12-31T01:45:40-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8980920",
-    "tienda": "Simán",
-    "nombre": "Camiseta anaranjada con estampado vehículo todoterreno para niño",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/camiseta-anaranjada-con-estampado-de-vehiculo-todoterreno-para-nio-105255617/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8283975/105255643--1-.jpg?v=639186107906200000",
-    "moneda": "GTQ",
-    "precio_actual": 55.3,
-    "precio_referencia": 79.0,
-    "precio_antes_tienda": 79.0,
-    "descuento_real": 0.3,
-    "ahorro_q": 23.7,
-    "minimo_historico": false,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "buena",
-    "nivel_emoji": "✅",
-    "nivel_label": "BUENA",
-    "puntaje": 30.5,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:45:38Z",
-    "visto_en": "2026-12-31T01:45:40-06:00",
+    "visto_en": "2026-12-31T07:47:58-06:00",
     "alerta_nueva": true
   },
   {
@@ -4912,7 +4142,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:42:43-06:00",
+    "visto_en": "2026-12-31T07:46:30-06:00",
     "alerta_nueva": true
   },
   {
@@ -4943,7 +4173,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-01-26T00:00:00Z",
-    "visto_en": "2026-12-31T01:43:13-06:00",
+    "visto_en": "2026-12-31T07:47:09-06:00",
     "alerta_nueva": true
   },
   {
@@ -4974,7 +4204,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-01-26T00:00:00Z",
-    "visto_en": "2026-12-31T01:43:15-06:00",
+    "visto_en": "2026-12-31T07:47:10-06:00",
     "alerta_nueva": true
   },
   {
@@ -5005,100 +4235,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-01-26T06:00:00Z",
-    "visto_en": "2026-12-31T01:43:19-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8993464",
-    "tienda": "Simán",
-    "nombre": "Vestido demin para niña",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/vestido-demin-para-nia-105267726/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8385566/105267831-2.jpg?v=639222581874200000",
-    "moneda": "GTQ",
-    "precio_actual": 224.25,
-    "precio_referencia": 299.0,
-    "precio_antes_tienda": 299.0,
-    "descuento_real": 0.25,
-    "ahorro_q": 74.75,
-    "minimo_historico": false,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "buena",
-    "nivel_emoji": "✅",
-    "nivel_label": "BUENA",
-    "puntaje": 26.5,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:45:36Z",
-    "visto_en": "2026-12-31T01:45:38-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8993463",
-    "tienda": "Simán",
-    "nombre": "Vestido floral para niña",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/vestidol-floral-para-nia-105267725/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8380074/105267827-1.jpg?v=639221667484200000",
-    "moneda": "GTQ",
-    "precio_actual": 224.25,
-    "precio_referencia": 299.0,
-    "precio_antes_tienda": 299.0,
-    "descuento_real": 0.25,
-    "ahorro_q": 74.75,
-    "minimo_historico": false,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "buena",
-    "nivel_emoji": "✅",
-    "nivel_label": "BUENA",
-    "puntaje": 26.5,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:45:36Z",
-    "visto_en": "2026-12-31T01:45:38-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8993445",
-    "tienda": "Simán",
-    "nombre": "Vestido sin mangas para bebé niña",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/vestido-sin-mangas-para-bebe-nia-105267707/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8379818/105267751-1.jpg?v=639221667197430000",
-    "moneda": "GTQ",
-    "precio_actual": 201.75,
-    "precio_referencia": 269.0,
-    "precio_antes_tienda": 269.0,
-    "descuento_real": 0.25,
-    "ahorro_q": 67.25,
-    "minimo_historico": false,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "buena",
-    "nivel_emoji": "✅",
-    "nivel_label": "BUENA",
-    "puntaje": 26.3,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:37:10Z",
-    "visto_en": "2026-12-31T01:45:38-06:00",
+    "visto_en": "2026-12-31T07:47:15-06:00",
     "alerta_nueva": true
   },
   {
@@ -5128,8 +4265,8 @@
     "puntaje": 26.2,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:41:00Z",
-    "visto_en": "2026-12-31T01:44:24-06:00",
+    "fin_oferta": "2027-12-31T13:45:35Z",
+    "visto_en": "2026-12-31T07:48:26-06:00",
     "alerta_nueva": true
   },
   {
@@ -5159,39 +4296,8 @@
     "puntaje": 26.2,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:39:03Z",
-    "visto_en": "2026-12-31T01:44:28-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8993439",
-    "tienda": "Simán",
-    "nombre": "Pantalon color azul para niño",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/pantalon-color-azul-para-nio-105267737/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8380330/105267905-1.jpg?v=639221667768230000",
-    "moneda": "GTQ",
-    "precio_actual": 186.75,
-    "precio_referencia": 249.0,
-    "precio_antes_tienda": 249.0,
-    "descuento_real": 0.25,
-    "ahorro_q": 62.25,
-    "minimo_historico": false,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "buena",
-    "nivel_emoji": "✅",
-    "nivel_label": "BUENA",
-    "puntaje": 26.2,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:45:36Z",
-    "visto_en": "2026-12-31T01:45:38-06:00",
+    "fin_oferta": "2027-12-31T13:48:32Z",
+    "visto_en": "2026-12-31T07:48:34-06:00",
     "alerta_nueva": true
   },
   {
@@ -5221,70 +4327,8 @@
     "puntaje": 26.1,
     "disponible": true,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:44:13Z",
-    "visto_en": "2026-12-31T01:44:14-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8993453",
-    "tienda": "Simán",
-    "nombre": "Pantalon de mezclilla para niño",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/pantalon-mezclilla-para-nio-105267715/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8379946/105267787-1.jpg?v=639221667345730000",
-    "moneda": "GTQ",
-    "precio_actual": 164.25,
-    "precio_referencia": 219.0,
-    "precio_antes_tienda": 219.0,
-    "descuento_real": 0.25,
-    "ahorro_q": 54.75,
-    "minimo_historico": false,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "buena",
-    "nivel_emoji": "✅",
-    "nivel_label": "BUENA",
-    "puntaje": 26.1,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:45:36Z",
-    "visto_en": "2026-12-31T01:45:38-06:00",
-    "alerta_nueva": true
-  },
-  {
-    "id": "siman-8993446",
-    "tienda": "Simán",
-    "nombre": "Pantalon color verde con demin para bebe niño",
-    "categoria": "👟 Moda y zapatos",
-    "url": "https://gt.siman.com/pantalon-color-verde-con-demin-para-bebe-nio-105267708/p",
-    "imagen": "https://siman.vteximg.com.br/arquivos/ids/8379838/105267756-1.jpg?v=639221667220800000",
-    "moneda": "GTQ",
-    "precio_actual": 164.25,
-    "precio_referencia": 219.0,
-    "precio_antes_tienda": 219.0,
-    "descuento_real": 0.25,
-    "ahorro_q": 54.75,
-    "minimo_historico": false,
-    "sin_historial": false,
-    "fuente_referencia": "historial",
-    "mercado": [],
-    "antes_inflado": false,
-    "mas_barato_que": null,
-    "etiqueta": "",
-    "relampago": false,
-    "nivel": "buena",
-    "nivel_emoji": "✅",
-    "nivel_label": "BUENA",
-    "puntaje": 26.1,
-    "disponible": true,
-    "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:45:36Z",
-    "visto_en": "2026-12-31T01:45:38-06:00",
+    "fin_oferta": "2027-12-31T13:39:30Z",
+    "visto_en": "2026-12-31T07:48:22-06:00",
     "alerta_nueva": true
   },
   {
@@ -5315,7 +4359,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-30T00:00:00Z",
-    "visto_en": "2026-12-31T01:43:02-06:00",
+    "visto_en": "2026-12-31T07:46:51-06:00",
     "alerta_nueva": true
   },
   {
@@ -5346,7 +4390,7 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-30T00:00:00Z",
-    "visto_en": "2026-12-31T01:43:03-06:00",
+    "visto_en": "2026-12-31T07:46:52-06:00",
     "alerta_nueva": true
   },
   {
@@ -5377,7 +4421,38 @@
     "disponible": true,
     "modo_compra": "en_linea",
     "fin_oferta": "2027-12-30T00:00:00Z",
-    "visto_en": "2026-12-31T01:43:25-06:00",
+    "visto_en": "2026-12-31T07:47:19-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "tecnofacil-AC9140",
+    "tienda": "Tecnofácil",
+    "nombre": "Secador Remington Pro Therma Luxe para Peinados de Larga Duración",
+    "categoria": "🧊 Línea blanca",
+    "url": "https://www.tecnofacil.com.gt/secador-remington-pro-therma-luxe-para-peinados-de-larga-duracion-remington-ac9140",
+    "imagen": "https://backoffice.max.com.gt/media/catalog/product/a/c/ac9140.jpg",
+    "moneda": "GTQ",
+    "precio_actual": 596.0,
+    "precio_referencia": 749.0,
+    "precio_antes_tienda": 885.0,
+    "descuento_real": 0.2043,
+    "ahorro_q": 153.0,
+    "minimo_historico": false,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "buena",
+    "nivel_emoji": "✅",
+    "nivel_label": "BUENA",
+    "puntaje": 23.5,
+    "disponible": true,
+    "modo_compra": "en_linea",
+    "fin_oferta": null,
+    "visto_en": "2026-12-31T07:51:41-06:00",
     "alerta_nueva": true
   },
   {
@@ -5408,7 +4483,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:42:25-06:00",
+    "visto_en": "2026-12-31T07:46:12-06:00",
     "alerta_nueva": true
   },
   {
@@ -5439,7 +4514,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:42:29-06:00",
+    "visto_en": "2026-12-31T07:46:16-06:00",
     "alerta_nueva": true
   },
   {
@@ -5470,7 +4545,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:42:31-06:00",
+    "visto_en": "2026-12-31T07:46:18-06:00",
     "alerta_nueva": true
   },
   {
@@ -5501,7 +4576,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:42:33-06:00",
+    "visto_en": "2026-12-31T07:46:20-06:00",
     "alerta_nueva": true
   },
   {
@@ -5532,7 +4607,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:42:35-06:00",
+    "visto_en": "2026-12-31T07:46:22-06:00",
     "alerta_nueva": true
   },
   {
@@ -5563,7 +4638,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:42:39-06:00",
+    "visto_en": "2026-12-31T07:46:27-06:00",
     "alerta_nueva": false
   },
   {
@@ -5594,7 +4669,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:42:52-06:00",
+    "visto_en": "2026-12-31T07:46:42-06:00",
     "alerta_nueva": true
   },
   {
@@ -5625,7 +4700,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:42:54-06:00",
+    "visto_en": "2026-12-31T07:46:43-06:00",
     "alerta_nueva": true
   },
   {
@@ -5656,7 +4731,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:42:56-06:00",
+    "visto_en": "2026-12-31T07:46:46-06:00",
     "alerta_nueva": true
   },
   {
@@ -5687,7 +4762,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:42:56-06:00",
+    "visto_en": "2026-12-31T07:46:46-06:00",
     "alerta_nueva": true
   },
   {
@@ -5718,7 +4793,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:42:58-06:00",
+    "visto_en": "2026-12-31T07:46:47-06:00",
     "alerta_nueva": true
   },
   {
@@ -5749,7 +4824,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:00-06:00",
+    "visto_en": "2026-12-31T07:46:50-06:00",
     "alerta_nueva": true
   },
   {
@@ -5780,7 +4855,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:00-06:00",
+    "visto_en": "2026-12-31T07:46:50-06:00",
     "alerta_nueva": true
   },
   {
@@ -5811,7 +4886,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:00-06:00",
+    "visto_en": "2026-12-31T07:46:50-06:00",
     "alerta_nueva": true
   },
   {
@@ -5842,7 +4917,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:00-06:00",
+    "visto_en": "2026-12-31T07:46:50-06:00",
     "alerta_nueva": true
   },
   {
@@ -5873,7 +4948,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:07-06:00",
+    "visto_en": "2026-12-31T07:46:55-06:00",
     "alerta_nueva": true
   },
   {
@@ -5904,7 +4979,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:07-06:00",
+    "visto_en": "2026-12-31T07:46:55-06:00",
     "alerta_nueva": true
   },
   {
@@ -5935,7 +5010,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:07-06:00",
+    "visto_en": "2026-12-31T07:46:55-06:00",
     "alerta_nueva": true
   },
   {
@@ -5966,7 +5041,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:09-06:00",
+    "visto_en": "2026-12-31T07:46:57-06:00",
     "alerta_nueva": false
   },
   {
@@ -5997,7 +5072,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:19-06:00",
+    "visto_en": "2026-12-31T07:47:11-06:00",
     "alerta_nueva": true
   },
   {
@@ -6028,7 +5103,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:19-06:00",
+    "visto_en": "2026-12-31T07:47:11-06:00",
     "alerta_nueva": true
   },
   {
@@ -6059,7 +5134,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:19-06:00",
+    "visto_en": "2026-12-31T07:47:11-06:00",
     "alerta_nueva": true
   },
   {
@@ -6090,7 +5165,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:19-06:00",
+    "visto_en": "2026-12-31T07:47:11-06:00",
     "alerta_nueva": true
   },
   {
@@ -6121,7 +5196,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:19-06:00",
+    "visto_en": "2026-12-31T07:47:11-06:00",
     "alerta_nueva": true
   },
   {
@@ -6152,7 +5227,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:19-06:00",
+    "visto_en": "2026-12-31T07:47:11-06:00",
     "alerta_nueva": true
   },
   {
@@ -6183,7 +5258,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:21-06:00",
+    "visto_en": "2026-12-31T07:47:13-06:00",
     "alerta_nueva": true
   },
   {
@@ -6214,7 +5289,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:24-06:00",
+    "visto_en": "2026-12-31T07:47:15-06:00",
     "alerta_nueva": true
   },
   {
@@ -6245,7 +5320,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:26-06:00",
+    "visto_en": "2026-12-31T07:47:17-06:00",
     "alerta_nueva": true
   },
   {
@@ -6276,7 +5351,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:26-06:00",
+    "visto_en": "2026-12-31T07:47:17-06:00",
     "alerta_nueva": true
   },
   {
@@ -6307,7 +5382,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:26-06:00",
+    "visto_en": "2026-12-31T07:47:17-06:00",
     "alerta_nueva": true
   },
   {
@@ -6338,7 +5413,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:26-06:00",
+    "visto_en": "2026-12-31T07:47:17-06:00",
     "alerta_nueva": true
   },
   {
@@ -6369,7 +5444,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:28-06:00",
+    "visto_en": "2026-12-31T07:47:19-06:00",
     "alerta_nueva": true
   },
   {
@@ -6400,7 +5475,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:28-06:00",
+    "visto_en": "2026-12-31T07:47:19-06:00",
     "alerta_nueva": true
   },
   {
@@ -6431,7 +5506,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:30-06:00",
+    "visto_en": "2026-12-31T07:47:22-06:00",
     "alerta_nueva": true
   },
   {
@@ -6462,7 +5537,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:30-06:00",
+    "visto_en": "2026-12-31T07:47:22-06:00",
     "alerta_nueva": true
   },
   {
@@ -6493,7 +5568,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:32-06:00",
+    "visto_en": "2026-12-31T07:47:24-06:00",
     "alerta_nueva": true
   },
   {
@@ -6524,7 +5599,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:34-06:00",
+    "visto_en": "2026-12-31T07:47:26-06:00",
     "alerta_nueva": true
   },
   {
@@ -6555,7 +5630,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:36-06:00",
+    "visto_en": "2026-12-31T07:47:28-06:00",
     "alerta_nueva": true
   },
   {
@@ -6586,7 +5661,38 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:36-06:00",
+    "visto_en": "2026-12-31T07:47:28-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "epa-GT-1439047",
+    "tienda": "EPA",
+    "nombre": "Lijadora orbital aleatoria 5\" 330w craftsman",
+    "categoria": "🔧 Ferretería y herramientas",
+    "url": "https://gt.epaenlinea.com/lijadora-orbital-aleatoria-5-330w-craftsman.html",
+    "imagen": "https://gt.epaenlinea.com/media/catalog/product/cache/200d1c1e4e9e1e0b76530de77567e779/8/2/82076f24-74e0-4131-afd0-7569aaf4583f.jpg",
+    "moneda": "GTQ",
+    "precio_actual": 325.0,
+    "precio_referencia": 487.0,
+    "precio_antes_tienda": 649.0,
+    "descuento_real": 0.3326,
+    "ahorro_q": 162.0,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "agotado",
+    "nivel_emoji": "·",
+    "nivel_label": "agotado",
+    "puntaje": 46.5,
+    "disponible": false,
+    "modo_compra": "en_linea",
+    "fin_oferta": null,
+    "visto_en": "2026-12-31T07:47:30-06:00",
     "alerta_nueva": true
   },
   {
@@ -6617,7 +5723,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:40-06:00",
+    "visto_en": "2026-12-31T07:47:32-06:00",
     "alerta_nueva": true
   },
   {
@@ -6648,7 +5754,38 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:44-06:00",
+    "visto_en": "2026-12-31T07:47:36-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "epa-GT-1032016",
+    "tienda": "EPA",
+    "nombre": "Cajuela para motocicleta 30 lts maxforza",
+    "categoria": "⚽ Deportes, bicis y motos",
+    "url": "https://gt.epaenlinea.com/cajuela-para-motocicleta-30-lts-maxforza.html",
+    "imagen": "https://gt.epaenlinea.com/media/catalog/product/cache/200d1c1e4e9e1e0b76530de77567e779/4/2/427aedd8-c47c-4b6f-9af8-730a840823ca.jpg",
+    "moneda": "GTQ",
+    "precio_actual": 155.0,
+    "precio_referencia": 227.0,
+    "precio_antes_tienda": 299.0,
+    "descuento_real": 0.3172,
+    "ahorro_q": 72.0,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "agotado",
+    "nivel_emoji": "·",
+    "nivel_label": "agotado",
+    "puntaje": 43.2,
+    "disponible": false,
+    "modo_compra": "en_linea",
+    "fin_oferta": null,
+    "visto_en": "2026-12-31T07:47:42-06:00",
     "alerta_nueva": true
   },
   {
@@ -6679,7 +5816,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:54-06:00",
+    "visto_en": "2026-12-31T07:47:46-06:00",
     "alerta_nueva": true
   },
   {
@@ -6710,7 +5847,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:56-06:00",
+    "visto_en": "2026-12-31T07:47:49-06:00",
     "alerta_nueva": true
   },
   {
@@ -6741,7 +5878,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:58-06:00",
+    "visto_en": "2026-12-31T07:47:51-06:00",
     "alerta_nueva": true
   },
   {
@@ -6772,7 +5909,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:43:58-06:00",
+    "visto_en": "2026-12-31T07:47:51-06:00",
     "alerta_nueva": true
   },
   {
@@ -6803,7 +5940,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:00-06:00",
+    "visto_en": "2026-12-31T07:47:54-06:00",
     "alerta_nueva": true
   },
   {
@@ -6834,7 +5971,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:00-06:00",
+    "visto_en": "2026-12-31T07:47:54-06:00",
     "alerta_nueva": true
   },
   {
@@ -6865,7 +6002,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:03-06:00",
+    "visto_en": "2026-12-31T07:47:58-06:00",
     "alerta_nueva": true
   },
   {
@@ -6896,7 +6033,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:03-06:00",
+    "visto_en": "2026-12-31T07:47:58-06:00",
     "alerta_nueva": true
   },
   {
@@ -6927,7 +6064,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:17-06:00",
+    "visto_en": "2026-12-31T07:48:14-06:00",
     "alerta_nueva": true
   },
   {
@@ -6958,7 +6095,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:20-06:00",
+    "visto_en": "2026-12-31T07:48:16-06:00",
     "alerta_nueva": true
   },
   {
@@ -6989,7 +6126,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:21-06:00",
+    "visto_en": "2026-12-31T07:48:19-06:00",
     "alerta_nueva": true
   },
   {
@@ -7020,7 +6157,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:26-06:00",
+    "visto_en": "2026-12-31T07:48:23-06:00",
     "alerta_nueva": true
   },
   {
@@ -7051,7 +6188,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:30-06:00",
+    "visto_en": "2026-12-31T07:48:27-06:00",
     "alerta_nueva": true
   },
   {
@@ -7082,7 +6219,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:32-06:00",
+    "visto_en": "2026-12-31T07:48:30-06:00",
     "alerta_nueva": true
   },
   {
@@ -7113,7 +6250,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:32-06:00",
+    "visto_en": "2026-12-31T07:48:30-06:00",
     "alerta_nueva": true
   },
   {
@@ -7144,7 +6281,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:32-06:00",
+    "visto_en": "2026-12-31T07:48:30-06:00",
     "alerta_nueva": true
   },
   {
@@ -7175,7 +6312,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:32-06:00",
+    "visto_en": "2026-12-31T07:48:30-06:00",
     "alerta_nueva": true
   },
   {
@@ -7206,7 +6343,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:36-06:00",
+    "visto_en": "2026-12-31T07:48:34-06:00",
     "alerta_nueva": true
   },
   {
@@ -7237,7 +6374,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:36-06:00",
+    "visto_en": "2026-12-31T07:48:34-06:00",
     "alerta_nueva": true
   },
   {
@@ -7268,7 +6405,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:38-06:00",
+    "visto_en": "2026-12-31T07:48:36-06:00",
     "alerta_nueva": true
   },
   {
@@ -7299,7 +6436,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:42-06:00",
+    "visto_en": "2026-12-31T07:48:40-06:00",
     "alerta_nueva": true
   },
   {
@@ -7330,7 +6467,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:42-06:00",
+    "visto_en": "2026-12-31T07:48:40-06:00",
     "alerta_nueva": true
   },
   {
@@ -7361,7 +6498,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:51-06:00",
+    "visto_en": "2026-12-31T07:48:50-06:00",
     "alerta_nueva": true
   },
   {
@@ -7392,7 +6529,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:44:54-06:00",
+    "visto_en": "2026-12-31T07:48:52-06:00",
     "alerta_nueva": true
   },
   {
@@ -7423,7 +6560,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:00-06:00",
+    "visto_en": "2026-12-31T07:48:58-06:00",
     "alerta_nueva": true
   },
   {
@@ -7454,7 +6591,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:02-06:00",
+    "visto_en": "2026-12-31T07:49:00-06:00",
     "alerta_nueva": true
   },
   {
@@ -7485,7 +6622,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:04-06:00",
+    "visto_en": "2026-12-31T07:49:02-06:00",
     "alerta_nueva": true
   },
   {
@@ -7516,7 +6653,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:04-06:00",
+    "visto_en": "2026-12-31T07:49:02-06:00",
     "alerta_nueva": true
   },
   {
@@ -7547,7 +6684,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:04-06:00",
+    "visto_en": "2026-12-31T07:49:02-06:00",
     "alerta_nueva": true
   },
   {
@@ -7578,7 +6715,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:13-06:00",
+    "visto_en": "2026-12-31T07:49:10-06:00",
     "alerta_nueva": true
   },
   {
@@ -7609,7 +6746,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:13-06:00",
+    "visto_en": "2026-12-31T07:49:10-06:00",
     "alerta_nueva": true
   },
   {
@@ -7640,7 +6777,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:13-06:00",
+    "visto_en": "2026-12-31T07:49:10-06:00",
     "alerta_nueva": true
   },
   {
@@ -7671,7 +6808,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:13-06:00",
+    "visto_en": "2026-12-31T07:49:10-06:00",
     "alerta_nueva": true
   },
   {
@@ -7702,7 +6839,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:13-06:00",
+    "visto_en": "2026-12-31T07:49:10-06:00",
     "alerta_nueva": true
   },
   {
@@ -7733,7 +6870,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:15-06:00",
+    "visto_en": "2026-12-31T07:49:13-06:00",
     "alerta_nueva": true
   },
   {
@@ -7764,7 +6901,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:19-06:00",
+    "visto_en": "2026-12-31T07:49:17-06:00",
     "alerta_nueva": true
   },
   {
@@ -7795,7 +6932,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:26-06:00",
+    "visto_en": "2026-12-31T07:49:25-06:00",
     "alerta_nueva": true
   },
   {
@@ -7826,7 +6963,38 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:30-06:00",
+    "visto_en": "2026-12-31T07:49:28-06:00",
+    "alerta_nueva": true
+  },
+  {
+    "id": "epa-GT-0818042",
+    "tienda": "EPA",
+    "nombre": "Maceta Viena 16 Terracota",
+    "categoria": "🛒 Supermercado",
+    "url": "https://gt.epaenlinea.com/maceta-viena-16-terracota.html",
+    "imagen": "https://gt.epaenlinea.com/media/catalog/product/cache/200d1c1e4e9e1e0b76530de77567e779/a/5/a55e262d-0a7d-4323-bf38-fe157581edce.jpg",
+    "moneda": "GTQ",
+    "precio_actual": 29.5,
+    "precio_referencia": 44.23,
+    "precio_antes_tienda": 58.95,
+    "descuento_real": 0.333,
+    "ahorro_q": 14.73,
+    "minimo_historico": true,
+    "sin_historial": false,
+    "fuente_referencia": "historial",
+    "mercado": [],
+    "antes_inflado": false,
+    "mas_barato_que": null,
+    "etiqueta": "",
+    "relampago": false,
+    "nivel": "agotado",
+    "nivel_emoji": "·",
+    "nivel_label": "agotado",
+    "puntaje": 43.6,
+    "disponible": false,
+    "modo_compra": "en_linea",
+    "fin_oferta": null,
+    "visto_en": "2026-12-31T07:49:30-06:00",
     "alerta_nueva": true
   },
   {
@@ -7857,7 +7025,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:34-06:00",
+    "visto_en": "2026-12-31T07:49:33-06:00",
     "alerta_nueva": true
   },
   {
@@ -7888,7 +7056,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:36-06:00",
+    "visto_en": "2026-12-31T07:49:34-06:00",
     "alerta_nueva": true
   },
   {
@@ -7919,7 +7087,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:36-06:00",
+    "visto_en": "2026-12-31T07:49:34-06:00",
     "alerta_nueva": true
   },
   {
@@ -7950,7 +7118,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:38-06:00",
+    "visto_en": "2026-12-31T07:49:36-06:00",
     "alerta_nueva": true
   },
   {
@@ -7981,7 +7149,7 @@
     "disponible": false,
     "modo_compra": "en_linea",
     "fin_oferta": null,
-    "visto_en": "2026-12-31T01:45:40-06:00",
+    "visto_en": "2026-12-31T07:49:38-06:00",
     "alerta_nueva": true
   },
   {
@@ -8011,8 +7179,8 @@
     "puntaje": 30.6,
     "disponible": false,
     "modo_compra": "en_linea",
-    "fin_oferta": "2027-12-31T07:44:49Z",
-    "visto_en": "2026-12-31T01:44:51-06:00",
+    "fin_oferta": "2027-12-31T13:48:49Z",
+    "visto_en": "2026-12-31T07:48:51-06:00",
     "alerta_nueva": true
   }
 ]
