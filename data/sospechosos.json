@@ -176,14 +176,6 @@
     "url": "https://www.officedepot.com.gt/officedepotGuatemala/en/Grapas/Grapas-Eagle-de-uso-pesado-23-24%2C-caja-con-1000-unidades-Capacidad-para-engrapar-hasta-140-hojas-Fabricadas-en-alambre-de-acero-reforzado-Compatibles-con-engrapadoras-de-uso-pesado-/p/1209000187"
   },
   {
-    "tienda": "La Torre",
-    "nombre": "Papaya Tainung Jakovi Peso Máximo 4Lb.",
-    "precio": 4.54,
-    "antes": 25.65,
-    "descuento": 0.823,
-    "url": "https://www.latorre.com.gt/papaya-tainung-jakovi-peso-maximo-4lb--66647/p"
-  },
-  {
     "tienda": "Cemaco",
     "nombre": "Lámpara para Pared Spot 100W para Sobreponer 2 Luces",
     "precio": 71.99,
@@ -232,6 +224,30 @@
     "url": "https://www.cemaco.com/lampara-led-empotrable-de-10-w-tecnolite-1028740/p"
   },
   {
+    "tienda": "Cemaco",
+    "nombre": "Reflector Par38 Halógeno - Varias Capacidades",
+    "precio": 10.6,
+    "antes": 52.99,
+    "descuento": 0.8,
+    "url": "https://www.cemaco.com/reflector-par38-halogeno-volteck-varias-capacidades-790375/p"
+  },
+  {
+    "tienda": "Cemaco",
+    "nombre": "Farol Pared E26X100Wmax - Varios Colores",
+    "precio": 53.99,
+    "antes": 179.99,
+    "descuento": 0.7,
+    "url": "https://www.cemaco.com/farol-pared-1xe26x100wmax-volteck-varios-colores-954389/p"
+  },
+  {
+    "tienda": "Cemaco",
+    "nombre": "Tubo Halógeno 118 mm 500W",
+    "precio": 9.99,
+    "antes": 39.99,
+    "descuento": 0.75,
+    "url": "https://www.cemaco.com/tubo-halogeno-de-118-mm-y-500-w-westinghouse-134102/p"
+  },
+  {
     "tienda": "Walmart GT",
     "nombre": "Espejo de vanidad LED para visera de coche espejo de maquillaje portátil con pantalla táctil luz ajustable de 3 Modos  Recargable por USB",
     "precio": 90.0,
@@ -246,14 +262,6 @@
     "antes": 290.0,
     "descuento": 0.71,
     "url": "https://www.walmart.com.gt/foco-led-universal-para-faro-de-motocicleta-luz-blanca-brillant-122856/p"
-  },
-  {
-    "tienda": "Simán",
-    "nombre": "Smartwatch Honor Choice 42mm",
-    "precio": 149.0,
-    "antes": 699.0,
-    "descuento": 0.787,
-    "url": "https://gt.siman.com/reloj-choice-negro-104681636/p"
   },
   {
     "tienda": "EPA",
@@ -1670,5 +1678,13 @@
     "antes": 59.95,
     "descuento": 0.708,
     "url": "https://gt.epaenlinea.com/juguete-para-masticadores-intensos-palo-de-goma-30-cm.html"
+  },
+  {
+    "tienda": "Simán",
+    "nombre": "Smartwatch Honor Choice 42mm",
+    "precio": 149.0,
+    "antes": 699.0,
+    "descuento": 0.787,
+    "url": "https://gt.siman.com/reloj-choice-negro-104681636/p"
   }
 ]
